@@ -1,0 +1,115 @@
+[
+  {
+    "id": "ca37186f-6ad7-4792-938b-6eaa5631cf57",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/message": "Automatic deployment on upload.",
+      "workers/triggered_by": "upload"
+    },
+    "versions": [
+      {
+        "version_id": "782ee49f-2a94-473c-adfc-688dc43e8750",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-08T01:14:45.231424Z"
+  },
+  {
+    "id": "0569b752-3714-4d7b-9569-cfd06cc7eb94",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "secret"
+    },
+    "versions": [
+      {
+        "version_id": "1bc87966-7b8c-434d-8629-c872cb1790c3",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-10T13:29:50.32671Z"
+  },
+  {
+    "id": "7357732c-1951-45a0-9899-7b4b53bcd7d4",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "2513ee94-04ec-4b6e-992d-c053e22f6e65",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-10T13:30:43.132593Z"
+  },
+  {
+    "id": "42a92572-8f6b-4387-af01-3ffdcea7508b",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "secret"
+    },
+    "versions": [
+      {
+        "version_id": "ded1a7ac-4156-47a8-b496-813d85d4756e",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-10T16:24:35.933537Z"
+  },
+  {
+    "id": "92de024e-1729-4106-beb5-088cc817665a",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "44cedf55-cc93-41b6-a967-1aa0caae1ede",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-10T16:25:29.832872Z"
+  },
+  {
+    "id": "a569dc82-cf07-4a5f-b9af-b9fac3197f5c",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "579bbfef-de3f-4943-953d-f3e6b1e6f72d",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-10T20:29:06.301969Z"
+  },
+  {
+    "id": "e783f0d6-1d21-4b8d-8831-828dec55aa05",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "sandiledlmn@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "d9ed0866-dfab-4f36-bb24-0b3072a4b473",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-11T13:45:38.229627Z"
+  }
+]

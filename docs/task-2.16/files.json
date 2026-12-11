@@ -1,0 +1,77 @@
+{
+  "task": "2.16",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "055deca501c09109a447b171c7e05091bdef3eca8bd2a5c3fccd313ad67c7f23"
+    },
+    {
+      "path": "docs/task-2.16/README.md",
+      "sha256": "1b327ae5daa965c0c0cf50168a5e1f6f237d48b26cb1457254c2085e23fde9f5"
+    },
+    {
+      "path": "docs/task-2.16/action-pins.json",
+      "sha256": "5fc41175cbc717b51a6dd131b68d61c14ae034bbc56eabd9b53d175c47add994"
+    },
+    {
+      "path": "docs/task-2.16/check-output.txt",
+      "sha256": "61dada2d53b916238166275b5e923ee6ffa98989a29f50dae860e4d5ba113c81"
+    },
+    {
+      "path": "docs/task-2.16/cloudflare-token-proposal.json",
+      "sha256": "26203bcfde1ccef87174946d239186bec4000cf64df73b1ebd7847b8dab20d1b"
+    },
+    {
+      "path": "docs/task-2.16/completion-review.md",
+      "sha256": "0a912d4ec48c10d801955ae295c7cd613576913a832ef71a1425203e9c6386ce"
+    },
+    {
+      "path": "docs/task-2.16/contrast-audit-output.txt",
+      "sha256": "ac54895cf7fcc6d5a9511b7933085546cf96ae2ef09de4e68861825184476f15"
+    },
+    {
+      "path": "docs/task-2.16/copy-audit-output.txt",
+      "sha256": "f68d3f16c1fcb1b47e6b36b5d015fc95147f7a6717e1520ca6eb7064c3cb78d9"
+    },
+    {
+      "path": "docs/task-2.16/credential-setup.json",
+      "sha256": "185173c0b52bedcf5fd5ba4a22496ae9240b8e0e0d031e6eeaa7e40bc8b6e968"
+    },
+    {
+      "path": "docs/task-2.16/deployment-verification.json",
+      "sha256": "01d58aaf0306bb6818f5ccda82c90e9ecbd957c167bcc3b6be417246693edf0d"
+    },
+    {
+      "path": "docs/task-2.16/hosted-run.json",
+      "sha256": "d46d3a9504ce3a8cbf57574bd1d973dad678a362d4cd262a3fcb7e2c75f2d44a"
+    },
+    {
+      "path": "docs/task-2.16/implementation-plan.md",
+      "sha256": "629b966ffbfc53210e9b3bac8e292c5042ce9c37c1d304be131a3e2788cf04cf"
+    },
+    {
+      "path": "docs/task-2.16/preview-deployments.json",
+      "sha256": "ffe0db1830cc902c943e2744cdb1a8bda558ea63c10842340955150fb8e4f859"
+    },
+    {
+      "path": "docs/task-2.16/production-deployments.json",
+      "sha256": "7426f827fb816bda9193fa8ce08cedce4f5368223e07048bf3e852db7b097a89"
+    },
+    {
+      "path": "docs/task-2.16/verification.json",
+      "sha256": "5342cbb22fffc996ea5877132d6848e17ec714e9dd5a28673ac437747678aa0c"
+    },
+    {
+      "path": "docs/task-2.16/workflow-contract-check.json",
+      "sha256": "9bb06d90825cd396e6a5f1d7a018899986f5f5e8e9dd3a11a4043aad6683e8a1"
+    },
+    {
+      "path": "tasks/living_log.md",
+      "sha256": "51ae36d25b6e9dfc83ffbe0ad4673002487a55c5b51563d61edf000f3647d321"
+    },
+    {
+      "path": "prototype/eval/working-plan.md",
+      "sha256": "277b6cbaca3b1419159c94e4ba44c77c34db78556c7ff8535240d7ba3cbf623f"
+    }
+  ]
+}

@@ -189,7 +189,8 @@ Paths assume a pnpm monorepo and a Next.js (App Router) web app deployed to Clou
     - Owner approved completion on2026-12-11. Current app-owned copy and accessibility labels use typed catalog helpers;79-file audit,170 tests, strict checks/build and desktop/phone both-theme checks pass. Framework error/404 replacements remain2.18. See docs/task-2.14/completion-review.md and verification.json.
   - [x] 2.15 Add an accessibility baseline: colour contrast in both themes, keyboard navigation on desktop, labels for screen readers.
     - Owner approved completion on2026-12-11.170 tests/strict checks/build pass;52 token pairs,246 rendered text samples,28 keyboard focus measurements and native/shell keyboard/label matrices pass. Physical devices remain2.17. See docs/task-2.15/completion-review.md and verification.json.
-  - [ ] 2.16 Set up CI to run lint, type check, and tests on every push, and to deploy a preview.
+  - [x] 2.16 Set up CI to run lint, type check, and tests on every push, and to deploy a preview.
+    - Owner approved completion on2026-12-11. Workflow45afcef runs push/PR checks and main-only preview deployment with a scoped90day token. Hosted run48826037538 passed170 tests/audits/build/deployment/nine GETs; production unchanged. See docs/task-2.16/completion-review.md and hosted-run.json.
   - [ ] 2.17 Test the shells on a real iPhone, a real Android phone, and a laptop, in both light and dark. Fix layout problems before moving on.
   - [ ] 2.18 Before starting Task 3.0, design the screens that have no reference yet, using shadcn/ui components and the design spec's component map (login, processing progress, project list, credits and buy a pack including the not-enough-credits state, account, empty and error states) for desktop and mobile in light and dark, following the design spec. Review them before building.
 

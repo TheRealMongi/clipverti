@@ -1,12 +1,12 @@
 {
   "task": "2.16",
-  "complete": false,
+  "complete": true,
   "workflowPreparedLocally": true,
-  "workflowPublished": false,
+  "workflowPublished": true,
   "workflowSyntaxAndContractCheck": "workflow-contract-check.json",
   "lintFormatStrictTypesAnd170TestsPassed": true,
   "copyAndContrastAuditsPassed": true,
-  "hostedWorkflowRunVerified": false,
+  "hostedWorkflowRunVerified": true,
   "previewEnvironmentConfigured": true,
   "dedicatedDeploymentTokenCreatedOrStored": true,
   "browserAccess": {
@@ -19,7 +19,7 @@
       "localAttachDiscovery": "No local Chrome/Chromium browser process with debugging endpoint found"
     }
   },
-  "requiredNextStep": "Publish authorized workflow, inspect actual hosted check and preview deployment, then request Task2.16 completion approval.",
+  "requiredNextStep": "Task2.17 real iPhone/Android/laptop checks. Owner currently has Android and laptop; iPhone remains pending.",
   "productionChangedForTask2_16": false,
   "broadOAuthCredentialExported": false,
   "goalGates": "Full dev-prompt objective retained; Task1 ITERATE and Tasks4\u20136 gate unchanged",
@@ -29,5 +29,21 @@
   ],
   "previewAllowedTags": [],
   "tokenProposal": "cloudflare-token-proposal.json",
-  "credentialReceipt": "credential-setup.json"
+  "credentialReceipt": "credential-setup.json",
+  "activationCommit": "45afcef5be6778f3a00685593a376569b19d710b",
+  "firstRunUrl": "https://github.com/TheRealMongi/clipverti/actions/runs/48826037538",
+  "hostedChecksJobPassed": true,
+  "hostedTestResults": {
+    "filesPassed": 14,
+    "testsPassed": 170
+  },
+  "hostedPreviewDeploymentStatus": "success",
+  "implementationReady": true,
+  "ownerCompletionApproved": true,
+  "previewVersion": "1cc33bb0-1925-4770-899d-8479303a1528",
+  "productionVersionUnchanged": "d9ed0866-dfab-4f36-bb24-0b3072a4b473",
+  "hostedRunEvidence": "hosted-run.json",
+  "deploymentEvidence": "deployment-verification.json",
+  "secretTransferMemoryCleared": true,
+  "finalEvidencePublished": false
 }

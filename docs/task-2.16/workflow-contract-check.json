@@ -8,6 +8,7 @@
   "pushAndPullRequestChecks": true,
   "mainOnlyPreviewAfterChecks": true,
   "noProductionJob": true,
-  "hostedRunVerified": false,
-  "previewEnvironmentConfigured": false
+  "hostedRunVerified": true,
+  "previewEnvironmentConfigured": true,
+  "hostedEvidence": "hosted-run.json"
 }

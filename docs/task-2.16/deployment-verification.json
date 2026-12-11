@@ -1,0 +1,23 @@
+{
+  "preview": {
+    "deploymentId": "96c8a99b-cf01-406c-8067-c27599a056e9",
+    "createdOn": "2026-12-11T16:33:49.488821Z",
+    "versions": [
+      {
+        "version_id": "1cc33bb0-1925-4770-899d-8479303a1528",
+        "percentage": 100
+      }
+    ]
+  },
+  "production": {
+    "deploymentId": "e783f0d6-1d21-4b8d-8831-828dec55aa05",
+    "createdOn": "2026-12-11T13:45:38.229627Z",
+    "versions": [
+      {
+        "version_id": "d9ed0866-dfab-4f36-bb24-0b3072a4b473",
+        "percentage": 100
+      }
+    ]
+  },
+  "productionMatchesApprovedTask2_15Version": true
+}
