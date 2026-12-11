@@ -1,0 +1,2 @@
+$ biome format .
+Checked 122 files in 4s. No fixes applied.

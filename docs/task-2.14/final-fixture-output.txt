@@ -1,0 +1,7 @@
+
+  VITE v8.3.4  ready in 423 ms
+
+  ➜  Local:   http://127.0.0.1:8788/
+  ➜  press h + enter to show help
+2:40:08 PM [vite] (client) [optimizer] bundling dependencies...
+2:40:16 PM [vite] (client) dependencies optimized: embla-carousel-react, react

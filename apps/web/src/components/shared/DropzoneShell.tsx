@@ -2,7 +2,7 @@
 
 import { CirclePlus, CloudUpload } from "lucide-react";
 import { useRef, useState } from "react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { Button } from "../ui/button";
 
 type DropzoneShellProps = {

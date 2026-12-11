@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { loadAppConfig } from "../config";
-import { t } from "../i18n/en";
+import { t } from "../i18n";
 import type { AuthDatabase } from "./database";
 import {
   clearGoogleCookie,

@@ -1,0 +1,20 @@
+{
+  "target": "docs/task-2.15/check-rendered-contrast.cjs",
+  "originalSHA256": "94a27c117d5cc4d59f1cde73e8535adbde9dee41063d04eadd2459ea952fc81a",
+  "proposedSHA256": "33ad07edce1997ecf523f2fea834350e909bcb035e6f52b07d5e568299c2598e",
+  "applied": true,
+  "applicationChanges": false,
+  "retryScope": {
+    "screen": "account deletion dialog",
+    "widths": [
+      1440,
+      390
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "attemptsPerCase": 1
+  },
+  "ownerApproved": true
+}

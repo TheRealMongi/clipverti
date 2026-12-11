@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { PwaProvider } from "../components/pwa/PwaProvider";
 import { ThemeProvider } from "../components/theme/ThemeProvider";
 import { TooltipProvider } from "../components/ui/tooltip";
-import { t } from "../lib/i18n/en";
+import { EN_LANGUAGE, t } from "../lib/i18n";
 import palette from "../lib/pwa/palette.json";
 import { INITIAL_THEME_SCRIPT } from "../lib/theme";
 import "./globals.css";
@@ -49,7 +49,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
-      lang="en"
+      lang={EN_LANGUAGE}
       className={`${inter.variable} ${googleSans.variable}`}
       suppressHydrationWarning
     >

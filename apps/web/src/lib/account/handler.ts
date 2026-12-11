@@ -3,7 +3,7 @@ import { readAuthBody } from "../auth/handler";
 import { takeRateLimit } from "../auth/rate-limit";
 import { clearSessionCookie } from "../auth/session";
 import { loadAppConfig } from "../config";
-import { t } from "../i18n/en";
+import { t } from "../i18n";
 import {
   AccountAccessError,
   type AccountEnvironment,

@@ -1,5 +1,5 @@
 import { Wallet } from "lucide-react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { balancePresentation, type CreditBalance } from "../../lib/shell";
 import { Badge } from "../ui/badge";
 import { Skeleton } from "../ui/skeleton";

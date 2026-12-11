@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { type FormEvent, useEffect, useRef, useState } from "react";
 import { z } from "zod";
+import { ThemeToggle } from "../../components/theme/ThemeToggle";
 import { Alert, AlertDescription } from "../../components/ui/alert";
 import { Button } from "../../components/ui/button";
 import {
@@ -17,8 +18,7 @@ import {
   InputOTPSlot,
 } from "../../components/ui/input-otp";
 import { Label } from "../../components/ui/label";
-import { ThemeToggle } from "../../components/theme/ThemeToggle";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 
 const userSchema = z.object({
   user: z.object({ id: z.string(), email: z.email() }),

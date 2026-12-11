@@ -1,8 +1,8 @@
 // Styling: semantic overlay and bounded scrolling surfaces; registry behavior unchanged.
 "use client";
 
-import type * as React from "react";
 import { cn } from "cn";
+import type * as React from "react";
 import { Drawer as DrawerPrimitive } from "vaul";
 
 function Drawer({
@@ -122,13 +122,13 @@ function DrawerDescription({
 
 export {
   Drawer,
-  DrawerPortal,
-  DrawerOverlay,
-  DrawerTrigger,
   DrawerClose,
   DrawerContent,
-  DrawerHeader,
-  DrawerFooter,
-  DrawerTitle,
   DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerOverlay,
+  DrawerPortal,
+  DrawerTitle,
+  DrawerTrigger,
 };

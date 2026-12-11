@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import {
   type CreditBalance,
   type ShellDestinations,

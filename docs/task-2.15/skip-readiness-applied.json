@@ -1,0 +1,13 @@
+{
+  "target": "docs/task-2.15/check-shell.cjs",
+  "originalSHA256": "1b6c59a4ae2cefbe7491fd5199d5af4388e8ad61fe0781a8c8bcd9d6654ceb67",
+  "proposedSHA256": "8a1835883a97c0086615a9a79f1eb1e2554a3085c788bff02d21152f1c8711f5",
+  "applied": true,
+  "applicationCodeChange": false,
+  "retryScope": {
+    "width": 1440,
+    "theme": "dark",
+    "attempts": 1
+  },
+  "ownerApproved": true
+}

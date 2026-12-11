@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "expectedAuditExit": 1,
+  "detectedKinds": [
+    "API text",
+    "JSX text",
+    "display expression",
+    "text attribute"
+  ],
+  "temporaryProbesRemoved": true
+}

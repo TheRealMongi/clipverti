@@ -1,0 +1,9 @@
+# Owner-authorized publication and rollout through Task2.15
+
+Owner approved Task2.15 completion, commit, push and deploy on2026-12-11. Mark2.15 complete, publish pending reviewed Task2.14–2.15 changes to existing TheRealMongi/clipverti main without force, then preview-first rollout to existing Cloudflare account7f5b0b8b0b9a6b6ff21ca2ef97a34476 (sandiledlmn@gmail.com). Existing SSH identity/auth confirmed previously; current Wrangler OAuth account reverified.
+
+Use the validated OpenNext Worker build92463, revision692c8c7892d60fdc; six application snapshot hashes and built/public service-worker identity verified. Current build also includes the previously approved local Tasks2.9–2.13 UI/PWA foundation, which has not previously been deployed. Preserve existing DB/R2/auth secrets, deployment configuration and scheduled deletion sweeper. No schema migration, secret replacement, domain migration, new provider, video/audio upload, real account deletion or test email is included.
+
+Record previous deployment versions; deploy existing artifact to preview with OpenNext's deploy command (it does not rebuild), verify GET-only health/login/manifest/icons/offline/service-worker metadata and representative isolated browser rendering in both themes. Do not submit auth/deletion/upload forms or accept installation. Only after preview passes deploy the same artifact to production and repeat non-destructive checks. Retain old version identifiers for recovery. Stop on a substantive failure under dev-prompt, without blind retry, production rollout or automatic rollback.
+
+Private credentials/runtime/media remain ignored. Publication scan covers changed/untracked candidates and configured private values/provider-key patterns, without emitting credential values. Task2.16 CI/preview automation remains next after requested rollout, with completion approval separate.

@@ -4,7 +4,7 @@ import {
   type AuthEnvironment,
   handleAuth,
 } from "../../../../lib/auth/handler";
-import { t } from "../../../../lib/i18n/en";
+import { t } from "../../../../lib/i18n";
 export const dynamic = "force-dynamic";
 async function dispatch(
   request: Request,

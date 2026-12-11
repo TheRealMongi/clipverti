@@ -1,0 +1,3831 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "shell",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "21px",
+            "background": [
+              0.99600153787005,
+              0.99600153787005,
+              0.9975394079200307
+            ],
+            "ratio": 16.871804951647004,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "New project",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 4.7695525528404765,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Projects",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 4.7695525528404765,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "60 credits",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "13px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Buy credits",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.3843137254901961,
+              0.8
+            ],
+            "ratio": 5.8027084510249685,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "30px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Local shell verification with illustrative content.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "15px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your account",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "22px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "you@example.com",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Sign out",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local layout fixture only. Existing account deletion is unchanged.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local draft title",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "This field checks that resizing the shell preserves one content instance.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local checkbox",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Keyboard-only fixture; no rights confirmation is recorded.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local switch",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: Type to verify keyboard clearance",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "60 credits",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "13px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 157.671875,
+          "height": 52
+        },
+        {
+          "text": "Clipverti home",
+          "width": 122.1875,
+          "height": 44
+        },
+        {
+          "text": "New project",
+          "width": 136.78125,
+          "height": 44
+        },
+        {
+          "text": "Projects",
+          "width": 110.59375,
+          "height": 44
+        },
+        {
+          "text": "Buy credits",
+          "width": 113.21875,
+          "height": 44
+        },
+        {
+          "text": "Account",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "text": "Appearance: System",
+          "width": 135.9375,
+          "height": 48
+        },
+        {
+          "text": "Sign out",
+          "width": 468,
+          "height": 48
+        },
+        {
+          "text": "Type to verify keyboard clearance",
+          "width": 500,
+          "height": 48
+        },
+        {
+          "text": null,
+          "width": 20,
+          "height": 20
+        },
+        {
+          "text": null,
+          "width": 36,
+          "height": 20
+        },
+        {
+          "text": "Last content control",
+          "width": 155.484375,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "login",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Welcome to Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Sign in or create your account.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email address",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email me a sign-in code",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.3843137254901961,
+              0.8
+            ],
+            "ratio": 5.8027084510249685,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "No password needed.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: you@example.com",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.200161133879987,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "account",
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Back to your account",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "local-review@example.invalid",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Delete account",
+            "color": "rgb(179, 38, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9688119953863898,
+              0.9136332179930796,
+              0.9096347558631296
+            ],
+            "ratio": 5.53241972300925,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Install Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "23px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Open Clipverti in its own window, straight from your device.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "How to install",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.3843137254901961,
+              0.8
+            ],
+            "ratio": 5.8027084510249685,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "You can keep using Clipverti in your browser.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.200161133879987,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": null,
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "targets": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "shell",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "21px",
+            "background": [
+              0.10119184928873509,
+              0.10119184928873509,
+              0.10841983852364474
+            ],
+            "ratio": 15.993927174402993,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "New project",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 6.883598023901173,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Projects",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 6.883598023901173,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "60 credits",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "13px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 12.79950814063193,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Buy credits",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.44313725490196076,
+              0.8901960784313725
+            ],
+            "ratio": 4.69666146009005,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "30px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Local shell verification with illustrative content.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "15px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 10.372334465054815,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your account",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "22px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "you@example.com",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Sign out",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local layout fixture only. Existing account deletion is unchanged.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local draft title",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "This field checks that resizing the shell preserves one content instance.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 10.372334465054815,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local checkbox",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Keyboard-only fixture; no rights confirmation is recorded.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local switch",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: Type to verify keyboard clearance",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 6.996616401060625,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "60 credits",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "13px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 12.79950814063193,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 157.671875,
+          "height": 52
+        },
+        {
+          "text": "Clipverti home",
+          "width": 122.1875,
+          "height": 44
+        },
+        {
+          "text": "New project",
+          "width": 136.78125,
+          "height": 44
+        },
+        {
+          "text": "Projects",
+          "width": 110.59375,
+          "height": 44
+        },
+        {
+          "text": "Buy credits",
+          "width": 113.21875,
+          "height": 44
+        },
+        {
+          "text": "Account",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "text": "Appearance: System",
+          "width": 135.9375,
+          "height": 48
+        },
+        {
+          "text": "Sign out",
+          "width": 468,
+          "height": 48
+        },
+        {
+          "text": "Type to verify keyboard clearance",
+          "width": 500,
+          "height": 48
+        },
+        {
+          "text": null,
+          "width": 20,
+          "height": 20
+        },
+        {
+          "text": null,
+          "width": 36,
+          "height": 20
+        },
+        {
+          "text": "Last content control",
+          "width": 155.484375,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "login",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Welcome to Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Sign in or create your account.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email address",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email me a sign-in code",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.44313725490196076,
+              0.8901960784313725
+            ],
+            "ratio": 4.69666146009005,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "No password needed.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: you@example.com",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 9.989144804291724,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "account",
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Back to your account",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "local-review@example.invalid",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Delete account",
+            "color": "rgb(255, 170, 165)",
+            "fontSize": "14px",
+            "background": [
+              0.28784313725490196,
+              0.2211764705882353,
+              0.2235294117647059
+            ],
+            "ratio": 6.016373047787526,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Install Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "23px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Open Clipverti in its own window, straight from your device.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "How to install",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.44313725490196076,
+              0.8901960784313725
+            ],
+            "ratio": 4.69666146009005,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "You can keep using Clipverti in your browser.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 9.989144804291724,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": null,
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "targets": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "shell",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "21px",
+            "background": [
+              0.99600153787005,
+              0.99600153787005,
+              0.9975394079200307
+            ],
+            "ratio": 16.871804951647004,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "60 credits",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "12px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "New",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              0.998000768935025,
+              0.998000768935025,
+              0.9987697039600154
+            ],
+            "ratio": 5.9626231519863175,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Projects",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              0.998000768935025,
+              0.998000768935025,
+              0.9987697039600154
+            ],
+            "ratio": 5.9626231519863175,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Credits",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              0.998000768935025,
+              0.998000768935025,
+              0.9987697039600154
+            ],
+            "ratio": 5.9626231519863175,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account",
+            "color": "rgb(0, 98, 204)",
+            "fontSize": "12px",
+            "background": [
+              0.9215686274509803,
+              0.9490196078431372,
+              0.984313725490196
+            ],
+            "ratio": 5.146806965311875,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "27px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Local shell verification with illustrative content.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your account",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "22px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "you@example.com",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Sign out",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local layout fixture only. Existing account deletion is unchanged.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local draft title",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "This field checks that resizing the shell preserves one content instance.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local checkbox",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Keyboard-only fixture; no rights confirmation is recorded.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local switch",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: Type to verify keyboard clearance",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.366038265129555,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "60 credits",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "12px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 157.671875,
+          "height": 52
+        },
+        {
+          "text": "Clipverti home",
+          "width": 118.1875,
+          "height": 44
+        },
+        {
+          "text": "New project",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Projects",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Credits",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Account",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Appearance: System",
+          "width": 109.9375,
+          "height": 48
+        },
+        {
+          "text": "Sign out",
+          "width": 326,
+          "height": 48
+        },
+        {
+          "text": "Type to verify keyboard clearance",
+          "width": 358,
+          "height": 48
+        },
+        {
+          "text": null,
+          "width": 20,
+          "height": 20
+        },
+        {
+          "text": null,
+          "width": 36,
+          "height": 20
+        },
+        {
+          "text": "Last content control",
+          "width": 155.484375,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "login",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Welcome to Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Sign in or create your account.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email address",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email me a sign-in code",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.3843137254901961,
+              0.8
+            ],
+            "ratio": 5.8027084510249685,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "No password needed.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: you@example.com",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.200161133879987,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "account",
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Back to your account",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "local-review@example.invalid",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Delete account",
+            "color": "rgb(179, 38, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9688119953863898,
+              0.9136332179930796,
+              0.9096347558631296
+            ],
+            "ratio": 5.53241972300925,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Install Clipverti",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "23px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Open Clipverti in its own window, straight from your device.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "How to install",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.3843137254901961,
+              0.8
+            ],
+            "ratio": 5.8027084510249685,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "You can keep using Clipverti in your browser.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "13px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.200161133879987,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "12px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.8980392156862745,
+              0.8980392156862745,
+              0.9176470588235294
+            ],
+            "ratio": 13.55299001515332,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": null,
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "targets": [
+        {
+          "text": "Appearance: System",
+          "width": 141.578125,
+          "height": 48
+        },
+        {
+          "text": "Back to your account",
+          "width": 163.59375,
+          "height": 44
+        },
+        {
+          "text": "Delete account",
+          "width": 310,
+          "height": 48
+        },
+        {
+          "text": "Help",
+          "width": 310,
+          "height": 44
+        },
+        {
+          "text": "How to install",
+          "width": 294,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "shell",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "21px",
+            "background": [
+              0.10119184928873509,
+              0.10119184928873509,
+              0.10841983852364474
+            ],
+            "ratio": 15.993927174402993,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "60 credits",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "12px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 12.79950814063193,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "New",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10549788542868128,
+              0.10549788542868128,
+              0.11303344867358708
+            ],
+            "ratio": 8.503456920946464,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Projects",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10549788542868128,
+              0.10549788542868128,
+              0.11303344867358708
+            ],
+            "ratio": 8.503456920946464,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Credits",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10549788542868128,
+              0.10549788542868128,
+              0.11303344867358708
+            ],
+            "ratio": 8.503456920946464,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account",
+            "color": "rgb(112, 184, 255)",
+            "fontSize": "12px",
+            "background": [
+              0.10196078431372549,
+              0.13725490196078433,
+              0.1803921568627451
+            ],
+            "ratio": 7.545888231730623,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "27px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Local shell verification with illustrative content.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 10.372334465054815,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your account",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "22px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "you@example.com",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Sign out",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local layout fixture only. Existing account deletion is unchanged.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local draft title",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "This field checks that resizing the shell preserves one content instance.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 10.372334465054815,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local checkbox",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Keyboard-only fixture; no rights confirmation is recorded.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Local switch",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: Type to verify keyboard clearance",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 6.996616401060625,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "60 credits",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "12px",
+            "background": [
+              0.17254901960784313,
+              0.17254901960784313,
+              0.1803921568627451
+            ],
+            "ratio": 12.79950814063193,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": [
+        {
+          "text": "Skip to content",
+          "width": 157.671875,
+          "height": 52
+        },
+        {
+          "text": "Clipverti home",
+          "width": 118.1875,
+          "height": 44
+        },
+        {
+          "text": "New project",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Projects",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Credits",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Account",
+          "width": 88.5,
+          "height": 57
+        },
+        {
+          "text": "Appearance: System",
+          "width": 109.9375,
+          "height": 48
+        },
+        {
+          "text": "Sign out",
+          "width": 326,
+          "height": 48
+        },
+        {
+          "text": "Type to verify keyboard clearance",
+          "width": 358,
+          "height": 48
+        },
+        {
+          "text": null,
+          "width": 20,
+          "height": 20
+        },
+        {
+          "text": null,
+          "width": 36,
+          "height": 20
+        },
+        {
+          "text": "Last content control",
+          "width": 155.484375,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "login",
+      "passed": true,
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Welcome to Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Sign in or create your account.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email address",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Email me a sign-in code",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.44313725490196076,
+              0.8901960784313725
+            ],
+            "ratio": 4.69666146009005,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "No password needed.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: you@example.com",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 9.989144804291724,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": null,
+      "targets": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "account",
+      "base": {
+        "text": [
+          {
+            "text": "Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Appearance",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Back to your account",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 19.2865386621728,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Account settings",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "local-review@example.invalid",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Delete account",
+            "color": "rgb(255, 170, 165)",
+            "fontSize": "14px",
+            "background": [
+              0.28784313725490196,
+              0.2211764705882353,
+              0.2235294117647059
+            ],
+            "ratio": 6.016373047787526,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Help",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Install Clipverti",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "23px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Open Clipverti in its own window, straight from your device.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "How to install",
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "background": [
+              0,
+              0.44313725490196076,
+              0.8901960784313725
+            ],
+            "ratio": 4.69666146009005,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "You can keep using Clipverti in your browser.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "13px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 9.989144804291724,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "menu": {
+        "text": [
+          {
+            "text": "Appearance",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "12px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Light",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.2235294117647059,
+              0.2235294117647059,
+              0.23921568627450981
+            ],
+            "ratio": 10.558670256487876,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Dark",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "System",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "deletion": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": null,
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      },
+      "targets": []
+    }
+  ],
+  "errors": [],
+  "mutations": 0
+}

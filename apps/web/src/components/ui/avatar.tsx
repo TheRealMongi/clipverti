@@ -1,9 +1,9 @@
 // Types/formatting: type-only registry imports and project formatting; runtime behavior unchanged.
 "use client";
 
-import type * as React from "react";
 import { cn } from "cn";
 import { Avatar as AvatarPrimitive } from "radix-ui";
+import type * as React from "react";
 
 function Avatar({
   className,
@@ -104,9 +104,9 @@ function AvatarGroupCount({
 
 export {
   Avatar,
-  AvatarImage,
+  AvatarBadge,
   AvatarFallback,
   AvatarGroup,
   AvatarGroupCount,
-  AvatarBadge,
+  AvatarImage,
 };

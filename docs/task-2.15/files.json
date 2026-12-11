@@ -1,0 +1,396 @@
+{
+  "task": "2.15",
+  "sourceSnapshot": "Existing uncommitted Task2.14 edits remain; this lists Task2.15 responsibility and owner-approval bookkeeping only. files.json self hash excluded.",
+  "files": [
+    {
+      "path": "apps/web/package.json",
+      "scope": "application",
+      "sha256": "ed341f4290433f77100c4c79e8e8193852be40762659efeaab8ab00b5741cd61"
+    },
+    {
+      "path": "apps/web/public/sw.js",
+      "scope": "application",
+      "sha256": "34ea9368063600d0263814a02f22aa5d4b6b5cf4c18d072226a5bb711869c846"
+    },
+    {
+      "path": "apps/web/scripts/audit-accessibility-tokens.mjs",
+      "scope": "application",
+      "sha256": "02d3bbc4d7ab56633b9512fa13a8dbe2ef200187ce25baf854d21bd124de7dc4"
+    },
+    {
+      "path": "apps/web/src/app/globals.css",
+      "scope": "application",
+      "sha256": "c724093ad8e85e51331e6840256474377014bbfd796df448cb89c6a9a62dd4d6"
+    },
+    {
+      "path": "apps/web/src/components/theme/ThemeToggle.tsx",
+      "scope": "application",
+      "sha256": "59705b41ccf377cbe91b7931a45b6f95be3353aec7c920ced15ccb52ee1250ba"
+    },
+    {
+      "path": "apps/web/src/lib/i18n/en.ts",
+      "scope": "application",
+      "sha256": "ee20722d7b58b7c8dc7e13e5cc105417e8fd938de4362a52f7b5263c5f80fda4"
+    },
+    {
+      "path": "docs/task-2.14/verification.json",
+      "scope": "owner-approval bookkeeping and append-only logs",
+      "sha256": "8dff14d9baaaa23baf17b854467f4bde6502041c46f913c3a0ba93bb06e352d3"
+    },
+    {
+      "path": "prototype/eval/working-plan.md",
+      "scope": "owner-approval bookkeeping and append-only logs",
+      "sha256": "5159e1483b338150618784db1674a963e97ca4980e15054dc54c325470405d64"
+    },
+    {
+      "path": "tasks/living_log.md",
+      "scope": "owner-approval bookkeeping and append-only logs",
+      "sha256": "e77b1b5e6dd5b4d6a7836a19c5496ddfb35cd11f4af1c2c3692214a46fc08874"
+    },
+    {
+      "path": "tasks/tasks-0001-prd-clipverti.md",
+      "scope": "owner-approval bookkeeping and append-only logs",
+      "sha256": "81af9c5f663329b1a9758bec7bd556bab40d1c390bd4e7dac02bc3b17bd53c8e"
+    },
+    {
+      "path": "docs/task-2.15/accessibility-baseline.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "dc2797a7e365af0e4f1d1938063e0d51afff6f46f0f18a006511f3957b4aec66"
+    },
+    {
+      "path": "docs/task-2.15/build-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "bf80ecdc20ad02f5f65b33666c2e9105773d9b1a9f9963bfa9cd549f7cafe4d1"
+    },
+    {
+      "path": "docs/task-2.15/check-dialog-contrast-only.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "8368c049863646f75818983fce7971c431f1785afb08a5e41fd29fb8e7454fe8"
+    },
+    {
+      "path": "docs/task-2.15/check-native.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2f1c4ee164f3d863d19e03ecb63cf9ce30c11cba20bfe747eb149365c7ee0897"
+    },
+    {
+      "path": "docs/task-2.15/check-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "706ee07edcd43d1d9232cb449f40920a41f74563764f202dd410b4355d1a12d0"
+    },
+    {
+      "path": "docs/task-2.15/check-rendered-contrast-keyboard.proposed.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "33ad07edce1997ecf523f2fea834350e909bcb035e6f52b07d5e568299c2598e"
+    },
+    {
+      "path": "docs/task-2.15/check-rendered-contrast.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "33ad07edce1997ecf523f2fea834350e909bcb035e6f52b07d5e568299c2598e"
+    },
+    {
+      "path": "docs/task-2.15/check-shell-dark-desktop.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "144b68022b5b5efdb20c654e2317d33625cd33429ade54e8a16418a39cc82afb"
+    },
+    {
+      "path": "docs/task-2.15/check-shell-readiness.proposed.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "8a1835883a97c0086615a9a79f1eb1e2554a3085c788bff02d21152f1c8711f5"
+    },
+    {
+      "path": "docs/task-2.15/check-shell.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "8a1835883a97c0086615a9a79f1eb1e2554a3085c788bff02d21152f1c8711f5"
+    },
+    {
+      "path": "docs/task-2.15/completion-review.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "01526b4c200d62a7b69a7f09531ec0fdd62c5f71bc75acd90f062d3b8a8e3b6e"
+    },
+    {
+      "path": "docs/task-2.15/contrast-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "7d15adfbe6bbc3047650de735350bea5abb9f2d79747e4e0f97cf58c12a6b2f4"
+    },
+    {
+      "path": "docs/task-2.15/delete-1440-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "940ae1585b8a671c076a3e29564187710933bb8314888fc9df42d00e7f67f5fb"
+    },
+    {
+      "path": "docs/task-2.15/delete-1440-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "9af31186e6c97097a58a04d35050557f84395075fda7336896275293d0d5108c"
+    },
+    {
+      "path": "docs/task-2.15/delete-320-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e8acac7a7e7f9b3f9c6ca8e13982d22346c23065718876c97988f9b499ebcaf9"
+    },
+    {
+      "path": "docs/task-2.15/delete-320-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "924941603f05c8cfaf100f8d62644cd582994bf9e1f3992f35ddcc27fd2f5acb"
+    },
+    {
+      "path": "docs/task-2.15/delete-390-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e912ceb07102a836df1205db8de676804163c5cc8e5b0b644b28f970cbf91156"
+    },
+    {
+      "path": "docs/task-2.15/delete-390-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e985a6d2bc7cb68a7e59ce78cc0a11cf31e76a57fc401d4177f3fafa74869ee1"
+    },
+    {
+      "path": "docs/task-2.15/diagnostic-server-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "f5f07e093c1116a05870da33f2acafb3f1dc7f1985a42efcdb59a4d339f77e31"
+    },
+    {
+      "path": "docs/task-2.15/dialog-contrast-final.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2de969bdfafce988361ca535194baa1456101e9f86ef47944688cada4ab65adc"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-1440-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e4ebb90be874fa5c68096868f82fd425ad6083adbe815f2c077fd098c6dbba30"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-1440-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "1abb511b7285a3957da75ea2c480f116b1fe0279079cca57f7a8d8cae4a41459"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-390-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "273e9d77f05158aca1f768fb2f31b5b3dc1d70569c35059870b801029f0966f0"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-390-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "59415b31073bd051595a94909a5b0e79dd5036171aeecfb7fef3b0da9ab5a992"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-modality-applied.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "9b7578fe8ba411f1793081236b474357692a71d21c90d60900858483c05786c2"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-modality-proposal.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "5801f9b6fb0b6715f54c969477d8c6ddceaee55f906282d8f9430e2c140dbff0"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-modality-recovery-proposal.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "8503ce8eee6a7c0df5e14b9bd5015103ff61a6da8a86a6a67e097a16daf5de1a"
+    },
+    {
+      "path": "docs/task-2.15/dialog-focus-modality.proposed.diff",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "b7ceccff4033c9c967e66de5b99011c88cb43606d1585cb80d364ac4ba55f6b5"
+    },
+    {
+      "path": "docs/task-2.15/dialog-native-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "1470331006ab526db028fa8c39bbc6409fc69fb1e4e84161854db9d281ec3598"
+    },
+    {
+      "path": "docs/task-2.15/final-fixture-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "3378591594765133405e53906dd704d036c152e29d7f4b1ac445c2e2e4242f69"
+    },
+    {
+      "path": "docs/task-2.15/final-native-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "65965eb632e547073e3527b584a3e1bbe885f351a6a4082d5f4a63acfef3b964"
+    },
+    {
+      "path": "docs/task-2.15/final-validation-summary.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "bf0d057a516a348153d019a9108c3f478b28dbb7b755d64e96e713d29067a036"
+    },
+    {
+      "path": "docs/task-2.15/fixture-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "3a3ba354891af87f5a258527e55671b6a434eb2e027883e491e25c66ff783f94"
+    },
+    {
+      "path": "docs/task-2.15/harness/bootstrap.ts",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e27f6482832098b1b19582f5b8e399df77d3a2517ca2d3ab00fc3f74c41be860"
+    },
+    {
+      "path": "docs/task-2.15/harness/gallery.css",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "56edadba7bfc9c5ff056667c35056942a0f80132b3a699e5bddfdbe1716adc94"
+    },
+    {
+      "path": "docs/task-2.15/harness/gallery.tsx",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2ed1ba85d29a2f777f9bb4d464b26690c88cd6452e007ff5fac018cf2a20f0ac"
+    },
+    {
+      "path": "docs/task-2.15/harness/index.html",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "7443ce8b6b45dc7abfc9c166dbfd81b978e172f11bc147c9798c3a492e10083a"
+    },
+    {
+      "path": "docs/task-2.15/harness/vite.config.ts",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "070ade624744b23f404818505db07640d84b185773617d96d39cd35fa6bd02a4"
+    },
+    {
+      "path": "docs/task-2.15/implementation-plan.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "88d8cc8822bdce91a556313c1fcca286719740b7b4ff7b3cf0e463f11cafc3e5"
+    },
+    {
+      "path": "docs/task-2.15/login-1440-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "ea59f199a5ca090cbe369c3d2f1250999745d5d7eb68086c6888530b54d591d6"
+    },
+    {
+      "path": "docs/task-2.15/login-1440-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "f60081d401829805b3fdbad1da16ee690fbd42be094ca213ef691e45b41a71a0"
+    },
+    {
+      "path": "docs/task-2.15/login-320-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "d03fcdb351419e9f9260b696f76fc3f5a430570056e91f6016314f7e3ed3097e"
+    },
+    {
+      "path": "docs/task-2.15/login-320-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "b29c56928c50d9e027e601d4593628e02ce42ee84ff5366eb46b6fd47fe115c9"
+    },
+    {
+      "path": "docs/task-2.15/login-390-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "e00909cba2b0a65db679532ac01d2782e7ebaa3dc306572ce144fdf27072b3ca"
+    },
+    {
+      "path": "docs/task-2.15/login-390-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2aec01b7bb05864de099c8caf3774b91b97b7e713ab4932f8d78755bd4931322"
+    },
+    {
+      "path": "docs/task-2.15/native-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "6380ce27249cb801e8d263984214b204515564f570a27dea80abe1e2293dfbfc"
+    },
+    {
+      "path": "docs/task-2.15/native-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "100630b42faf880a8d2f943768c02c719a6f14e5c357af82ac52bb06cc0342df"
+    },
+    {
+      "path": "docs/task-2.15/rendered-contrast-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "804ef14d4c43b93aedb8013c798e77b1faff2365048e72de078a7e9f161b1c6d"
+    },
+    {
+      "path": "docs/task-2.15/rendered-contrast-summary.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "777a58f9f125e047fa1145dd4589247f577e9d6ff4246ff7d8455c1c90822763"
+    },
+    {
+      "path": "docs/task-2.15/shell-1440-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "19a5c2823722c47bcf7dc8bb1ec1fe7a84283b3a84831c5ae7295c73966c576e"
+    },
+    {
+      "path": "docs/task-2.15/shell-1440-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "bf19140844a49b3978ff9e1d2945f7e9bd69b15bc506aefcd1a220b087fd29a5"
+    },
+    {
+      "path": "docs/task-2.15/shell-320-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2c022c8e8f101183ac575007263194e0021aa0c7e2644c38a7cd879d3ea5d12c"
+    },
+    {
+      "path": "docs/task-2.15/shell-320-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "0041b4c3fe9c5547b49d086b4342a0d18d7f9eaa21ba8560dfe585b407c6cff8"
+    },
+    {
+      "path": "docs/task-2.15/shell-390-dark.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "22f9b912661c9b53d8d770692fcbc07bb6f53ac1dc0d2094f22b552724dcadbe"
+    },
+    {
+      "path": "docs/task-2.15/shell-390-light.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "91ad8ed7751cae49ebd9ea86f39e60e386d0d90d146dc50d4bf49ffa008e68e1"
+    },
+    {
+      "path": "docs/task-2.15/shell-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2272ce04ab5bb3cbac59ebfd78abbdb5735280d443d4eef3c5e2aa2901ac258a"
+    },
+    {
+      "path": "docs/task-2.15/shell-initial-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "19ea0238d92b3a3568671c890184cb7a7759abb857df354d5cbdf5835c1d9fb0"
+    },
+    {
+      "path": "docs/task-2.15/shell-retry-checks.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "043ad4289c849ae60ddf5b7e9419355e3a9762304c6fd979a1087d108db1c1d4"
+    },
+    {
+      "path": "docs/task-2.15/skip-readiness-applied.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "4e555d2404068bc8e6900e23780247a18f4fbe1c4a635acf228d619d0ddd970c"
+    },
+    {
+      "path": "docs/task-2.15/skip-readiness-proposal.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2dc0c95723451f3fa0772fdb1c74f0f5280eebca2aa0efcbd2333b704460d936"
+    },
+    {
+      "path": "docs/task-2.15/skip-readiness-recovery-proposal.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "7c0188dd99fb0aa464d17cd34038db42e30bb05212abe1de58a555fd01df793d"
+    },
+    {
+      "path": "docs/task-2.15/skip-readiness.proposed.diff",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "651f5361024eef64ab0a77ba87464054912663b33cb423fa1b4d7975ad0ee0d4"
+    },
+    {
+      "path": "docs/task-2.15/skip-visibility-diagnostic-result.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "5840e30135c2efe1e613cdd107812a94a50f19b6fd4e89654a5659cd5f11dfc5"
+    },
+    {
+      "path": "docs/task-2.15/skip-visibility-diagnostic.png",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "7325df4b3bbefe317190dbfb17e385e2ca430b1b9b56ff15314ea7717d8aee0f"
+    },
+    {
+      "path": "docs/task-2.15/skip-visibility-diagnostic.proposed.cjs",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "2898c0f29f3595dba0dd03c65f02922fba7999bf30a79c1b0d85c1433fc9894f"
+    },
+    {
+      "path": "docs/task-2.15/skip-visibility-recovery-proposal.md",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "6240ec593fdf90a68db5c449a6a17a52f8ac43ccd7509dfe93fde595f9558b79"
+    },
+    {
+      "path": "docs/task-2.15/source-check-output.txt",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "01f4b37a40aa80ca0706a1a56f6ee734255a66b9231e90bb1f6259bd22382f71"
+    },
+    {
+      "path": "docs/task-2.15/verification.json",
+      "scope": "local evidence/fixtures/documentation",
+      "sha256": "036cdb015cc871eb984f76395d64413f43c2fe88c99ea6bde33cb567868dc223"
+    }
+  ]
+}

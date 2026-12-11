@@ -2,13 +2,13 @@
 // Styling: semantic overlay and bounded scrolling surfaces; registry behavior unchanged.
 "use client";
 
-import type * as React from "react";
-import { t } from "../../lib/i18n/en";
 import { cn } from "cn";
+import { XIcon } from "lucide-react";
 import { Dialog as DialogPrimitive } from "radix-ui";
+import type * as React from "react";
 
 import { Button } from "@/components/ui/button";
-import { XIcon } from "lucide-react";
+import { t } from "../../lib/i18n";
 
 function Dialog({
   ...props

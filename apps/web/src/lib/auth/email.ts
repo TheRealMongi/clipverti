@@ -1,4 +1,4 @@
-import { t } from "../i18n/en";
+import { t } from "../i18n";
 export function resendSender(key: string, from: string) {
   if (!key) throw new Error("Email credential required");
   return async (

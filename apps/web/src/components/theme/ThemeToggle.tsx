@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronDown, Monitor, Moon, Sun } from "lucide-react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { normalizeTheme } from "../../lib/theme";
 import { Button } from "../ui/button";
 import {
@@ -32,7 +32,7 @@ export function ThemeToggle({
         <Button
           variant="outline"
           className="appearance-trigger"
-          aria-label={t("loginTheme")}
+          aria-label={t("themeControlLabel")(active.label)}
         >
           <active.Icon aria-hidden="true" />
           <span>{labelMode === "choice" ? active.label : t("loginTheme")}</span>

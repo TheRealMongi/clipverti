@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "credits": [
+        "0 credits",
+        "1 credit",
+        "1,234 credits"
+      ],
+      "region": "Notifications alt+T",
+      "dark": false,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "overrideRegion": "Your account alt+T",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "credits": [
+        "0 credits",
+        "1 credit",
+        "1,234 credits"
+      ],
+      "region": "Notifications alt+T",
+      "dark": true,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "overrideRegion": "Your account alt+T",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "credits": [
+        "0 credits",
+        "1 credit",
+        "1,234 credits"
+      ],
+      "region": "Notifications alt+T",
+      "dark": false,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overrideRegion": "Your account alt+T",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "credits": [
+        "0 credits",
+        "1 credit",
+        "1,234 credits"
+      ],
+      "region": "Notifications alt+T",
+      "dark": true,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overrideRegion": "Your account alt+T",
+      "passed": true
+    },
+    {
+      "health": 200,
+      "manifestLanguage": "en",
+      "offlineLanguage": true,
+      "passed": true
+    }
+  ]
+}

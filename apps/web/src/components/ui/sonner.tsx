@@ -1,23 +1,30 @@
+// Copy: catalog defaults for notification region/close labels; library behavior unchanged.
 // Types: non-null theme assertion for strict optional properties; registry runtime behavior unchanged.
 "use client";
 
-import { useTheme } from "next-themes";
-import { Toaster as Sonner, type ToasterProps } from "sonner";
 import {
   CircleCheckIcon,
   InfoIcon,
-  TriangleAlertIcon,
-  OctagonXIcon,
   Loader2Icon,
+  OctagonXIcon,
+  TriangleAlertIcon,
 } from "lucide-react";
+import { useTheme } from "next-themes";
+import { Toaster as Sonner, type ToasterProps } from "sonner";
+import { t } from "../../lib/i18n";
 
-const Toaster = ({ ...props }: ToasterProps) => {
+const Toaster = ({
+  containerAriaLabel = t("uiNotifications"),
+  toastOptions = { classNames: { toast: "cn-toast" } },
+  ...props
+}: ToasterProps) => {
   const { theme = "system" } = useTheme();
 
   return (
     <Sonner
       theme={theme as NonNullable<ToasterProps["theme"]>}
       className="toaster group"
+      containerAriaLabel={containerAriaLabel}
       icons={{
         success: <CircleCheckIcon className="size-4" />,
         info: <InfoIcon className="size-4" />,
@@ -34,9 +41,8 @@ const Toaster = ({ ...props }: ToasterProps) => {
         } as React.CSSProperties
       }
       toastOptions={{
-        classNames: {
-          toast: "cn-toast",
-        },
+        closeButtonAriaLabel: t("uiCloseToast"),
+        ...toastOptions,
       }}
       {...props}
     />

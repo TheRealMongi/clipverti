@@ -1,5 +1,6 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { loadAppConfig } from "../../../lib/config";
+import { t } from "../../../lib/i18n";
 
 export const dynamic = "force-dynamic";
 
@@ -14,7 +15,7 @@ export async function GET(): Promise<Response> {
     );
   } catch {
     return Response.json(
-      { error: "The service is not ready. Please try again later." },
+      { error: t("serviceUnavailable") },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
   }

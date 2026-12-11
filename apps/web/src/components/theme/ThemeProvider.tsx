@@ -12,8 +12,8 @@ import {
 import {
   applyTheme,
   normalizeTheme,
-  readTheme,
   type ResolvedTheme,
+  readTheme,
   THEME_STORAGE_KEY,
   type ThemeChoice,
 } from "../../lib/theme";

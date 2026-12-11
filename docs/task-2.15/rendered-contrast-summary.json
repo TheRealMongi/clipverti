@@ -1,0 +1,10 @@
+{
+  "cases": 12,
+  "measuredTextSamples": 246,
+  "textContrastFailures": 0,
+  "minimumMeasuredTextRatio": 4.69666146009005,
+  "passingBaseAndMenuFocusMeasurements": 24,
+  "pointerOpenedDialogsWithoutKeyboardIndicator": 4,
+  "runtimeErrors": [],
+  "realOrUnexpectedMutationRequests": 0
+}

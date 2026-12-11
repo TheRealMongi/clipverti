@@ -1,0 +1,28 @@
+{
+  "task": "2.15",
+  "implementationReady": true,
+  "ownerCompletionApproved": true,
+  "taskCheckboxChanged": true,
+  "strictChecksAnd170TestsPassed": true,
+  "buildExit": 0,
+  "receipts": {
+    "checks": "check-output.txt",
+    "build": "build-output.txt",
+    "tokens": "contrast-checks.json",
+    "nativeKeyboard": "native-checks.json",
+    "originalShell": "shell-checks.json",
+    "affectedShellRetry": "shell-retry-checks.json",
+    "originalRendered": "rendered-contrast-checks.json",
+    "replacementDialogs": "dialog-contrast-final.json",
+    "finalSummary": "final-validation-summary.json"
+  },
+  "semanticTokenPairs": 52,
+  "renderedTextSamples": 246,
+  "keyboardFocusMeasurements": 28,
+  "ownedServersStopped": true,
+  "isolatedContextsClosed": true,
+  "realAccountOrEmailActions": false,
+  "deployed": false,
+  "committedOrPushed": false,
+  "limits": ["Current surfaces and representative compositions only", "Computed backgrounds/alpha, not imagery/pixel proof", "Physical devices Task2.17 pending", "Actual screen-reader and full WCAG certification not claimed", "Future screens need their own baseline checks"]
+}

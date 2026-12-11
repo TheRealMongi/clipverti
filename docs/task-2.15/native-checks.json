@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance System\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance System\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance System\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance System\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "passed": true,
+      "menuReturn": true,
+      "emailLabel": 1,
+      "codeAccessible": {
+        "labels": [
+          "Sign-in code"
+        ],
+        "help": "code-help",
+        "type": "numeric",
+        "autocomplete": "one-time-code"
+      },
+      "errorSemantics": true,
+      "cancelFirst": true,
+      "nameReferences": true,
+      "enabled": true,
+      "trapped": true,
+      "deletionReturn": true,
+      "guideTrap": true,
+      "guideReturn": true,
+      "layout": {
+        "lang": "en",
+        "overflow": false,
+        "mains": 1,
+        "unlabelledFields": 0
+      },
+      "loginTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n- main:\n  - heading \"Check your email\" [level=1]\n  - text: local-review@example.invalid\n  - paragraph: Enter the six-digit code we sent you.\n  - text: Sign-in code 0 0 0 0 0 0\n  - textbox \"Sign-in code\" [invalid]: \"000000\"\n  - button \"Continue\"\n  - button \"Send another code in 60s\" [disabled]\n  - button \"Use a different email\"\n  - status:\n    - alert: That code is incorrect or has expired. Please try again or request a new code.\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n- alert",
+      "accountTree": "- banner:\n  - text: Clipverti\n  - 'button \"Appearance: System\"': Appearance\n  - link \"Back to your account\":\n    - /url: /login\n- main:\n  - heading \"Account settings\" [level=1]\n  - paragraph: local-review@example.invalid\n  - paragraph: Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n  - paragraph: Upload-rights confirmations are kept separately while we finalise our retention policy.\n  - button \"Delete account\"\n  - link \"Help\":\n    - /url: mailto:support@clipverti.com\n  - heading \"Install Clipverti\" [level=2]\n  - paragraph: Open Clipverti in its own window, straight from your device.\n  - button \"How to install\"\n  - paragraph: You can keep using Clipverti in your browser.\n- alert"
+    }
+  ],
+  "errors": [],
+  "mockedPosts": 12,
+  "unexpectedMutations": 0,
+  "scope": "Native local pages with intercepted API fixtures only. No real email/signin/deletion or installation."
+}

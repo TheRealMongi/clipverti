@@ -1,7 +1,7 @@
 "use client";
 import { Download, RefreshCw, Share, Smartphone, X } from "lucide-react";
 import { useRef, useState } from "react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { Alert, AlertDescription } from "../ui/alert";
 import { Button } from "../ui/button";
 import { Card, CardContent } from "../ui/card";

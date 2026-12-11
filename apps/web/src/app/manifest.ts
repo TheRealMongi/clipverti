@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { t } from "../lib/i18n/en";
+import { EN_LANGUAGE, t } from "../lib/i18n";
 import palette from "../lib/pwa/palette.json";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
     name: t("productName"),
     short_name: t("productName"),
-    lang: "en",
+    lang: EN_LANGUAGE,
     start_url: "/login",
     scope: "/",
     display: "standalone",

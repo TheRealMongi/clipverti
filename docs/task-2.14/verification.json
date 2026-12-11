@@ -1,0 +1,23 @@
+{
+  "task": "2.14",
+  "implementationReady": true,
+  "ownerCompletionApproved": true,
+  "taskCheckboxChanged": true,
+  "finalBuildExit": 0,
+  "workerRevision": "04d8e536180d2b72",
+  "checks": {
+    "lintFormatTypes": "final-check-output.txt (pass before sandbox test phase)",
+    "suite": "final-test-output.txt (170/170, host subprocess access)",
+    "audit": "final-audit-output.txt (79 files, no findings)",
+    "negativeAuditProbes": "audit-negative-probes.json",
+    "build": "final-build-output.txt",
+    "initialBrowser": "browser-checks.json",
+    "finalBrowser": "final-browser-checks.json",
+    "healthError": "health-error-check.json"
+  },
+  "limits": ["English only", "Focused AST guard plus manual review, not dataflow proof", "Framework error/404 replacements deferred to Task2.18", "Local verification only"],
+  "ownedServersStopped": true,
+  "isolatedContextsClosed": true,
+  "deployed": false,
+  "committedOrPushed": false
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "passed": true,
+      "skip": true,
+      "mainFocus": true,
+      "returned": true,
+      "checkboxFocus": true,
+      "checkboxChecked": true,
+      "switchFocus": true,
+      "switchChecked": true,
+      "last": {
+        "focused": true,
+        "visible": true,
+        "outline": "rgb(112, 184, 255) solid 2px",
+        "solid": true,
+        "opaque": true
+      },
+      "backwards": true,
+      "actionClearance": true,
+      "layout": {
+        "overflow": false,
+        "mainCount": 1,
+        "positiveTabIndex": 0,
+        "animations": []
+      },
+      "tree": "- link \"Skip to content\":\n  - /url: \"#workspace-content\"\n- banner:\n  - link \"Clipverti home\":\n    - /url: /?view=new\n    - text: Clipverti\n  - navigation \"Workspace\":\n    - link \"New project\":\n      - /url: /?view=new\n    - link \"Projects\":\n      - /url: /?view=projects\n  - status: 60 credits\n  - link \"Buy credits\":\n    - /url: /?view=credits\n  - button \"Account\"\n- main:\n  - heading \"Create your next clip\" [level=1]\n  - paragraph: Start with a video. We’ll help you find the moments that matter.\n  - list \"Your progress\":\n    - listitem: Upload\n    - listitem: Pick platforms\n    - listitem: Review and download\n  - region \"Choose your video\":\n    - heading \"Drop your video here\" [level=2]\n    - paragraph: Drag a video into this space, or choose it from your files.\n    - button \"Choose a video\"\n    - paragraph: \"Your next step: choose where to share it.\"\n  - paragraph: Local layout fixture only. File selection stays on this device; no upload or processing service is connected.\n  - text: Local draft title\n  - textbox \"Local draft title\":\n    - /placeholder: Type to verify keyboard clearance\n  - paragraph: This field checks that resizing the shell preserves one content instance.\n  - text: Local checkbox Keyboard-only fixture; no rights confirmation is recorded.\n  - checkbox \"Local checkbox Keyboard-only fixture; no rights confirmation is recorded.\"\n  - text: Local switch\n  - switch \"Local switch\"\n  - button \"Last content control\"\n- region \"Page actions\":\n  - strong: Choose a video to continue\n  - text: Your project actions stay within reach.\n  - button \"Generate clips\" [disabled]"
+    }
+  ],
+  "errors": [],
+  "scope": "Isolated fixture; keyboard/menu/label/focus/scroll baseline, no actual account or uploads."
+}

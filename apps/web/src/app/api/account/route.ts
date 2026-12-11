@@ -1,7 +1,7 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import type { AccountEnvironment } from "../../../lib/account/deletion";
 import { handleAccount } from "../../../lib/account/handler";
-import { t } from "../../../lib/i18n/en";
+import { t } from "../../../lib/i18n";
 export const dynamic = "force-dynamic";
 async function dispatch(request: Request) {
   try {

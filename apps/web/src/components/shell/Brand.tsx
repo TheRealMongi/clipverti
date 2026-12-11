@@ -1,4 +1,4 @@
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { Button } from "../ui/button";
 
 export function Brand({ href }: { href: `/${string}` }) {

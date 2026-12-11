@@ -1,4 +1,4 @@
-import { t } from "./i18n/en";
+import { t } from "./i18n";
 
 export type ShellPage = "new" | "projects" | "credits" | "account";
 export type ShellDestinations = Readonly<Record<ShellPage, `/${string}`>>;
@@ -20,10 +20,9 @@ export function balancePresentation(balance: CreditBalance): {
   ) {
     return { status: "unavailable", text: t("shellCredits") };
   }
-  const amount = new Intl.NumberFormat("en-US").format(balance.credits);
   return {
     status: "ready",
-    text: `${amount} ${balance.credits === 1 ? t("shellCreditUnit") : t("shellCreditsUnit")}`,
+    text: t("shellCreditBalance")(balance.credits),
   };
 }
 

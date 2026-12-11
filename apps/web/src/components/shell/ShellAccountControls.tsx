@@ -1,6 +1,6 @@
 "use client";
 import { LogOut } from "lucide-react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { ThemeToggle } from "../theme/ThemeToggle";
 import { Button } from "../ui/button";
 import { useShellActions } from "./ShellContext";

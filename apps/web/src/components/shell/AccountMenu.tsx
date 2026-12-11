@@ -7,7 +7,7 @@ import {
   Settings2,
   Sun,
 } from "lucide-react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import { normalizeTheme } from "../../lib/theme";
 import { useAppearance } from "../theme/ThemeProvider";
 import { Avatar, AvatarFallback } from "../ui/avatar";

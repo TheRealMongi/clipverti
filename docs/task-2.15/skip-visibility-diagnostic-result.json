@@ -1,0 +1,24 @@
+{
+  "samples": [
+    {
+      "elapsed": 49,
+      "focused": true,
+      "activeTag": "A",
+      "activeText": "Skip to content",
+      "top": 8,
+      "bottom": 60,
+      "left": 16,
+      "right": 173.671875,
+      "transform": "none",
+      "transition": "1e-05s",
+      "outline": "rgb(112, 184, 255) solid 2px",
+      "visibility": "visible",
+      "hasFocus": true,
+      "ready": "true",
+      "visible": true
+    }
+  ],
+  "mainFocus": true,
+  "visibilityObserved": true,
+  "scope": "Single dark desktop diagnostic; no broad test retry or app changes."
+}

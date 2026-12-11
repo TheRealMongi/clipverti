@@ -1,0 +1,372 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "account deletion dialog",
+      "passed": true,
+      "measurement": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "account deletion dialog",
+      "passed": true,
+      "measurement": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "account deletion dialog",
+      "passed": true,
+      "measurement": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "24px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "16px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(99, 99, 102)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              1,
+              1,
+              1
+            ],
+            "ratio": 17.014735210873155,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(28, 28, 30)",
+            "fontSize": "14px",
+            "background": [
+              0.9490196078431372,
+              0.9490196078431372,
+              0.9686274509803922
+            ],
+            "ratio": 15.247942489892495,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(99, 99, 102)",
+            "ratio": 5.9878059136906066,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 5.8027084510249685,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "account deletion dialog",
+      "passed": true,
+      "measurement": {
+        "text": [
+          {
+            "text": "Delete your account?",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "24px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 3,
+            "passed": true
+          },
+          {
+            "text": "Your projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "16px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Upload-rights confirmations are kept separately while we finalise our retention policy.",
+            "color": "rgb(182, 182, 184)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 8.40392973531054,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Type DELETE to confirm",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.10980392156862745,
+              0.10980392156862745,
+              0.11764705882352941
+            ],
+            "ratio": 15.626445165292282,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "Cancel",
+            "color": "rgb(245, 245, 247)",
+            "fontSize": "14px",
+            "background": [
+              0.24479815455594,
+              0.24479815455594,
+              0.25500961168781233
+            ],
+            "ratio": 9.729527645386169,
+            "minimum": 4.5,
+            "passed": true
+          },
+          {
+            "text": "placeholder: DELETE",
+            "color": "rgb(182, 182, 184)",
+            "ratio": 5.2325571058987155,
+            "minimum": 4.5,
+            "passed": true
+          }
+        ],
+        "outline": {
+          "style": "solid",
+          "width": "2px",
+          "alpha": 1,
+          "ratio": 8.093459706099669,
+          "passed": true
+        },
+        "failures": [],
+        "limits": "Computed text colors composited over ancestor background fills; no image/backdrop/pixel or physical-screen-reader certification."
+      }
+    }
+  ],
+  "errors": [],
+  "mutations": 0,
+  "scope": "Exactly four keyboard-opened dialog measurements; base/menu matrices not repeated."
+}

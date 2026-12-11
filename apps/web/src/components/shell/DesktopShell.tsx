@@ -1,5 +1,5 @@
 import { FolderOpen, Plus } from "lucide-react";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 import type {
   CreditBalance,
   ShellDestinations,

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "textFilesScanned": 121,
+  "candidateFiles": 152,
+  "findings": [],
+  "scope": "Changed/untracked publication candidates; configured private values and provider/private-key patterns; values never emitted."
+}

@@ -20,7 +20,7 @@ import { Button } from "../../components/ui/button";
 import { Card, CardContent, CardHeader } from "../../components/ui/card";
 import { Input } from "../../components/ui/input";
 import { Label } from "../../components/ui/label";
-import { t } from "../../lib/i18n/en";
+import { t } from "../../lib/i18n";
 
 const responseSchema = z.discriminatedUnion("state", [
   z.object({ state: z.literal("active"), email: z.email() }),

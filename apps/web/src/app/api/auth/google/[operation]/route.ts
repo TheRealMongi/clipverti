@@ -4,7 +4,7 @@ import {
   type GoogleEnvironment,
   handleGoogle,
 } from "../../../../../lib/auth/google-handler";
-import { t } from "../../../../../lib/i18n/en";
+import { t } from "../../../../../lib/i18n";
 export const dynamic = "force-dynamic";
 async function dispatch(
   request: Request,

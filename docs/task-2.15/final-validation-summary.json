@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "baseAndMenuCases": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "shell",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "login",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "screen": "account",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "shell",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "login",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "screen": "account",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "shell",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "login",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "screen": "account",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "shell",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "login",
+      "baseAndMenuPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "screen": "account",
+      "baseAndMenuPassed": true
+    }
+  ],
+  "dialogCases": 4,
+  "measuredTextSamples": 246,
+  "minimumMeasuredTextRatio": 4.69666146009005,
+  "textFailures": 0,
+  "focusMeasurements": 28,
+  "minimumMeasuredFocusRatio": 5.200161133879987,
+  "focusFailures": 0,
+  "semanticTokenPairs": 52,
+  "nativeMobileTargetsBelow44px": [],
+  "nativeKeyboardMatrix": "native-checks.json (6 passed)",
+  "shellKeyboardMatrix": "shell-checks.json (5 passed plus unresolved case superseded by shell-retry-checks.json single pass)",
+  "scope": "Final results reuse successful base/menu measurements and replace only four modality-incorrect dialog measurements. Historical failed receipts preserved."
+}

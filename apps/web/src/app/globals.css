@@ -172,6 +172,37 @@
   *::after {
     animation-duration: 0.01ms;
     transition-duration: 0.01ms;
+    animation-iteration-count: 1;
+    scroll-behavior: auto;
+  }
+}
+
+/* Solid keyboard focus complements vendor rings on every semantic surface. */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+/* Keyboard scrolling must leave focused content clear of fixed shell chrome. */
+.shell-content :focus-visible {
+  scroll-margin-block-start: calc(
+    var(--shell-header-height) +
+    var(--shell-safe-top) +
+    var(--spacing) *
+    4
+  );
+  scroll-margin-block-end: calc(
+    var(--shell-tabs-height) +
+    var(--shell-action-height, 0px) +
+    var(--shell-safe-bottom) +
+    var(--spacing) *
+    10
+  );
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline-color: Highlight;
   }
 }
 

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { t } from "../i18n";
 import { keyedHash, randomCode, randomToken } from "./crypto";
 import type { AuthDatabase } from "./database";
 import { takeRateLimit } from "./rate-limit";
@@ -13,7 +14,7 @@ export const verifySchema = z.object({
 });
 export class RateLimitError extends Error {
   constructor(readonly retryAfter: number) {
-    super("Please wait before trying again.");
+    super(t("authRate"));
   }
 }
 export interface AuthDependencies {

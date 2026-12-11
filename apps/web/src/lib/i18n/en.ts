@@ -1,3 +1,6 @@
+export const EN_LANGUAGE = "en";
+export const EN_LOCALE = "en-US";
+
 export const en = {
   accountRetryRequest: "Try again",
   accountSettings: "Account settings",
@@ -127,7 +130,13 @@ export const en = {
   dropzoneBusy: "Preparing your video…",
   dropzoneNext: "Your next step: choose where to share it.",
   uiClose: "Close",
+  uiNotifications: "Notifications",
+  uiCloseToast: "Close toast",
+  serviceUnavailable: "The service is not ready. Please try again later.",
   uiPreviousSlide: "Previous slide",
+  uiCarousel: "carousel",
+  themeControlLabel: (choice: string) => `Appearance: ${choice}`,
+  uiSlide: "slide",
   uiNextSlide: "Next slide",
   shellHome: "Clipverti home",
   shellWorkspace: "Workspace",
@@ -138,8 +147,8 @@ export const en = {
   shellAccount: "Account",
   shellYourAccount: "Your account",
   shellBuyCredits: "Buy credits",
-  shellCreditUnit: "credit",
-  shellCreditsUnit: "credits",
+  shellCreditBalance: (credits: number) =>
+    `${new Intl.NumberFormat(EN_LOCALE).format(credits)} ${credits === 1 ? "credit" : "credits"}`,
   shellLoadingCredits: "Loading credits",
   shellBalanceUnavailable: "Credits balance unavailable",
   shellSignOut: "Sign out",

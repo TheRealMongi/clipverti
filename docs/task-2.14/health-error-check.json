@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "status": 503,
+  "cacheControl": "no-store",
+  "body": {
+    "error": "The service is not ready. Please try again later."
+  }
+}
