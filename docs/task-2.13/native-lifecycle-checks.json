@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "mode": "lifecycle",
+      "passed": true,
+      "lifecycleTrace": [
+        {
+          "checkpoint": "native activation",
+          "at": 1796989989281,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": null,
+          "activeUrl": null,
+          "controller": null,
+          "waiting": null,
+          "notice": false
+        },
+        {
+          "checkpoint": "native activation",
+          "at": 1796989989604,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": "activated",
+          "activeUrl": "http://127.0.0.1:8787/sw.js",
+          "controller": null,
+          "waiting": null,
+          "notice": false
+        },
+        {
+          "checkpoint": "fresh page control",
+          "at": 1796989990145,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": "activated",
+          "activeUrl": "http://127.0.0.1:8787/sw.js",
+          "controller": "http://127.0.0.1:8787/sw.js",
+          "waiting": null,
+          "notice": false
+        },
+        {
+          "checkpoint": "waiting update",
+          "at": 1796989990918,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": "activated",
+          "activeUrl": "http://127.0.0.1:8787/sw.js",
+          "controller": "http://127.0.0.1:8787/sw.js",
+          "waiting": null,
+          "notice": false
+        },
+        {
+          "checkpoint": "waiting update",
+          "at": 1796989991167,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": "activated",
+          "activeUrl": "http://127.0.0.1:8787/sw.js",
+          "controller": "http://127.0.0.1:8787/sw.js",
+          "waiting": "http://127.0.0.1:8787/_pwa-native-update.js",
+          "notice": true
+        },
+        {
+          "checkpoint": "real update notice",
+          "at": 1796989991170,
+          "url": "http://127.0.0.1:8787/account",
+          "visibility": "visible",
+          "scope": "http://127.0.0.1:8787/",
+          "activeState": "activated",
+          "activeUrl": "http://127.0.0.1:8787/sw.js",
+          "controller": "http://127.0.0.1:8787/sw.js",
+          "waiting": "http://127.0.0.1:8787/_pwa-native-update.js",
+          "notice": true
+        }
+      ]
+    }
+  ],
+  "mutations": "No real account or installation operations"
+}

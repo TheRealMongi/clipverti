@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "existing8ComponentsPreserved": true,
+  "existingDependencyVersionsPreserved": true,
+  "newRegistryFiles": {
+    "apps/web/src/components/ui/scroll-area.tsx": "436777583f300e9fb0ca9df97ce9d1ca45443b7513273f39d27c6183b99db396",
+    "apps/web/src/components/ui/slider.tsx": "c427312448882a4e504d0e8c9367cd309ebedb19c40d64b511b7fa02e62fd370",
+    "apps/web/src/components/ui/table.tsx": "749b0501e97591f8d7c9ef81366d636e4b47857a15a28e6cf3b87841232e74bf",
+    "apps/web/src/components/ui/sonner.tsx": "2dd975ad2170ba2570b00e58713dcbda90f26a7fffdaceb1ef7255f450c2d2a6",
+    "apps/web/src/components/ui/switch.tsx": "afd5b6e6b9c2bcd42ee164a39ca18c342b2d7a2dfedd29da3065dc37021090e8",
+    "apps/web/src/components/ui/resizable.tsx": "c45c4e1a32aefb83d60406366e2368b9d8a6e772406f8b964154e7202d6304f7",
+    "apps/web/src/components/ui/dialog.tsx": "77a618a32ecbd9320bd17920441726c0b9f5c10a94abb820326644b5b2b66113",
+    "apps/web/src/components/ui/skeleton.tsx": "4c2af7fa9c645358a0fb188779deab6f0b981733b62befc25e18aaebea1350dc",
+    "apps/web/src/components/ui/toggle-group.tsx": "f0dcdf5d73ec55d4700d530c86611d12dd9071f5cf04d5f2def16757f1381d37",
+    "apps/web/src/components/ui/form.tsx": "9631b0cf991b09a48094b9a1c4c719725f392e890d06df5e9778c30fcef4bca9",
+    "apps/web/src/components/ui/progress.tsx": "11470bfbc6c80a4b198a1c00b6ea6300f5b29990fdd2ac36921d1f30eb2d4aa4",
+    "apps/web/src/components/ui/drawer.tsx": "e59b86f6e28f48567a2225265e97f611d11775396dc092cf405613fbf5834d3c",
+    "apps/web/src/components/ui/badge.tsx": "59953420d01d23d172b4e32583426db153ff09226e2d460d53526b9f25282801",
+    "apps/web/src/components/ui/dropdown-menu.tsx": "87408de0dcf226dd5dac9ca9535ed2f1ebd4bc5418f8f6fcdcb2884610a6307e",
+    "apps/web/src/components/ui/carousel.tsx": "7cb0820eb976544895da1efa2b7d350bd73e65586c62c0a7fad9a6896c9fdb8d",
+    "apps/web/src/components/ui/checkbox.tsx": "822b3036f883e950fe76cf78ac2710cbbca4512e7012c03c346845b7710bd232",
+    "apps/web/src/components/ui/separator.tsx": "b5b5460e5337c2d5f361c1512001615b2e5eacb38c7449a4418bb9ddb47c4bba",
+    "apps/web/src/components/ui/radio-group.tsx": "e36464d09f7339a1803610f5a016d7822aaa7ecab306230e6fc7c329ec799df9",
+    "apps/web/src/components/ui/avatar.tsx": "036b8f39d9f42962a9eedd097103c90450d58a50ea55c693896c4cea4b5953a4",
+    "apps/web/src/components/ui/sheet.tsx": "9af6a0da7258746624346506c3ff98c9e300ceb10ef17ca079a1c8c5d5090814",
+    "apps/web/src/components/ui/toggle.tsx": "5fb58fc5f5da383322cbad37bfe275eec4a1b035efed9f922b4fb28cd2851040",
+    "apps/web/src/components/ui/tooltip.tsx": "e94530dd6877132d5eda73f6fb0d217f345477232f140f2ca6e024d790177f6a"
+  },
+  "newDependencies": {
+    "@hookform/resolvers": "7.0.13",
+    "embla-carousel-react": "8.6.0",
+    "next-themes": "0.4.6",
+    "react-hook-form": "7.93.0",
+    "react-resizable-panels": "4.27.2",
+    "sonner": "2.0.8",
+    "vaul": "1.1.2"
+  },
+  "buttonAndLabelOverwriteDeclined": true
+}

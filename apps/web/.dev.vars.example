@@ -1,0 +1,2 @@
+# Local-only bindings. Keep credentials in an ignored .dev.vars file.
+NEXTJS_ENV=development

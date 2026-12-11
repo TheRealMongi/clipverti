@@ -1,0 +1,19 @@
+{
+  "environment": "production",
+  "passed": true,
+  "checks": [
+    "Account page served",
+    "Unauthenticated account read rejected",
+    "Account response not cached",
+    "Unauthenticated delete rejected",
+    "Cross-origin delete rejected",
+    "Invalid confirmation rejected",
+    "Unsupported method rejected",
+    "Session endpoint remains protected",
+    "Existing sign-in options preserved",
+    "No public scheduled-cleanup trigger"
+  ],
+  "authenticatedDeletes": 0,
+  "emailsSent": 0,
+  "realAccountsDeleted": 0
+}

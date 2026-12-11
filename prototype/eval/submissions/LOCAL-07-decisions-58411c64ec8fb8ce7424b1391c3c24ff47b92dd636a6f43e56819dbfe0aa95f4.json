@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-07",
+  "reviewer": "owner",
+  "blindPicksSha256": "db0b87d528e4223f9b607737923de4bcc72ec45565b2d3f121dc200aec6463c1",
+  "selectionSha256": "2690d8200f7be50170594ee53d75c4d56d6c25f3e174895817fc9e5262e96379",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-02T20:35:03.914Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": true,
+      "reason": "It cuts abruptly but expresses a full thought."
+    },
+    {
+      "rank": 2,
+      "keep": false,
+      "reason": "It tells that part of the story from the middle and doesn't finish it."
+    },
+    {
+      "rank": 3,
+      "keep": true,
+      "reason": "I loved this one. I wish it could have been extended to tell the whole story about working with the animals, but it still works even where it cuts."
+    },
+    {
+      "rank": 4,
+      "keep": true,
+      "reason": "I love the change/cut from the vertically-centred wide to the full-on vertical shot. It's cut cleanly on both sides."
+    },
+    {
+      "rank": 5,
+      "keep": false,
+      "reason": "I don't consider it remarkable in any way, and the part of the story she's telling is not fully expressed in the marked timecodes."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "Keep only the trimmed version ending at 11:34, not the original endpoint near 11:35."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "Remove the original; keep only the version trimmed to 12:56. It's her filmmaking origin story, and I like it."
+    },
+    {
+      "rank": 8,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 16:21. It shows that she really was called to be a filmmaker, leaving a nine-year finance career to start from scratch and climb the ladder in the creative space."
+    },
+    {
+      "rank": 9,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version from 31:33 to 32:47. It is the full reasoning behind the relationship between African mythology and the concept of Ubuntu."
+    }
+  ]
+}

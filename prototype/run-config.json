@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "transcriptIndexPath": "outputs/transcripts/corpus-c5ca501c42975cc5a647abb95df0d1f30f27e6acf33b37aa7f949e29f717b23e.json",
+  "analysisIndexPath": "outputs/transcripts/analysis-corpus-03c47a61981d2db6ca9b5c37e405a549fde3ac6dcbd3f199935d0c1c8ba735c1.json",
+  "approvedSelectionOverrides": [
+    {
+      "inputId": "LOCAL-04",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-04-owner-reviewed-d678b2a88b786b5f0997b45ab760878da19f22d320bb3b50205a9bdf627f728e.json",
+      "sha256": "42f60f38df54b3fc960f1385a068d592e5796a455ca26c2f370eb4c14d00dd64",
+      "reason": "Owner-approved rank-6 replacement; report model-only and amended results separately."
+    }
+  ],
+  "selectionWindowRevisions": [
+    {
+      "inputId": "ADDED-06",
+      "firstWindowEnd": 300.083,
+      "reason": "Owner approved complete-word first-window extension by 0.083 seconds on 2026-10-18; retain failed baseline responses and distinguish this revised trial."
+    }
+  ],
+  "savedSelections": [
+    {
+      "inputId": "LOCAL-04",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-04-sectioned-913c3f2309474f32748dfa3b8577e5bd1f91db385f8fa51b689610055afb2959/result.json",
+      "sha256": "7151e5bc3a1f3daa72a8f43b4c676a62630879390d238d1d73f15dd59bd2ba70"
+    },
+    {
+      "inputId": "LOCAL-05",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-05-sectioned-c50a6d1db0ec417fdb3d36036e34b5657fbef9df262cdb47b577eb5e1130de49/result.json",
+      "sha256": "cc6384674f6d1accfc25cf19ffbb60b087a9d6bab2bfc3506e44f9f2a3659bf0"
+    },
+    {
+      "inputId": "LOCAL-07",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-07-sectioned-b7de3b6f773f4be276e7705f6fab070d83df2a2a7ab7c1acd57892af1fad710f/result.json",
+      "sha256": "2690d8200f7be50170594ee53d75c4d56d6c25f3e174895817fc9e5262e96379"
+    },
+    {
+      "inputId": "LOCAL-09",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-09-sectioned-c56acc48cd3142d1c1f28ee4017823ea1cce5c763b2c56d13c12258b8c3760ca/result.json",
+      "sha256": "134dfb5bbb6dc4602cc9fedad293672c6a5829cd1375a11c753e6c94053de9a4"
+    },
+    {
+      "inputId": "LOCAL-08",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-08-sectioned-c759b57407f333041f0652559584c0371e37832986e5085a8d15f60e3c7f416a/result.json",
+      "sha256": "de9ce9e55b6cd89b819b8c349fe96a53dc333651079c5381f6bb87f03fdc81e7"
+    },
+    {
+      "inputId": "LOCAL-10",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-10-sectioned-8ee3cb09e0c2db1e5ae3ef03d9cca240a59461f402ed4ca7df8ecd4a860e3052/result.json",
+      "sha256": "1e97fe07bdaab438e1c9576b6995732c9feb666a2c99e83e66b1a349b406eca2"
+    },
+    {
+      "inputId": "ADDED-10",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-10-sectioned-d7418ff3caa0d7385044211db9d6baf1e603ad86f8400a36415bc6c1f7d8065e/result.json",
+      "sha256": "22fc9770fbc601954b8df53e05af2d3014df3f160c6c06a346b04650adcfef03"
+    },
+    {
+      "inputId": "ADDED-06",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-4fcb30e2484cf99f362c0f9dda6fe7123db1bc393fba297ff5f3d1d6d3b58eab/result.json",
+      "sha256": "eca9dee645fda54f7a27a7bf3fa9dcb6ad9c6208e6ea814ef0e04167a8415467"
+    },
+    {
+      "inputId": "LOCAL-11",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-11-sectioned-7acf13e8d97ae472963ce390afc788eb3d2bd5fe4547c3f984a3e531788bdfaa/result.json",
+      "sha256": "5353b563a5aca03767175710d9f143c6fc78a27d432bc3eb60a379ab234ec76a"
+    }
+  ]
+}

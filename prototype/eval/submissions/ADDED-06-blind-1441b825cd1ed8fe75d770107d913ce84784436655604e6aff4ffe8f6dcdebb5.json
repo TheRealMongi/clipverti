@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "ADDED-06",
+  "sourceSha256": "c2958b8689cfe46709812ae537c1e5a48ece047120d9aee374667ba39a9be1c9",
+  "sourceDuration": 3721.272,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-05T10:13:35.515Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 355,
+      "end": 445,
+      "reason": "Harold meets young Mike, who is the only witness to what he just did to Marie Kembar. Harold tries to hit Mike in the head with a crowbar but misses his opportunity."
+    },
+    {
+      "rank": 2,
+      "start": 260,
+      "end": 350,
+      "reason": "Dr Valonius narrates the murder of Marie Kembar as Harold Dunlop carries it out."
+    },
+    {
+      "rank": 3,
+      "start": 198,
+      "end": 241,
+      "reason": "Dr Valonius shows off his clairvoyance power by warning Marie Kembar of a sharp upcoming curve on the route, and she ignores his warning to her own peril."
+    },
+    {
+      "rank": 4,
+      "start": 92,
+      "end": 112,
+      "reason": "Albeit dated, an interesting way to introduce the clairvoyant, Doctor Valonius."
+    },
+    {
+      "rank": 5,
+      "start": 117,
+      "end": 198,
+      "reason": "We are introduced to the inciting incident: potential internal conflict for Marie Kembar, the woman on the train who will be the murder victim, between her former fiance and current fiance; external conflict with her current fiance about him never leaving his room and always keeping to himself; and her dread of train rides."
+    }
+  ]
+}

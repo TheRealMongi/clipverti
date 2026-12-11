@@ -1,0 +1,11 @@
+review_order,candidate_key,source_seconds,elapsed_seconds,cpu_seconds,gpu_seconds,local_worker_reported_billed_usd,scope
+1,section-1-rank-1,58.992000000000004,52.00695285999973,128.725489,0,0,local development only; not hosted production cost
+2,section-4-rank-3,36.43700000000001,29.006732880006894,68.898259,0,0,local development only; not hosted production cost
+3,section-6-rank-3,77.21000000000004,70.60985116500524,145.261281,0,0,local development only; not hosted production cost
+4,section-7-rank-2,72.73900000000003,56.15070907698828,136.788586,0,0,local development only; not hosted production cost
+5,section-7-rank-3,70.00299999999993,53.515029226997285,130.13417800000002,0,0,local development only; not hosted production cost
+6,section-8-rank-1,37.4380000000001,33.62455993100593,75.39193499999999,0,0,local development only; not hosted production cost
+7,section-8-rank-2,32.23199999999997,30.42414235699107,65.067271,0,0,local development only; not hosted production cost
+8,section-9-rank-1,88.82200000000012,76.8061925630027,169.055017,0,0,local development only; not hosted production cost
+9,section-11-rank-2,29.563000000000102,25.134771685989108,57.909307999999996,0,0,local development only; not hosted production cost
+10,section-11-rank-3,28.76299999999992,24.760073104000185,59.363761000000004,0,0,local development only; not hosted production cost

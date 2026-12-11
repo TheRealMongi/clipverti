@@ -1,0 +1,25 @@
+{
+  "inputId": "LOCAL-04",
+  "reviewer": "owner",
+  "variant": "raw_model",
+  "kept": 6,
+  "candidates": 10,
+  "keepRate": 0.6,
+  "meetsProposedKeepTarget": true,
+  "independentTopFiveMatched": 3,
+  "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+  "matches": [
+    {
+      "appRank": 2,
+      "editorRank": 1
+    },
+    {
+      "appRank": 3,
+      "editorRank": 3
+    },
+    {
+      "appRank": 6,
+      "editorRank": 4
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Task 2.1 — application workspace ready for review
+
+Deliverable: a reproducible four-package pnpm foundation for building the web app, orchestrator, processing service and shared code. The owner explicitly authorised Tasks 2–3 alongside quality validation; Tasks 4–6 remain gated.
+
+Created the four package manifests and TypeScript configurations, root package scripts, pnpm workspace/lockfile, strict shared TypeScript defaults, Biome lint/format configuration, Vitest discovery configuration, editor settings, root onboarding README and dependency/build/secret ignore rules. Web and service packages link the local shared package with workspace:*. Prototype tools and saved evidence retain their existing npm environment.
+
+Pinned pnpm 12.23.0 and Node 24; TypeScript 5.9.3, Vite 8.3.4, Vitest 5.0.4 and Node types 24.10.1 retain the already validated prototype tool versions. Biome 2.6.10 supplies linting and formatting; public registry version and official configuration checked before installation. Source references: [pnpm workspace documentation](https://pnpm.io/workspaces), [Biome quick start](https://biomejs.dev/installation/quick-start/). Public dependency installation used disabled lifecycle scripts and a workspace-local package store.
+
+Verification: pnpm check exits 0 (session 80248): lint, formatting, strict TypeScript across the root and all four packages, then Vitest startup/discovery. Independent TypeScript configuration inspection verifies strict/noUncheckedIndexedAccess/exactOptionalPropertyTypes/noEmit for every package; local shared symlinks verified. Frozen-lockfile offline reinstall passes. The first offline reinstall was blocked only by the sandbox's read-only pnpm operation-lock location; rerunning with the required filesystem permission succeeded without network or scripts.
+
+Scope limitation: this configuration task contains no product source in the four packages yet. Root tooling is actually typechecked; the package configurations are ready for later source. Vitest intentionally permits the current empty app test suite; no product-test pass or working app is claimed. No placeholder product routes or fake processing handlers were added merely to make checks pass. Next app implementation is Task 2.2; UI, auth, uploads, Cloudflare resources and deployment are not delivered by Task 2.1.
+
+Machine-readable evidence: task-2.1-verification.json. Owner approved completion on 2026-12-08 under dev-prompt.md Step E; Task 2.1 is marked complete.
+
+Files delivered: package.json, pnpm-workspace.yaml, pnpm-lock.yaml, tsconfig.base.json, tsconfig.json, biome.json, vitest.config.ts, .editorconfig, README.md; package.json and tsconfig.json under each of apps/web, services/orchestrator, services/processing and packages/shared; docs/task-2.1-review.md and docs/task-2.1-verification.json. Modified .gitignore for workspace artifacts and local secrets. Configuration is real and validated; no product stubs, TODOs or placeholder handlers. UI/device checks are not applicable to this non-UI foundation task.

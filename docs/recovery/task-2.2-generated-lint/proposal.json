@@ -1,0 +1,23 @@
+{
+  "status": "prepared_not_applied",
+  "failureSession": 21655,
+  "exitCode": 1,
+  "failureStage": "pnpm check / lint",
+  "cause": "Biome scans generated .next/.open-next artifacts from prior build because apps/** includes them and VCS ignore integration is disabled.",
+  "target": "/media/dlaminimongi/Storage/devs/clipverti/biome.json",
+  "beforeSha256": "937541995b17ebb308787f813823b5f1fe1c0661b7b0c780413fd67372fc436d",
+  "preparedSnapshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/recovery/task-2.2-generated-lint/biome.json.snapshot",
+  "afterSha256": "08c17324be056aa818f66524cd4bfa46370b7da1c211b7e319264fc9b242818d",
+  "newFilesIncludesExclusions": [
+    "!!**/.next",
+    "!!**/.open-next",
+    "!!**/.wrangler"
+  ],
+  "authoredSourceStillIncluded": true,
+  "lintRulesChanged": false,
+  "typescriptRulesChanged": false,
+  "compilerApiSettingAlreadyApplied": true,
+  "newBuildRetriesPerformed": 0,
+  "buildRetriesRemainingInPreparedScope": 1,
+  "newExternalCallsProposed": 0
+}

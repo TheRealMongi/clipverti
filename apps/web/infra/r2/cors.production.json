@@ -1,0 +1,13 @@
+{
+  "rules": [
+    {
+      "allowed": {
+        "origins": ["https://app.clipverti.com"],
+        "methods": ["PUT", "GET", "HEAD"],
+        "headers": ["Content-Type", "Range"]
+      },
+      "exposeHeaders": ["ETag", "Content-Range", "Accept-Ranges"],
+      "maxAgeSeconds": 3600
+    }
+  ]
+}

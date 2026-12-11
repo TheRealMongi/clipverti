@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Name: clipverti.com\nID: 02d313f4-112f-4acb-8abf-97c5b32fbabf\nStatus: verified\nRegion: eu-west-1\nSending: enabled\nReceiving: disabled\nOpen Tracking: false\nClick Tracking: false\nCreated at: 2026-12-08 20:51:01.174788+00"
+    },
+    {
+      "type": "text",
+      "text": "DNS Records:\n\nDKIM (TXT):\n  Name: resend._domainkey\n  Value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDG3hw5NU5nCEl0NSNJEiCcYZMnGjXjTVEdCp1AWgGj2HLN7x9R7Vai5GpUaP3u/y7DBSfYmJyvyETPychXVmQ4e6fMuSiwoNppP9XZPyv61q0OvG3kyIKzn66U1CS1HXlRnTYg3rs44ugZaePn9jIWi6TqqIWRI5XBcC4oAa5WTQIDAQAB\n  TTL: Auto\n  Status: verified\n\nSPF (MX):\n  Name: send\n  Value: feedback-smtp.eu-west-1.amazonses.com\n  TTL: Auto\n  Status: verified\n  Priority: 10\n\nSPF (TXT):\n  Name: send\n  Value: v=spf1 include:amazonses.com ~all\n  TTL: Auto\n  Status: verified\n\nSPF (CNAME):\n  Name: rsend\n  Value: send.forge.rmta.net\n  TTL: Auto\n  Status: verified"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

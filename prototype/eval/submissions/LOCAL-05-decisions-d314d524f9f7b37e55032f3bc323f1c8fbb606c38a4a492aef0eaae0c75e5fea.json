@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-05",
+  "reviewer": "owner",
+  "blindPicksSha256": "531ae54874b1481101761248f2b7846ca84b2acff01a3c9bba94f0ca9f0b408b",
+  "selectionSha256": "cc6384674f6d1accfc25cf19ffbb60b087a9d6bab2bfc3506e44f9f2a3659bf0",
+  "variant": "raw_model",
+  "submittedAt": "2026-10-18T20:50:14.935Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": false,
+      "reason": "Only the owner-proposed extended version is worth keeping; remove the original 03:02–03:32 proposal."
+    },
+    {
+      "rank": 2,
+      "keep": false,
+      "reason": "It is already covered in the previous clip (the owner's proposed extended version)."
+    },
+    {
+      "rank": 3,
+      "keep": false,
+      "reason": "It's just introductory banter."
+    },
+    {
+      "rank": 4,
+      "keep": true,
+      "reason": "It speaks to following your own dreams and not your parents' dreams for you."
+    },
+    {
+      "rank": 5,
+      "keep": true,
+      "reason": "It's a key moment in the discussion."
+    },
+    {
+      "rank": 6,
+      "keep": true,
+      "reason": "Touches on something that seems out of context but is essential to the subject at hand, creativity."
+    },
+    {
+      "rank": 7,
+      "keep": true,
+      "reason": "Expresses and preaches empathy."
+    },
+    {
+      "rank": 8,
+      "keep": true,
+      "reason": "Teaches breaking unhealthy productivity habits."
+    },
+    {
+      "rank": 9,
+      "keep": true,
+      "reason": "Cuts are clean and it makes sense by itself. The only issue is that some of the cuts are too quick."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Keep only the extended version ending at 26:13, not the original 24:58–25:46 proposal."
+    }
+  ]
+}

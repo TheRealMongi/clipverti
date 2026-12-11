@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-12-08T00:47:56.862275+00:00",
+  "status": "domain_only_migration_verified_complete",
+  "domain": "clipverti.com",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationZoneId": "6f996bb3f5775d1390e28abbd18b73c7",
+  "browserOverviewTitle": "clipverti.com | clipverti.com | Sandiledlmn@gmail.com's Account | Cloudflare",
+  "zoneOverviewConfirmation": "Your domain is now protected by Cloudflare",
+  "domainRegistrationStatus": "Active",
+  "registrationExpiryPreviouslyVerified": "2027-10-13",
+  "zonePlan": "Free",
+  "recursiveNameservers": [
+    "cora.ns.cloudflare.com",
+    "kanye.ns.cloudflare.com"
+  ],
+  "authoritativeTxtServersVerified": [
+    "cora.ns.cloudflare.com",
+    "kanye.ns.cloudflare.com"
+  ],
+  "txtRecord": {
+    "type": "TXT",
+    "name": "clipverti.com",
+    "content": "\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\"",
+    "ttl": 3600,
+    "proxied": false
+  },
+  "oldWorkerAndBucketMigrated": false,
+  "oldWorkerAndBucketDeletedByAgent": false,
+  "appDeployed": false,
+  "task2_2Complete": false,
+  "approvalReviewRetry": "The previously blocked overview navigation now executed successfully after owner retry instruction."
+}

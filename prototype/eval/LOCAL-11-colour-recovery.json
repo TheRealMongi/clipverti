@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "stage": "colour_render_recovery_proposal",
+  "inputId": "LOCAL-11",
+  "status": "fix_applied_corrected_renders_verified_full_run_active",
+  "recordedAt": "2026-11-06T10:17:08.528031+00:00",
+  "baselineClip": {
+    "path": "prototype/outputs/rendering/LOCAL-11-rank-1-271394745439becd2387d851497e63f87d6e92cba2862a31b9c8044cf69e68d1.mp4",
+    "sha256": "393624bade8a6ade30516aebe9639469d933444d6a4a7b13a46187e52b954bf8"
+  },
+  "userScreenshot": "/home/dlaminimongi/Pictures/Screenshot from 2026-11-06 12-04-21.png",
+  "observedSourceFormat": {
+    "pixelFormat": "yuv420p10le",
+    "colourSpace": "bt709",
+    "transfer": "bt709",
+    "range": "tv"
+  },
+  "diagnosticPreview": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/reviews/LOCAL-11/colour-diagnostic-921635c82b9a6482beacc9c848935b9fa67633e0981375f9b7b37628f1d25162.mp4",
+    "sha256": "921635c82b9a6482beacc9c848935b9fa67633e0981375f9b7b37628f1d25162",
+    "scope": "Temporary diagnostic only; not substituted into the baseline evaluation."
+  },
+  "diagnosticFrameComparison": {
+    "clipTimeSeconds": 5.48,
+    "sourceTimeSeconds": 6.2,
+    "cropX": 823,
+    "cropWidth": 609,
+    "baselineMeanAbsoluteRGBError": 87.22041919849536,
+    "trialMeanAbsoluteRGBError": 1.534851345486111,
+    "referenceMethod": "Software-decode source, normalize to target yuv420p, apply same static crop/scale; compare decoded RGB against encoded clip at matched frame."
+  },
+  "diagnosticFrameCount": 702,
+  "timingAndFullDecodePassed": true,
+  "proposedFix": "Normalize to target yuv420p at filter-graph entry before dynamic cropping and splitting; retain existing dimensions, timestamps, source intervals and audio.",
+  "requiredRegressionCoverage": [
+    "10-bit SDR input with odd crop coordinates",
+    "Dynamic transitions between crop and blurred-background layouts",
+    "8-bit input compatibility",
+    "Decoded RGB fidelity against the corresponding source crop",
+    "Original frame timing, duration and audio checks"
+  ],
+  "preserveOriginalRemoveDecision": true,
+  "rerenderScope": "Affected LOCAL-11 outputs as separately recorded corrected technical revisions.",
+  "fullVerificationResume": {
+    "session": 20448,
+    "observedExitCode": 143,
+    "cause": "unknown",
+    "checkpointPath": "prototype/outputs/pipeline/corpus-363f1a7cb91875bf594d5e0999bb6142a07931406300f38eda245ab545847b39.json",
+    "completedSources": [
+      "LOCAL-04",
+      "LOCAL-05",
+      "LOCAL-07",
+      "LOCAL-09",
+      "LOCAL-08"
+    ],
+    "proposedAction": "Resume the saved full nine-source verification after the fix; use saved model selections and make no new inference requests."
+  },
+  "approvedAt": "2026-11-06T10:35:47.989448+00:00",
+  "approvalText": "Approved; linked diagnostic preview is perfect.",
+  "appliedAt": "2026-11-06T10:35:47.989448+00:00",
+  "correctedRenderIndex": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/rendering/corpus-3f4b5d766cfb678bc0f2888129bf9e6c26818d447de8c02e75a3cbcf5df755d2.json",
+    "sha256": "f0323caa1fe35834cb3f02937b6c175bbf4e8c43da42551c77168035aae16f39"
+  },
+  "independentAudit": {
+    "path": "prototype/outputs/pipeline/LOCAL-11-technical-015b955e75fb36d4fccf82002a28c380f4dd7c3bb16e8248a76ccde311beb79b.json",
+    "sha256": "015b955e75fb36d4fccf82002a28c380f4dd7c3bb16e8248a76ccde311beb79b"
+  },
+  "officialFirstClipMatchesApprovedPreview": true,
+  "secondClipRGBComparison": {
+    "rank": 10,
+    "sourceTimeSeconds": 3668.4,
+    "clipTimeSeconds": 2.119999999999891,
+    "baselineMeanAbsoluteRGBError": 91.00658094618055,
+    "correctedMeanAbsoluteRGBError": 1.3298502604166667
+  },
+  "fullVerificationSession": 55350,
+  "tests": {
+    "typecheckPassed": true,
+    "vitestPassed": 105,
+    "pythonPassed": 36
+  }
+}

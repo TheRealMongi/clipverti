@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "variantsCompleted": 4,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "checksReachedFinalScreenshot": true,
+      "modalFocusEscapeReturnPassed": 4,
+      "evidence": "docs/task-2.10/browser/gallery-1440-light.png",
+      "sha256": "a2f199e0eafe68a675c6c6940b9c5d36223c5451916612ab74678389ebd1228d",
+      "source": "Prepared runner writes this screenshot only after all assertions for the variant; batch transport ended before aggregate result"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "checksReachedFinalScreenshot": true,
+      "modalFocusEscapeReturnPassed": 4,
+      "evidence": "docs/task-2.10/browser/gallery-1440-dark.png",
+      "sha256": "5e2927e3fab0e00cfcb6909b0e110ed4082c84563cb97f282310bdb362f2502c",
+      "source": "Prepared runner writes this screenshot only after all assertions for the variant; batch transport ended before aggregate result"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "allRequiredPrimitivesRendered": true,
+      "customControlsPassed": true,
+      "modalFocusEscapeReturnPassed": 4,
+      "themeMenuPassed": true,
+      "startupScriptBeforeReactPassed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "allRequiredPrimitivesRendered": true,
+      "customControlsPassed": true,
+      "modalFocusEscapeReturnPassed": 4,
+      "themeMenuPassed": true,
+      "startupScriptBeforeReactPassed": true
+    }
+  ],
+  "note": "Desktop completion derived from runner final-screenshot checkpoints after assertions; phone receipts returned directly. Theme behaviour checked separately.",
+  "productionMutations": 0
+}

@@ -1,0 +1,14 @@
+{
+  "environment": "preview",
+  "attempts": 1,
+  "googleAccountChooserReached": true,
+  "googleEmailOnlyConsentConfirmed": true,
+  "callbackReturnedToApp": true,
+  "signedIn": false,
+  "sessionStatus": 401,
+  "googleStatus": 401,
+  "aggregateAfterAttempt": {"states": 0, "identities": 0, "users": 1, "activeSessions": 0},
+  "rootCause": "not_established",
+  "emailsSent": 0,
+  "productionChanged": false
+}

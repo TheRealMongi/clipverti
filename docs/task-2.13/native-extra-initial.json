@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "stage": "native activation",
+  "error": "Error: page.evaluate: Target page, context or browser has been closed",
+  "completed": [
+    {
+      "mode": "registration-denied",
+      "passed": true
+    },
+    {
+      "mode": "standalone",
+      "passed": true
+    }
+  ],
+  "observed": null
+}

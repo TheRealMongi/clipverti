@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "path": "docs/task-2.10/browser/themes.cjs",
+      "originalSha256": "048410a358eced7c9abae709d0a0a0745e3a932f0431d7ed42bcda69c1507fcd",
+      "snapshot": "docs/recovery/task-2.10-roving-focus/themes.cjs",
+      "replacementSha256": "25f5c4cc69b11d7237d590f9435684f579f5959e3cda3e6ac323486d92d96cfb"
+    },
+    {
+      "path": "docs/task-2.10/browser/themes-remaining.cjs",
+      "originalSha256": "ce2ef133cf873a4312965157af590b3dfa3a366a16bc8b9484638e53ffc6c572",
+      "snapshot": "docs/recovery/task-2.10-roving-focus/themes-remaining.cjs",
+      "replacementSha256": "96348ae773db07427f91e6468bad6bfee3c53fce8df46199294be06984cb721c"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

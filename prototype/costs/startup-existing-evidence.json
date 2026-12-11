@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "ap-lHYpz5Uc2buytF8DKOiifx",
+  "modalSDK": "1.4.3",
+  "scope": "Existing first/warm ASR timestamps only; no new provider processing.",
+  "providerStartupSeconds": null,
+  "reason": "Pure provider boot time is not separated. FunctionCallList remains unavailable; a later read-only TaskGetInfo lookup using the known container ID recovered the provider timestamp intervals below. Client ASR intervals still combine transfer, readiness, inference and return.",
+  "lookupOutcomes": [
+    {
+      "method": "AppGetObjects",
+      "outcome": "UnimplementedError: Method not implemented"
+    },
+    {
+      "method": "AppGetLayout",
+      "outcome": "Succeeded; function identifiers retrieved"
+    },
+    {
+      "method": "FunctionCallList",
+      "outcome": "UnimplementedError: FunctionCallList is not available via the API"
+    },
+    {
+      "method": "TaskGetInfo with known container ID",
+      "outcome": "Succeeded; historical ASR lifecycle timestamps recovered"
+    }
+  ],
+  "modelTimingScope": "Model construction only; faster_whisper import precedes the recorded initialization timestamp.",
+  "calls": [
+    {
+      "label": "first",
+      "path": "prototype/outputs/costs/modal-asr-trial-v3/first.json",
+      "sha256": "e013f248a67823c739522562a1dcf6ec8bc669b3b96d7163dfa7e7e772263d41",
+      "containerIdentity": "94c4ab0f-3d52-4e18-ad23-7eb1fdd5dae9",
+      "sameContainerAsFirst": null,
+      "clientElapsedSeconds": 64.15110421180725,
+      "handlerElapsedSeconds": 20.26753282546997,
+      "outsideHandlerSeconds": 43.88357138633728,
+      "recordedModelConstructionSeconds": 1.5053861141204834
+    },
+    {
+      "label": "warm",
+      "path": "prototype/outputs/costs/modal-asr-trial-v3/warm.json",
+      "sha256": "cde0cf364147b7bcaa8bf2308eccc45620f38b745a7625c31d77750a2ab98e95",
+      "containerIdentity": "94c4ab0f-3d52-4e18-ad23-7eb1fdd5dae9",
+      "sameContainerAsFirst": true,
+      "clientElapsedSeconds": 48.563443660736084,
+      "handlerElapsedSeconds": 19.482305765151978,
+      "outsideHandlerSeconds": 29.081137895584106,
+      "recordedModelConstructionSeconds": 1.5053861141204834
+    }
+  ],
+  "supplementalKnownContainerLookup": {
+    "appId": "ap-lHYpz5Uc2buytF8DKOiifx",
+    "containerId": "ta-01M81G26JRW7K0MK2P13F2SS0R",
+    "enqueuedAt": 1795346733.80793,
+    "startedAt": 1795346737.768202,
+    "finishedAt": 1795346822.320534,
+    "gpuType": "A10G",
+    "enqueuedToStartedSeconds": 3.9602720737457275,
+    "startedToFinishedSeconds": 84.55233192443848,
+    "scope": "Provider timestamp intervals for the previously completed ASR app; no new ASR call. Not billed GPU seconds."
+  }
+}

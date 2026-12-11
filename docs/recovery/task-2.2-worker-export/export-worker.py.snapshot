@@ -1,0 +1,59 @@
+"""Extract the saved Worker multipart archive without network or code execution."""
+import email.parser
+import email.policy
+import hashlib
+import json
+import subprocess
+from pathlib import Path, PurePosixPath
+
+archive = Path('.cache/migrations/clipverti-source/worker-download-complete.json')
+output = Path('.cache/migrations/clipverti-source/modules')
+raw = json.loads(archive.read_text())['download']
+if not isinstance(raw, str) or '--- TRUNCATED ---' in raw:
+    raise ValueError('Complete, untruncated saved archive required.')
+boundary = raw.splitlines()[0][2:]
+header = ('Content-Type: multipart/form-data; boundary="' + boundary
+          + '"\r\nMIME-Version: 1.0\r\n\r\n')
+message = email.parser.BytesParser(policy=email.policy.default).parsebytes(
+    header.encode() + raw.encode('utf-8'))
+if not message.is_multipart():
+    raise ValueError('Saved archive is not multipart.')
+payloads = {}
+for part in message.iter_parts():
+    name = part.get_param('name', header='content-disposition')
+    if not isinstance(name, str):
+        raise ValueError('Unnamed archive part.')
+    path = PurePosixPath(name)
+    if path.is_absolute() or '..' in path.parts or '\\' in name or name in payloads:
+        raise ValueError('Unsafe or duplicate module name.')
+    body = part.get_payload(decode=True)
+    if not isinstance(body, bytes) or not body:
+        raise ValueError('Empty or undecodable module.')
+    payloads[name] = body
+if set(payloads) != {'worker.js', 'worker.js.map'}:
+    raise ValueError('Archive differs from the diagnosed two-part export.')
+json.loads(payloads['worker.js.map'])
+check = subprocess.run(['node', '--input-type=module', '--check'],
+                       input=payloads['worker.js'], capture_output=True)
+if check.returncode:
+    raise ValueError('Worker syntax validation failed; no modules written.')
+output.mkdir(parents=True, exist_ok=True, mode=0o700)
+output.chmod(0o700)
+records = []
+for name, body in payloads.items():
+    target = output / name
+    if target.exists() and target.read_bytes() != body:
+        raise ValueError('An existing extracted module differs; refusing overwrite.')
+    if not target.exists():
+        with target.open('xb') as handle:
+            handle.write(body)
+    target.chmod(0o600)
+    records.append({'name': name, 'bytes': len(body),
+                    'sha256': hashlib.sha256(body).hexdigest()})
+result = {'archiveSha256': hashlib.sha256(archive.read_bytes()).hexdigest(),
+          'moduleCount': len(records), 'modules': records,
+          'javascriptSyntaxValid': True, 'sourceMapJsonValid': True,
+          'networkRequests': 0, 'workerExecuted': False}
+(output / 'verification.json').write_text(json.dumps(result, indent=2) + '\n')
+(output / 'verification.json').chmod(0o600)
+print(json.dumps(result))

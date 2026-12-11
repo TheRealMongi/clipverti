@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "stage": "timestamp_tail_recovery_proposal",
+  "inputId": "ADDED-06",
+  "status": "recovered_and_rendered",
+  "recordedAt": "2026-11-05T10:43:52.164580+00:00",
+  "diagnosticPath": "prototype/outputs/pipeline/ADDED-06-timestamp-diagnostic-71a4994ef7b573f401e9a3e8fe1c4f42b51f233664e43e14d20745bc485f9e9a.json",
+  "diagnosticSha256": "71a4994ef7b573f401e9a3e8fe1c4f42b51f233664e43e14d20745bc485f9e9a",
+  "sourceFrames": 89191,
+  "timestampedPrefixFrames": 89190,
+  "excludedUntimedTailFrames": 1,
+  "lastVerifiedRawTimestamp": 3720.925542,
+  "latestProposedSafeEndIntervalMax": 561.303,
+  "proposedChanges": [
+    {
+      "file": "prototype/stages/render-frames.py",
+      "behavior": "Permit only a contiguous untimed terminal tail; retain exact timed prefix and original frame indexes. Reject missing timestamps before a later timed frame. Never infer or generate timestamps."
+    },
+    {
+      "file": "prototype/stages/render.ts",
+      "behavior": "Validate and retain explicit excluded-tail metadata from frame planning. Continue requiring both cut boundaries and every rendered frame to be supported by known source timestamps."
+    }
+  ],
+  "unchangedEncoder": "prototype/stages/render.py",
+  "requiredChecks": [
+    "Reject interior missing timestamps, empty timed prefixes and nonmonotonic timestamps.",
+    "Reject cuts requiring an unavailable terminal frame boundary.",
+    "Retain original source bytes and no timestamp interpolation.",
+    "Independently compare the resulting frame plans against the saved diagnostic frame list.",
+    "Render and fully decode only supported proposals; retain seven other boundary flags."
+  ],
+  "taskComplete": false,
+  "approvedAt": "2026-11-05T11:22:15.761154+00:00",
+  "approvalText": "Inner Sanctum\u2019s separate timestamp approved.",
+  "completedAt": "2026-11-05T11:26:53.466478+00:00",
+  "renderIndex": "prototype/outputs/rendering/corpus-55b5abc9a61f02ba3a5c68f504f0906076697d44ea79dca8f9d534dc74687d69.json",
+  "independentAuditPath": "prototype/outputs/pipeline/ADDED-06-technical-08abbadb164b560c54e3eb989bc42d0eb7f5280cde2894f64f63729119864011.json",
+  "independentAuditSha256": "08abbadb164b560c54e3eb989bc42d0eb7f5280cde2894f64f63729119864011",
+  "renderedClips": 3,
+  "verifiedFrames": 2795,
+  "frameReviewCount": 0,
+  "tests": {
+    "typecheckPassed": true,
+    "vitestPassed": 102,
+    "pythonPassed": 35
+  }
+}

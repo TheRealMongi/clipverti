@@ -1,0 +1,12 @@
+{
+  "status": "prepared_not_applied",
+  "snapshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/recovery/task-2.2-hosted-agent/probe.py.snapshot",
+  "snapshotSha256": "6f73306b5c646418aee924cd7e6cac889b4335dd4ce0021db221fc27da8be539",
+  "target": "docs/deployments/task-2.2/probe.py",
+  "exactChange": "Add descriptive Clipverti-Deployment-Check User-Agent to verifier requests",
+  "previewRetriesProposed": 1,
+  "automaticRetries": 0,
+  "productionAlreadyConditionallyApproved": true,
+  "newPaidUsageAuthorised": false,
+  "securitySettingsChanged": false
+}

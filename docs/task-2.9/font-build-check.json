@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source": "apps/web/src/app/layout.tsx",
+  "usesNextFontInter": true,
+  "fontDisplay": "swap",
+  "builtInterFontAssets": [
+    "apps/web/.open-next/assets/_next/static/media/ab9845246b4c52db-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/cf0b9ca3797ca3ed-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/247f518b374dfebf-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/df744196b66eb53f-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/67d05234e2c78330-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/5d8150c9c1980af3-s.woff2",
+    "apps/web/.open-next/assets/_next/static/media/586e57b3d60ee73a-s.p.woff2"
+  ],
+  "fontsServedFromAppAssets": true,
+  "scope": "Existing validated application build; token-only HTML does not load next/font classes."
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-11-04T23:02:47.989Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-08-blind-42f820fdc312684d84d7610417f95f2a7df8c899a8a3a9fe879e2b4acac38717.json",
+    "sha256": "580b3fd28d2ff9b5a3f363cd5a836bbeb0d95a24666414b1262555bbf8f3753d"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-08-sectioned-c759b57407f333041f0652559584c0371e37832986e5085a8d15f60e3c7f416a/result.json",
+    "sha256": "de9ce9e55b6cd89b819b8c349fe96a53dc333651079c5381f6bb87f03fdc81e7"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-08-decisions-c0f03e7863bf9c6a09ce877a7423689060450a3cc09aa665bb8e00307e7f087e.json",
+    "sha256": "0c35d980e6279f2435ee68a8c3c1fd18afd91cd46e663872959cc20768baba20"
+  },
+  "assessmentScope": "Nine finished original renders and one source passage; content approval does not resolve the remaining technical boundary flag.",
+  "technicalStatus": {
+    "renderedOriginalClips": 9,
+    "renderedKeepCount": 4,
+    "renderedRemoveCount": 5,
+    "unresolvedBoundaryProposals": 1,
+    "completeRenderedSource": false
+  },
+  "productPreferences": [
+    {
+      "rank": 5,
+      "preference": "Make frequent shot changes optional in the full app.",
+      "status": "recorded_not_implemented",
+      "receivedAt": "2026-11-04T22:48:50.437304+00:00"
+    }
+  ],
+  "result": {
+    "inputId": "LOCAL-08",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 5,
+    "candidates": 10,
+    "keepRate": 0.5,
+    "meetsProposedKeepTarget": false,
+    "independentTopFiveMatched": 0,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": []
+  },
+  "taskComplete": false
+}

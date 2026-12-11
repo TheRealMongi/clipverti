@@ -1,0 +1,6 @@
+{
+  "approved": true,
+  "snapshotSha256": "e1f1a90366237e001d401803518fc7e2c714209dd51669bb14b3a3db253d5fac",
+  "status": "approved_checks_build_and_diagnostic_complete",
+  "verification": "docs/task-2.5/ui-local-verification.json"
+}

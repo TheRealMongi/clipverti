@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-11",
+  "sourceSha256": "de169fe1b8bcb39428804c330beb077ae58a11e7dc54187a9428c2f941ca5edf",
+  "sourceDuration": 3899.488,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-05T23:05:30.945Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 399,
+      "end": 475,
+      "reason": "The traitors agree on Bella's murder. Bella receives the traitors' murder letter, reads it, and says her goodbyes."
+    },
+    {
+      "rank": 2,
+      "start": 245,
+      "end": 265,
+      "reason": "Funny brief exchange between Rob and Ross, joined by a few other players."
+    },
+    {
+      "rank": 3,
+      "start": 613,
+      "end": 660,
+      "reason": "“You can’t trust Hannah,” says Miranda as she uncovers a new theory suspecting Hannah of being a traitor based on a supposed lie she told."
+    },
+    {
+      "rank": 4,
+      "start": 2086,
+      "end": 2108,
+      "reason": "Discussions and theories about potential traitors; Julie and Hannah's names come up."
+    },
+    {
+      "rank": 5,
+      "start": 2292,
+      "end": 2377,
+      "reason": "A snippet of the beginning of the round-table banishment discussion."
+    }
+  ]
+}

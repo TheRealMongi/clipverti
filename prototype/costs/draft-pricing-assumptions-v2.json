@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "checkedOn": "2026-11-23",
+  "status": "draft_not_launch_approved",
+  "currency": "USD",
+  "creditSourceMinutes": 1,
+  "paidCreditsExpire": false,
+  "targetMargin": 0.6,
+  "stageUSDPerSourceMinute": {
+    "transcription": 0.0044,
+    "analysis": 0.0004,
+    "selection": 0.0008,
+    "rendering": 0.0181,
+    "storageAndTransfer": 0.001,
+    "orchestrationAndEmail": 0.001,
+    "startup": 0.0003,
+    "variableSupport": 0.001
+  },
+  "retryAndUnmeasuredMultiplier": 1.25,
+  "budgetUSDPerSourceMinute": 0.035,
+  "paymentFeeRate": 0.05,
+  "paymentFixedUSD": 0.5,
+  "checkoutTaxRateAssumption": 0.2,
+  "refundAndDisputeReserveRate": 0.02,
+  "trial": {
+    "sourceMinutes": 5,
+    "maximumProjects": 1,
+    "maximumMoments": 3,
+    "exportHeight": 1280,
+    "expiryDays": 7,
+    "watermarkedExports": true,
+    "budgetUSD": 0.15,
+    "stressBudgetUSD": 0.6,
+    "assumedTrialToPayerConversion": 0.1
+  },
+  "packs": [
+    {"name": "Small", "sourceMinutes": 60, "priceUSD": 15},
+    {"name": "Medium", "sourceMinutes": 180, "priceUSD": 35},
+    {"name": "Large", "sourceMinutes": 360, "priceUSD": 65}
+  ],
+  "renderWorkloadAssumptions": {
+    "sourceMinutes": 45,
+    "moments": 10,
+    "secondsPerMoment": 60,
+    "keptMoments": 6,
+    "platformVariants": 6,
+    "encodesPerVariantIncludingEdits": 1.25,
+    "previewResolutionCostMultiplier": 1,
+    "resolutionCostMultiplier": 2.25,
+    "captionAndLayoutCostMultiplier": 2,
+    "sampleUSDPerOutputMinute": 0.003574772093023256
+  },
+  "stressUSDPerSourceMinute": 0.07,
+  "stressTrialToPayerConversion": 0.05,
+  "sources": {
+    "paymentReference": "https://www.paddle.com/pricing",
+    "storageReference": "https://developers.cloudflare.com/r2/pricing/",
+    "marketReference": "https://www.opus.pro/pricing",
+    "deepgramEvidence": "prototype/costs/deepgram-billing-report.json",
+    "analysisEvidence": "prototype/costs/modal-analysis-billing-report.json",
+    "renderEvidence": "prototype/costs/modal-render-billing-report.json",
+    "selectionReference": "prototype/outputs/costs/selection-reference-costs.json"
+  }
+}

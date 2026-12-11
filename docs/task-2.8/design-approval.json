@@ -1,0 +1,19 @@
+{
+  "approvedBy": "Owner approved all four variants",
+  "recordedDate": "2026-12-10",
+  "scope": "Desktop/mobile deletion flow in both themes with retained-confirmation disclosure",
+  "refs": [
+    {
+      "path": "docs/task-2.8/design-proposal.md",
+      "sha256": "ceffbb1f301e482d8b443219b543eb692504f7791efa581aae76cd7299c6acd2"
+    },
+    {
+      "path": "docs/task-2.8/account-delete-design.svg",
+      "sha256": "7e5ab072dabe5eee538928b0dc4d76bb7b2b5bb38589d093d7a6b7a92b223689"
+    },
+    {
+      "path": "docs/task-2.8/account-delete-design.png",
+      "sha256": "b8ed73d3af01ae2844e4d2a616d0bab028bf2f8026e04c69177c7a7066f863e5"
+    }
+  ]
+}

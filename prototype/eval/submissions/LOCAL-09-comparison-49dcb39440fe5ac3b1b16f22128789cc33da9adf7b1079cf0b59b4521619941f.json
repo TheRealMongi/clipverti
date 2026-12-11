@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-11-03T02:52:58.403Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-09-blind-944fd7fbafbc59917c081bb4561532becdd8a6f9e6a820329aa763a9f43a7e8a.json",
+    "sha256": "e850502987bd90905681543a925b599d4b93a900702fae02563476c0d8f2e270"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-09-sectioned-c56acc48cd3142d1c1f28ee4017823ea1cce5c763b2c56d13c12258b8c3760ca/result.json",
+    "sha256": "134dfb5bbb6dc4602cc9fedad293672c6a5829cd1375a11c753e6c94053de9a4"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-09-decisions-033bb5bdf2461ac5e2c8d4eeadaa4a1544ca59594aa090c64ca948a1060b67fb.json",
+    "sha256": "2cb02259c5b0b88f856a3796b362c3197dc2a40e6417550bce6589b14a9ab27a"
+  },
+  "assessmentScope": "Five finished original renders and five source passages; source-content approval does not resolve technical boundary flags.",
+  "technicalStatus": {
+    "renderedOriginalClips": 5,
+    "renderedKeepCount": 3,
+    "renderedRemoveCount": 2,
+    "unresolvedBoundaryProposals": 5,
+    "completeRenderedSource": false
+  },
+  "requestedOwnerAmendments": [
+    {
+      "rank": 2,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It's the foundation of his career in film, involving the African National Congress (ANC), which the reviewer describes as the biggest liberation movement/organisation in Africa.",
+      "requestedTrimEndSeconds": 1,
+      "referenceRenderPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/rendering/LOCAL-09-rank-2-c2ab630ce83d26a693a11c031116871f488a45d4d5af1e1408701b3cdbbce2c3.mp4",
+      "referenceRenderSha256": "5d12cad8d9cf155fd1cee3aa2d60633d738e733e557f65d7dc538ce8440e9da0",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-03T01:59:35.979904+00:00"
+    },
+    {
+      "rank": 6,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Keep the extended 11:05–12:32 version. The earlier 11:05–11:55 request covered South Korea's funding approach only; the preferred range now extends further.",
+      "requestedSourceRanges": [
+        {
+          "start": 665,
+          "end": 752
+        }
+      ],
+      "nominalDurationSeconds": 87,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-03T02:22:34.836275+00:00",
+      "revisedAt": "2026-11-03T02:25:08.008575+00:00"
+    },
+    {
+      "rank": 7,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "I like the thinking that even streaming companies should look beyond their core business to cultivate new audiences, and the issue of audiences' safety between home and the cinema.",
+      "requestedSourceRanges": [
+        {
+          "start": 767,
+          "end": 823
+        }
+      ],
+      "nominalDurationSeconds": 56,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-03T02:32:29.536131+00:00",
+      "revisedAt": "2026-11-03T02:46:37.270502+00:00"
+    },
+    {
+      "rank": 8,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "I like how David tells the story of the former Nigerian so-called Pirateers, their ambition and realisation that they should invest in building cinemas in Nigeria to further their film industry.",
+      "requestedSourceRanges": [
+        {
+          "start": 840,
+          "end": 870
+        }
+      ],
+      "nominalDurationSeconds": 30,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-03T02:35:39.943294+00:00",
+      "revisedAt": "2026-11-03T02:46:37.270502+00:00"
+    },
+    {
+      "rank": 10,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "David discusses the disintegration of the South African film industry into monolithic and tribal groupings, which he says goes against the vision of the South Africa that was fought for.",
+      "requestedSourceRanges": [
+        {
+          "start": 1731,
+          "end": 1775
+        }
+      ],
+      "nominalDurationSeconds": 44,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-03T02:52:58.403Z"
+    }
+  ],
+  "descriptionCorrections": [
+    {
+      "rank": 6,
+      "correction": "This snippet discusses only South Korea's funding approach, not yet South Africa's.",
+      "receivedAt": "2026-11-03T02:22:34.836275+00:00"
+    }
+  ],
+  "result": {
+    "inputId": "LOCAL-09",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 3,
+    "candidates": 10,
+    "keepRate": 0.3,
+    "meetsProposedKeepTarget": false,
+    "independentTopFiveMatched": 0,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": []
+  },
+  "taskComplete": false
+}

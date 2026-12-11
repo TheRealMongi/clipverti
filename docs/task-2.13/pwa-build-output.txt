@@ -1,0 +1,12 @@
+$ node scripts/build-pwa.mjs
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 3 modules transformed.
+
+(!) The public directory feature may not work correctly. outDir /media/dlaminimongi/Storage/devs/clipverti/apps/web/public and publicDir /media/dlaminimongi/Storage/devs/clipverti/apps/web/public are not separate folders.
+
+rendering chunks...
+public/sw.js  2.63 kB
+
+✓ built in 549ms
+Public offline shell and service worker built: 9b28c308c722a24a

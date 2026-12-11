@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-09",
+  "sourceSha256": "2de910be1c12d4412ba79d25a6eb4462e06d65f76e8d2d98098317ae8f907d3a",
+  "sourceDuration": 1871.551565,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-03T01:53:17.657Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 665,
+      "end": 752,
+      "reason": "David shares his research comparing the growth of the South Korean film industry to that of South Africa."
+    },
+    {
+      "rank": 2,
+      "start": 727,
+      "end": 789,
+      "reason": "David talks about the influence of streaming companies and big business in the South African film industry and how they could make a difference compared with their current involvement."
+    },
+    {
+      "rank": 3,
+      "start": 359,
+      "end": 445,
+      "reason": "David talks about the evolution of his documentary into a movie, and the process of getting the movie off the ground."
+    },
+    {
+      "rank": 4,
+      "start": 566,
+      "end": 647,
+      "reason": "David discusses his work in academia and working with young people. The range ends before he begins discussing his research."
+    },
+    {
+      "rank": 5,
+      "start": 258,
+      "end": 337,
+      "reason": "A short snippet of history involving the struggle for democratic freedom and relating to the beginnings of David's film career."
+    }
+  ]
+}

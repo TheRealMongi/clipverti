@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "faceModel": {
+    "name": "YuNet-2023mar",
+    "revision": "47534e27c9851bb1128ccc0102f1145e27f23f98",
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "sizeBytes": 232589,
+    "cachePath": ".model-cache/analysis/face_detection_yunet_2023mar.onnx",
+    "license": "MIT",
+    "licensePath": "licenses/yunet-LICENSE.txt"
+  },
+  "opencv": {
+    "distribution": "opencv-python-headless",
+    "version": "4.13.0.92",
+    "runtimeVersion": "4.13.0",
+    "wheelSha256": "0bd48544f77c68b2941392fcdf9bcd2b9cdf00e98cb8c29b2455d194763cf99e",
+    "metadataSource": "https://pypi.org/pypi/opencv-python-headless/4.13.0.92/json"
+  },
+  "documentation": [
+    "https://docs.opencv.org/4.13.0/df/d20/classcv_1_1FaceDetectorYN.html",
+    "https://ffmpeg.org/ffmpeg-filters.html#scdet",
+    "https://ffmpeg.org/ffmpeg-filters.html#silencedetect"
+  ],
+  "workers": {
+    "3": {
+      "path": "stages/analysis-worker-v3.py",
+      "sha256": "e243279c1f263c4cb34557a7aa68dd3992c717ff4e499d86d7c588f77c2f4764",
+      "purpose": "Exact preserved implementation for validating and reusing completed v3 analyses."
+    },
+    "4": {
+      "path": "stages/analyze.py",
+      "sha256": "ce94c11ef2ce948b6499690926f0efc677d0b0561f8ccbde890d8f46eae2eafd",
+      "purpose": "Records the available video endpoint separately from full source/audio duration."
+    }
+  }
+}

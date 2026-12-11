@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "counts": {
+    "projects": 1,
+    "fixture_projects": 1,
+    "fixture_clips": 1,
+    "fixture_confirmations": 1,
+    "deletion_jobs": 0
+  },
+  "readOnly": true,
+  "fixtureUploadsRepeated": false
+}

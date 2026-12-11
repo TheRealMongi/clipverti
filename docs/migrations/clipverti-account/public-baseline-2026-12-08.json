@@ -1,0 +1,114 @@
+{
+  "capturedAt": "2026-12-07T22:52:43.828205+00:00",
+  "scope": "Public DNS and registrar discovery only; not a complete source-account inventory. Empty DNS answers do not establish absence of internal resources or mailboxes.",
+  "destination": {
+    "email": "sandiledlmn@gmail.com",
+    "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476"
+  },
+  "sourceAccountId": null,
+  "dnsQueries": [
+    {
+      "name": "clipverti.com",
+      "type": "NS",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25211\n;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n;; ANSWER SECTION:\nclipverti.com.\t\t6659\tIN\tNS\tnikon.ns.cloudflare.com.\nclipverti.com.\t\t6659\tIN\tNS\tfrida.ns.cloudflare.com.\n\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "A",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 36729\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "AAAA",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42111\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "MX",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 24267\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "TXT",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49735\n;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n;; ANSWER SECTION:\nclipverti.com.\t\t3600\tIN\tTXT\t\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\"\n\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "CAA",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 65279\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "DS",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 37116\n;; flags: qr aa rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "www.clipverti.com",
+      "type": "CNAME",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 14820\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "app.clipverti.com",
+      "type": "CNAME",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 2619\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    },
+    {
+      "name": "_dmarc.clipverti.com",
+      "type": "TXT",
+      "exitCode": 0,
+      "response": ";; Got answer:\n;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 38828\n;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version: 0, flags:; udp: 65494\n",
+      "stderr": ""
+    }
+  ],
+  "rdap": {
+    "source": "https://rdap.verisign.com/com/v1/domain/clipverti.com",
+    "domain": "CLIPVERTI.COM",
+    "registrars": [
+      {
+        "handle": "1910",
+        "names": [
+          "Cloudflare, Inc."
+        ]
+      }
+    ],
+    "status": [
+      "client transfer prohibited"
+    ],
+    "events": [
+      {
+        "eventAction": "registration",
+        "eventDate": "2026-10-13T21:55:58Z"
+      },
+      {
+        "eventAction": "expiration",
+        "eventDate": "2027-10-13T21:55:58Z"
+      },
+      {
+        "eventAction": "last changed",
+        "eventDate": "2026-10-13T21:55:59Z"
+      },
+      {
+        "eventAction": "last update of RDAP database",
+        "eventDate": "2026-12-07T22:52:30Z"
+      }
+    ]
+  }
+}

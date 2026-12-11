@@ -1,0 +1,13 @@
+$ vitest run
+
+ RUN  v5.0.4 /media/dlaminimongi/Storage/devs/clipverti
+
+
+ Test Files  12 passed (12)
+      Tests  147 passed (147)
+   Start at  09:30:11
+   Duration  7.90s (import 52%, tests 36%, transform 10%, worker 3%)
+
+    Isolate  12 workers spawned · ~209ms startup each (spawn + environment, per file)
+             at least ~2.30s faster with isolate: false — reuses workers across files instead of one per file
+

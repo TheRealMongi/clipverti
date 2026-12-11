@@ -1,0 +1,25 @@
+{
+  "recordedAt": "2026-12-10T13:32:20.363909+00:00",
+  "completionApproval": "Owner explicitly instructed mark task 2.5 complete",
+  "localTestsPassed": 35,
+  "localStrictChecksSession": 53823,
+  "buildSession": 13211,
+  "browserVariantsPassed": 6,
+  "previewChecksPassed": 45,
+  "productionChecksPassed": 11,
+  "maxRealEmailsApproved": 2,
+  "realEmailsAccepted": 2,
+  "productionProbeEmailsSent": 0,
+  "temporarySecretsRemoved": true,
+  "separateCredentialsVerified": true,
+  "sourceBuildHashesStillMatch": true,
+  "qualityGate": "ITERATE; Tasks4-6 remain gated",
+  "evidence": [
+    "hosted/preview-checks.json",
+    "hosted/production-checks.json",
+    "hosted/preview-deployment.json",
+    "hosted/production-deployment.json",
+    "credential-provisioning.json",
+    "ui-local-verification.json"
+  ]
+}

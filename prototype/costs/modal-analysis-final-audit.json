@@ -1,0 +1,90 @@
+{
+  "stage": "modal_analysis_artifact_audit",
+  "verifiedSources": 9,
+  "complete": true,
+  "missingInputIds": [],
+  "workerSha256": "ce94c11ef2ce948b6499690926f0efc677d0b0561f8ccbde890d8f46eae2eafd",
+  "rows": [
+    {
+      "inputId": "LOCAL-04",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-trial/LOCAL-04-result.json",
+      "sha256": "0326158e3a0051568144165640d31b77b2fc0b6491cce5c968203f92d8dfc96a",
+      "elapsedSeconds": 98.611044989,
+      "cpuSeconds": 298.3,
+      "clientSeconds": 360.95383695000055,
+      "remoteCachePath": null
+    },
+    {
+      "inputId": "LOCAL-05",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-trial/LOCAL-05-result.json",
+      "sha256": "b1a9c0f4aa5e87d9e3b636db58766f04c555daf57b50dade9a627d1b381c3afa",
+      "elapsedSeconds": 101.65297638199999,
+      "cpuSeconds": 295.92,
+      "clientSeconds": 320.96532198099976,
+      "remoteCachePath": null
+    },
+    {
+      "inputId": "LOCAL-07",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-trial/LOCAL-07-result.json",
+      "sha256": "290424d6a07820ba00f84241bbf03406dabedd318677e3daab92431adf0da0b6",
+      "elapsedSeconds": 78.160714205,
+      "cpuSeconds": 216.89999999999998,
+      "clientSeconds": 352.40949190599986,
+      "remoteCachePath": null
+    },
+    {
+      "inputId": "LOCAL-09",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-trial/LOCAL-09-result.json",
+      "sha256": "3177ae371d76cbb43fbc2da061556cc9c4a55779f95ae793a807bd37c40a6f12",
+      "elapsedSeconds": 116.96275893800001,
+      "cpuSeconds": 358.9099999999999,
+      "clientSeconds": 438.55926563199955,
+      "remoteCachePath": null
+    },
+    {
+      "inputId": "ADDED-06",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-streamed-recovery/ADDED-06-result.json",
+      "sha256": "53b8ae7dcd8c5d222a5c472d1d7e0cdd1233abf6aa2aa2b51b2852690a1ed1ca",
+      "elapsedSeconds": 130.643922403,
+      "cpuSeconds": 361.42,
+      "clientSeconds": 532.4154423840009,
+      "remoteCachePath": "ADDED-06-12a266d778536f2189dc35e3ae1b0376b2e13981160a982fccb4ab0db3e59c8c.json"
+    },
+    {
+      "inputId": "ADDED-10",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-streamed-recovery/ADDED-10-result.json",
+      "sha256": "00f782ab3761bb4a46ff70af6838680476a5e3e0ff73f4842444a0010c22a6b0",
+      "elapsedSeconds": 43.926353721,
+      "cpuSeconds": 109.63,
+      "clientSeconds": 198.73232055799963,
+      "remoteCachePath": "ADDED-10-ef558315d4a3c9e017dbe07c41c376e80606982e025dcfe03bd699f1ea35f423.json"
+    },
+    {
+      "inputId": "LOCAL-08",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-08-result.json",
+      "sha256": "7544fb74b6c5924113bc7aca6cfd4e0625a6fb3ff9713337d023107464b83686",
+      "elapsedSeconds": 155.074462721,
+      "cpuSeconds": 482.64,
+      "clientSeconds": 706.046453160001,
+      "remoteCachePath": "LOCAL-08-f5ec9d313fb2c73d061f138bc739c918b745f35e693e9a6b5bfaac32f0115dfd.json"
+    },
+    {
+      "inputId": "LOCAL-10",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-10-result.json",
+      "sha256": "db995d55df7edd7ee23d76de09bf6eb0dcd927fefd9caf84757f70a90b8aeeee",
+      "elapsedSeconds": 156.761819572,
+      "cpuSeconds": 496.31999999999994,
+      "clientSeconds": 605.5408240969991,
+      "remoteCachePath": "LOCAL-10-a72dcf2128cee25db7a8f8397227ea7dd2b6d9f902a6bf794ff39d85980d88b1.json"
+    },
+    {
+      "inputId": "LOCAL-11",
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-11-result.json",
+      "sha256": "e376becf422b2f8c8468fb4315ef910a9c392e66c437fa82678c091e1104d060",
+      "elapsedSeconds": 427.980917776,
+      "cpuSeconds": 1068,
+      "clientSeconds": 1170.1107283170022,
+      "remoteCachePath": "LOCAL-11-87b5b318675e0fd4f115d543b4f6b32d8bb086f43c9198be1319bccdb1caad40.json"
+    }
+  ]
+}

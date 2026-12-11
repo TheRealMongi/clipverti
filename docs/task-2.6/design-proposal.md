@@ -1,0 +1,13 @@
+# Task2.6 Google sign-in addition — design approval pending
+
+PRD Req2 (Should). Preserve Task2.5 approved desktop/mobile layouts and existing email-code flow. Four variants in login-design.svg; provider logo is reserved for the exact official asset, not approximated in this board. Final Google control uses official branding guidance/asset with accessible translated label, fixed logo aspect ratio, pill shape and48px touch target. Keep shadcn Button and existing semantic tokens; no alternate component/icon library. Provider-specific brand styling is limited to this control.
+
+Entry screen: “Continue with Google” above email, then “or use email”, then existing email form. Desktop retains introductory column; phone retains one scrolling column/safe areas and no fixed footer. No Google button on email-code entry: “Use a different email” returns to choice screen. Google request disables duplicate starts and shows “Opening Google…”; email option remains available after cancellation/errors. Cancelled/expired/replayed/provider-failure responses show accessible text, no raw OAuth errors/tokens.
+
+Existing-account linking: do not silently merge by matching email. If a new Google identity matches an existing email account, return: “Sign in by email first to connect your Google account.” After email sign-in, the existing session-confirmation screen gains a “Connect Google account” button; provider return must match the signed-in account email and verified Google identity. Success: “Google account connected.” A provider identity linked to another account is rejected; no automatic account merge or email overwrite. Linked returning users sign in directly with verified Google subject. Never ask for a Google password in Clipverti.
+
+Google sign-in uses a full-page provider redirect, no popup reliance on mobile. Return to /login and show actual session confirmation/sign-out as in Task2.5; no fake project page. No marketing/Drive/Gmail permission scopes: proposed openid email only. No credentials, authorization code or ID token in browser storage, rendered status copy or logs. Root theme behavior remains the same; test keyboard focus and errors in both themes/device layouts before rollout.
+
+Owner desktop/mobile approval required under dev-prompt.md before UI code changes. Backend/provider setup can proceed independently. Project creation was separately authorised under sandiledlmn@gmail.com; no billing/paid API activation.
+
+References: https://developers.google.com/identity/branding-guidelines and https://developers.google.com/identity/openid-connect/openid-connect (read during preparation).

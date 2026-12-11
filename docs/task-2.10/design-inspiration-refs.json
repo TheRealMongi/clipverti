@@ -1,0 +1,31 @@
+{
+  "reviewedOn": "2026-12-11",
+  "ownerInstruction": "Remember to look into these folders for design inspiration",
+  "references": [
+    {
+      "path": "stitch_bold_creative_landing_page_dark/screen.png",
+      "sha256": "367553abf83bf7708b5013902af8cf3a03db61d7458700617e5bcfbfe436903f"
+    },
+    {
+      "path": "stitch_bold_creative_landing_page_dark/code.html",
+      "sha256": "8e1dff3a841d809d2cef43baf588219716e41b6c55b0df8e223d4519cbb4ee17"
+    },
+    {
+      "path": "stitch_bold_creative_landing_page_dark/DESIGN.md",
+      "sha256": "4d7adb07857d429a077b8b864636ea04c4e62388f9cc3470da99895c61fdd1eb"
+    },
+    {
+      "path": "stitch_bold_creative_landing_page_light/screen.png",
+      "sha256": "764b80226e47fe0aae17b2fe713c63755c7953e7949640b28ef42c4d1c494052"
+    },
+    {
+      "path": "stitch_bold_creative_landing_page_light/code.html",
+      "sha256": "c46a6f4522877d5625a9d6d57ba86ab9da0bd85082b1d0500a0afb56b9fd9508"
+    },
+    {
+      "path": "stitch_bold_creative_landing_page_light/DESIGN.md",
+      "sha256": "4d7adb07857d429a077b8b864636ea04c4e62388f9cc3470da99895c61fdd1eb"
+    }
+  ],
+  "designApprovalGranted": false
+}

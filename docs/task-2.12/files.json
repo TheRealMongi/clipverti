@@ -1,0 +1,346 @@
+{
+  "task": "2.12",
+  "applicationFiles": [
+    {
+      "path": "apps/web/public/brand/clipverti-mark.svg",
+      "bytes": 417,
+      "sha256": "1782161246a7ca0f058e4462e8e1aa2ada76ac82bb45c4de5e1356cc19aea51e"
+    },
+    {
+      "path": "apps/web/src/app/globals.css",
+      "bytes": 22383,
+      "sha256": "5fd35be3b9df75fb7d618f9938ac728909bdd57b8248f29d7364a74ec26c4680"
+    },
+    {
+      "path": "apps/web/src/app/tokens.css",
+      "bytes": 2617,
+      "sha256": "3030d10637b6ea9fb72149a2ddb61601a1e1cdf1bc52d3660809d5c306cc19b1"
+    },
+    {
+      "path": "apps/web/src/components/shell/AccountMenu.tsx",
+      "bytes": 3017,
+      "sha256": "680488f697dab0e20b823517b82c263809810c044c605eb4d64920f336ad871d"
+    },
+    {
+      "path": "apps/web/src/components/shell/Brand.tsx",
+      "bytes": 520,
+      "sha256": "ae88718ec36933abd55e0d104b27ff9cac24d53b12a98cd222f8cfac920d5c53"
+    },
+    {
+      "path": "apps/web/src/components/shell/CreditChip.tsx",
+      "bytes": 1027,
+      "sha256": "3892bde6d94b64fc740d11160378a200cfb9d759fb5b800b16bbef22ef280383"
+    },
+    {
+      "path": "apps/web/src/components/shell/DesktopShell.tsx",
+      "bytes": 2220,
+      "sha256": "1d9d6feaa7402052e961c40a73afcdbcde1b393804a7f018b77dc738721cc8aa"
+    },
+    {
+      "path": "apps/web/src/components/shell/MobileShell.tsx",
+      "bytes": 1900,
+      "sha256": "272e484369918fb3bcd6863cba4ae167a7a05de2dc86512a7e23acafa05b1ea5"
+    },
+    {
+      "path": "apps/web/src/components/shell/ResponsiveShell.tsx",
+      "bytes": 5432,
+      "sha256": "5917ccb777641e8261220163f31993fbfccefdd1962032dc7fda07114e3602a6"
+    },
+    {
+      "path": "apps/web/src/components/shell/ShellAccountControls.tsx",
+      "bytes": 812,
+      "sha256": "94e8da6fef3341eeda000f029b961b2a1ebd1bade4a81cfa04e215c9781602c8"
+    },
+    {
+      "path": "apps/web/src/components/shell/ShellContext.ts",
+      "bytes": 343,
+      "sha256": "9c2ab67a151be2368bbc8c17fdd117a185042c55fb3be820e86b7a90fcf89a57"
+    },
+    {
+      "path": "apps/web/src/components/theme/ThemeToggle.tsx",
+      "bytes": 2223,
+      "sha256": "acdd0458e4330b757ef2dcfcaa50de535f2bda88bf7155a4ff1d8fbc7ed46aa4"
+    },
+    {
+      "path": "apps/web/src/lib/i18n/en.ts",
+      "bytes": 5455,
+      "sha256": "28bf74ef9fc61c302df3234002ed0c0a04b189c96db68a1a71b6391e3454122a"
+    },
+    {
+      "path": "apps/web/src/lib/shell.test.ts",
+      "bytes": 2350,
+      "sha256": "91e5537d66cd35b4f8b7fde833730123f04b4d228b5ac109750e3138a0a4f167"
+    },
+    {
+      "path": "apps/web/src/lib/shell.ts",
+      "bytes": 1434,
+      "sha256": "03506467f9bc634c56b3058df71bf779029b1271a4c06fea1bd146c2b2259009"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "docs/task-2.12/account-menu-desktop-dark.png",
+      "bytes": 74135,
+      "sha256": "4007ce160ec057125946bfa4470f2a134dc3bd015eb625c00731425b7b08402e"
+    },
+    {
+      "path": "docs/task-2.12/account-menu-desktop-light.png",
+      "bytes": 74653,
+      "sha256": "f16febeb04142ec3dd88bc77c7fc8d2d565039f9e08a858f875b9884ff39d394"
+    },
+    {
+      "path": "docs/task-2.12/account-menu-phone-dark.png",
+      "bytes": 49658,
+      "sha256": "3d495d21880d8607d76b2923cec3fd1e807db0fd10d1771c80d863b2516fe2e1"
+    },
+    {
+      "path": "docs/task-2.12/account-menu-phone-light.png",
+      "bytes": 49940,
+      "sha256": "7b04ef14aeda3ebd894ac65aba2f7b369db777558f5d7448da26e173b7e946e6"
+    },
+    {
+      "path": "docs/task-2.12/build-output.txt",
+      "bytes": 2100,
+      "sha256": "ce7910240c7751fa9657698ffef2485002e41fa4422228365a727dde111b5e52"
+    },
+    {
+      "path": "docs/task-2.12/check-clearances.cjs",
+      "bytes": 5994,
+      "sha256": "941661bcc0629c8a359f1df02d4ad37bf55070c83c2648eaf69088ccbb98854f"
+    },
+    {
+      "path": "docs/task-2.12/check-interactions.cjs",
+      "bytes": 7668,
+      "sha256": "43b1bfcd63de11a4020dd2f03133d50a975ead4ec3fd844a1ed06e9aac8dae28"
+    },
+    {
+      "path": "docs/task-2.12/check-interactions.proposed.cjs",
+      "bytes": 7668,
+      "sha256": "43b1bfcd63de11a4020dd2f03133d50a975ead4ec3fd844a1ed06e9aac8dae28"
+    },
+    {
+      "path": "docs/task-2.12/check-layouts.cjs",
+      "bytes": 3728,
+      "sha256": "f5b50bcc1f9119a74d7ade5d1af12b9cbb7aa2db6952013d8342e9fe80d0a3f9"
+    },
+    {
+      "path": "docs/task-2.12/clearance-checks.json",
+      "bytes": 6941,
+      "sha256": "958f83d211a39e5f30b2a4146517979b7e8f7551d75ae1fa2e4307808717957a"
+    },
+    {
+      "path": "docs/task-2.12/completion-review.md",
+      "bytes": 4695,
+      "sha256": "bf874841268402be20d6aeec24e581495bcd299d1179166401b86084e93ef7c6"
+    },
+    {
+      "path": "docs/task-2.12/format-output.txt",
+      "bytes": 60,
+      "sha256": "9150c173c37b9d269a0b64cc7b4ecf2c6df38800e8333b58ef06bb12b54e76e1"
+    },
+    {
+      "path": "docs/task-2.12/harness/bootstrap.ts",
+      "bytes": 219,
+      "sha256": "e27f6482832098b1b19582f5b8e399df77d3a2517ca2d3ab00fc3f74c41be860"
+    },
+    {
+      "path": "docs/task-2.12/harness/gallery.css",
+      "bytes": 1878,
+      "sha256": "56edadba7bfc9c5ff056667c35056942a0f80132b3a699e5bddfdbe1716adc94"
+    },
+    {
+      "path": "docs/task-2.12/harness/gallery.tsx",
+      "bytes": 4747,
+      "sha256": "c335765ec55f2cf8f4107bf882af1f0e5d2a16b0a2af0d9e33362712ce8a9e1a"
+    },
+    {
+      "path": "docs/task-2.12/harness/index.html",
+      "bytes": 325,
+      "sha256": "7443ce8b6b45dc7abfc9c166dbfd81b978e172f11bc147c9798c3a492e10083a"
+    },
+    {
+      "path": "docs/task-2.12/harness/vite.config.ts",
+      "bytes": 998,
+      "sha256": "070ade624744b23f404818505db07640d84b185773617d96d39cd35fa6bd02a4"
+    },
+    {
+      "path": "docs/task-2.12/harness-interactions-output.txt",
+      "bytes": 108,
+      "sha256": "50dce1be83614b8f8df3a050a6710be0a01ee52fcb24fff79150d4d47ef00d45"
+    },
+    {
+      "path": "docs/task-2.12/harness-output.txt",
+      "bytes": 274,
+      "sha256": "86b93255d573fe429b50e81ad55dbe3d2d1806dac00d1d798a85e521a140296f"
+    },
+    {
+      "path": "docs/task-2.12/harness-resumed-output.txt",
+      "bytes": 108,
+      "sha256": "3276d9274dd0ea3f5e4bfe626b7864786ac82ede4f4049638cac7074d873cbdc"
+    },
+    {
+      "path": "docs/task-2.12/implementation-plan.md",
+      "bytes": 2034,
+      "sha256": "089314458238aa9bc589422507ffeaae24366c741330d386eb9e650700b79604"
+    },
+    {
+      "path": "docs/task-2.12/inspection-mobile-dark.png",
+      "bytes": 62005,
+      "sha256": "42a8220d2d551d21d5c3013f679302fefcf2ad216d7b2b1ed27127908410caa0"
+    },
+    {
+      "path": "docs/task-2.12/interaction-checks.json",
+      "bytes": 3363,
+      "sha256": "9bc406917c805e5e16fc596d7308f6220bba23f974d0d3baef40bcd06f241621"
+    },
+    {
+      "path": "docs/task-2.12/interaction-recovery-proposal.md",
+      "bytes": 1548,
+      "sha256": "b3775bd1210d818c2a0594088ff8b041b395cb9c652786bc856cb0ee9b2b56a1"
+    },
+    {
+      "path": "docs/task-2.12/layout-checks.json",
+      "bytes": 818,
+      "sha256": "c66ed4b1c56d590ef7484ebe8f87a7e734511d87adda7fa066494d40afc15000"
+    },
+    {
+      "path": "docs/task-2.12/lint-output.txt",
+      "bytes": 5433,
+      "sha256": "0f6828dc05a39d7ceadda8e4b5fcc997eb1b0581f441cc8f92d122f4473b11bf"
+    },
+    {
+      "path": "docs/task-2.12/safe-landscape-dark.png",
+      "bytes": 28364,
+      "sha256": "47001b3b5f6daa5d993dcb22fb7fb1c79e34c6c2c32ecd74141177dddc3ae6a8"
+    },
+    {
+      "path": "docs/task-2.12/safe-landscape-light.png",
+      "bytes": 28263,
+      "sha256": "9c167f77a381c9ee35921c84e5b5bc8c970ce1a926ea09e49f5080b11970c4bc"
+    },
+    {
+      "path": "docs/task-2.12/safe-narrow-dark.png",
+      "bytes": 28989,
+      "sha256": "426f1540fcf2cf5797df605b415cdfbfef34763d244fc6b5533bc1fa64d30174"
+    },
+    {
+      "path": "docs/task-2.12/safe-narrow-light.png",
+      "bytes": 28670,
+      "sha256": "26234290ed3fad15f5285e43e1d427104eafb537fc2eced14f7ab26e330a56f6"
+    },
+    {
+      "path": "docs/task-2.12/safe-phone-dark.png",
+      "bytes": 34798,
+      "sha256": "64fe3f5fa81a7c4e37ca4fad5d610672e0575856feaafd2ad191aff3b724316e"
+    },
+    {
+      "path": "docs/task-2.12/safe-phone-light.png",
+      "bytes": 34286,
+      "sha256": "82a894d76e5d773f29e53cadd13206fb08095a141442fc9488589284095b879a"
+    },
+    {
+      "path": "docs/task-2.12/shell-breakpoint-desktop-dark.png",
+      "bytes": 78195,
+      "sha256": "19a821aa99ac44820e22510fff7d72285776919b5bfc8a9795f1f01c45757630"
+    },
+    {
+      "path": "docs/task-2.12/shell-breakpoint-desktop-light.png",
+      "bytes": 79081,
+      "sha256": "f08d1ffcad530bfb4940f54d162aa6450a39181c48f194a56486e04b44176c06"
+    },
+    {
+      "path": "docs/task-2.12/shell-breakpoint-mobile-dark.png",
+      "bytes": 70157,
+      "sha256": "e9b1d2d831d5e87ce317cfc3f1be07ab8142f96b3e099e1bc150aaffc184dfc0"
+    },
+    {
+      "path": "docs/task-2.12/shell-breakpoint-mobile-light.png",
+      "bytes": 70039,
+      "sha256": "29af76b8794ac19d5c7d1a7ea60f35365dc9d87b0fcc53ef46b66bad5c056b6c"
+    },
+    {
+      "path": "docs/task-2.12/shell-desktop-dark.png",
+      "bytes": 90270,
+      "sha256": "3eddc7c79368b58fbb37343af7a7298583dacce299ec5091e8087ca72e43ce33"
+    },
+    {
+      "path": "docs/task-2.12/shell-desktop-light.png",
+      "bytes": 90806,
+      "sha256": "0c1d4b6039419de63f11b6ad6f3b755892b2b37906a97498daec51225a76eaca"
+    },
+    {
+      "path": "docs/task-2.12/shell-landscape-dark.png",
+      "bytes": 36179,
+      "sha256": "7ce53e4ffc98dcf4cae804c56d597404aeef919c5eada25e13add4b81eb3d1ae"
+    },
+    {
+      "path": "docs/task-2.12/shell-landscape-light.png",
+      "bytes": 35693,
+      "sha256": "8a5804ef51bf2d3d4ff95807db8a23802651fdd230042d178156d8636e34ff6a"
+    },
+    {
+      "path": "docs/task-2.12/shell-narrow-dark.png",
+      "bytes": 50777,
+      "sha256": "10d6bc39af2e92413062cd08138c83fe940d916310016428f15a6c76507563d2"
+    },
+    {
+      "path": "docs/task-2.12/shell-narrow-light.png",
+      "bytes": 50332,
+      "sha256": "ef42c10781f7efdef55a3266ab912d58c215089ca7862768ed29b22e005a5352"
+    },
+    {
+      "path": "docs/task-2.12/shell-phone-dark.png",
+      "bytes": 61622,
+      "sha256": "579011fa409251979b3495d48dfa8fb9fbe2d1f75bd6ba559c1ad52dfe54b64a"
+    },
+    {
+      "path": "docs/task-2.12/shell-phone-light.png",
+      "bytes": 61297,
+      "sha256": "5d6c48704ab70953f09fc0742e8174aac6a49c29d225cf672e016269cf37da47"
+    },
+    {
+      "path": "docs/task-2.12/shell-tablet-dark.png",
+      "bytes": 75729,
+      "sha256": "065136261d4dc21d0c3170827e67e3b40ed9b211a51cbb429db4e9402deb1861"
+    },
+    {
+      "path": "docs/task-2.12/shell-tablet-light.png",
+      "bytes": 75595,
+      "sha256": "7081a856354220b02ba24623bebb110e788e7830c93335fc9490533d2653b6b8"
+    },
+    {
+      "path": "docs/task-2.12/test-output.txt",
+      "bytes": 422,
+      "sha256": "c577dddaa095d238a1911580789a8dcd9dc8afb1ce050e5e1ee51b49aea69c86"
+    },
+    {
+      "path": "docs/task-2.12/typecheck-output.txt",
+      "bytes": 627,
+      "sha256": "cf2dd7f03a5109379c6a26336911e4c642e00107582d70a3689254a2a2f46a68"
+    },
+    {
+      "path": "docs/task-2.12/usage-notes.md",
+      "bytes": 4067,
+      "sha256": "86fb77ec5467d3369ea2e5fe8645842a928e306144538aaa265318686a721dcf"
+    },
+    {
+      "path": "docs/task-2.12/validation-recovery-proposal.md",
+      "bytes": 2152,
+      "sha256": "191623139361b6233d148167debb83dc7386a035ccca666626acf8e1601f7070"
+    },
+    {
+      "path": "docs/task-2.12/verification.json",
+      "bytes": 1157,
+      "sha256": "a8fcf9cc9cdab65850f66a6d1e59d1b6eb115bb01575cfa49e2e227247d9514a"
+    }
+  ],
+  "durableRecords": [
+    "tasks/living_log.md",
+    "prototype/eval/working-plan.md"
+  ],
+  "generatedBuildArtifacts": [
+    "apps/web/.next",
+    "apps/web/.open-next"
+  ],
+  "taskCheckbox": "checked with owner completion approval"
+}

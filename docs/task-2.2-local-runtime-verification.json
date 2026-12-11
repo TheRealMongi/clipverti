@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-12-08T00:56:54.038247+00:00",
+  "localOnly": true,
+  "remoteBindingsDisabled": true,
+  "runtimeSession": 74469,
+  "passed": true,
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Content-Type": "application/json",
+        "Cache-Control": "no-store",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "Connection": "close"
+      },
+      "body": "{\"service\":\"clipverti-web\",\"configuration\":\"valid\"}"
+    },
+    {
+      "method": "POST",
+      "status": 405,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "Connection": "close"
+      },
+      "body": ""
+    }
+  ],
+  "productUiTested": false,
+  "liveDeployment": false
+}

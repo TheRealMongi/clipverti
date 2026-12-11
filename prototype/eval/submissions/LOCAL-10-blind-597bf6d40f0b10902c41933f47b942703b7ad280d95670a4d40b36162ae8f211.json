@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-10",
+  "sourceSha256": "1d80a4b1877d1bf0420b97a5ab066ca47f33a7f9df41bf6b3d37e4872da6eeea",
+  "sourceDuration": 2957.502404,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-05T21:11:01.808Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 243,
+      "end": 279,
+      "reason": "This is a summation of the films Zwo endeavours to make and the motivation behind his work."
+    },
+    {
+      "rank": 2,
+      "start": 155,
+      "end": 191,
+      "reason": "The writer, Zwo, says his best feedback about his film is hearing people say they have been through what the characters are living through, because he has also lived through it. I love when he says, “I write for real people.”"
+    },
+    {
+      "rank": 3,
+      "start": 1310,
+      "end": 1381,
+      "reason": "On the subject of healing and going through the pain to reach self-actualisation."
+    },
+    {
+      "rank": 4,
+      "start": 516,
+      "end": 555,
+      "reason": "How Zwo used his personal life experiences to create and write for his film's leading lady."
+    },
+    {
+      "rank": 5,
+      "start": 440,
+      "end": 469,
+      "reason": "What Mandisa's creative journey taught her and how she used her corporate background to navigate the creative industry."
+    }
+  ]
+}

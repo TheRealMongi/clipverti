@@ -1,0 +1,15 @@
+{
+  "workspaceChecksPassed": true,
+  "testCount": 83,
+  "previewOnly": true,
+  "eventLimitPerCallback": 32,
+  "expiryHours": 24,
+  "diagnosticFailuresIsolated": true,
+  "productionDbChanged": false,
+  "tableCreated": true,
+  "liveRetriesUsed": 1,
+  "buildPassed": true,
+  "previewVersionId": "0a10bdf2-ec7e-4206-9801-7dc46c5524b9",
+  "startupMs": 264,
+  "liveRetryReserved": true
+}

@@ -1,0 +1,25 @@
+{
+  "environment": "production",
+  "passed": true,
+  "checks": [
+    "Google choice rendered",
+    "Email choice preserved",
+    "Cross-origin start rejected",
+    "Google start succeeded",
+    "Start is not cached",
+    "State cookie flags",
+    "Fixed Google authorization endpoint",
+    "Correct environment client",
+    "Exact callback",
+    "Minimum scopes",
+    "PKCE and nonce supplied",
+    "Cancellation safe redirect",
+    "State cookie cleared",
+    "Replay rejected",
+    "Connected status requires session",
+    "Existing session endpoint preserved"
+  ],
+  "emailsSent": 0,
+  "googleTokenExchanges": 0,
+  "liveGoogleSignInVerified": false
+}

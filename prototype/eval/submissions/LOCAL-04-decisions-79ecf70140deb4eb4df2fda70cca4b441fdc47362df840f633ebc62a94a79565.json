@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-04",
+  "reviewer": "owner",
+  "blindPicksSha256": "6e19ecc602650ccd73eb41793974d3269c7fc9aa2126216cf54e12afde66ef65",
+  "selectionSha256": "7151e5bc3a1f3daa72a8f43b4c676a62630879390d238d1d73f15dd59bd2ba70",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-07T16:39:14.433Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": true,
+      "reason": "Perfectly cut and succinct. Expresses the scale and gravitas of FAME Week Africa."
+    },
+    {
+      "rank": 2,
+      "keep": true,
+      "reason": "Clear, cleanly cut, and succinct."
+    },
+    {
+      "rank": 3,
+      "keep": false,
+      "reason": "Start 16 seconds into the rendered clip, retaining the existing ending. Keep the trimmed version and remove the original."
+    },
+    {
+      "rank": 4,
+      "keep": true,
+      "reason": "Clear, cleanly cut, and succinct."
+    },
+    {
+      "rank": 5,
+      "keep": false,
+      "reason": "Remove the rendered original; keep only a version extended to 08:39 in the source video."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "Begin at 11:08 and end at 12:40 for full context and a standalone clip. Keep the new version and remove the original."
+    },
+    {
+      "rank": 7,
+      "keep": true,
+      "reason": "Clear, cleanly cut, and succinct."
+    },
+    {
+      "rank": 8,
+      "keep": true,
+      "reason": "Well-cut and clear."
+    },
+    {
+      "rank": 9,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Extend to source time 27:57, retaining the rendered clip's current start. Keep the new clip and remove the original rendered clip."
+    }
+  ]
+}

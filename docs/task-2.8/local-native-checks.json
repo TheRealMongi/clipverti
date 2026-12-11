@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    "Native account authentication",
+    "Native typed confirmation enforced",
+    "Durable intent only for signed-in owner",
+    "Secure continuation issued outside JSON",
+    "Pending account access frozen",
+    "Native scheduled handler invoked",
+    "Scheduled cleanup completes without browser",
+    "Deleted account session invalid",
+    "Other account preserved",
+    "Completed retry remains idempotent",
+    "Local native D1 query succeeded",
+    "Native cascade and confirmation archive verified"
+  ],
+  "databaseAndStorage": "isolated local native bindings",
+  "scheduledCleanupVerified": true,
+  "liveResourcesChanged": false,
+  "realAccountsDeleted": 0,
+  "nativeObjectReadbackPending": false,
+  "nativeObjectReadbackPassed": true,
+  "objectChecks": [
+    "A fixture object removed",
+    "A fixture object removed",
+    "A fixture object removed",
+    "B fixture object unchanged"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-05",
+  "sourceSha256": "bead45a3dbc044454d71bb866a3a93b1824c4ec6420901514b4de0a19c66351a",
+  "sourceDuration": 1948.781134,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-10-18T19:30:03.412Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 275,
+      "end": 322,
+      "reason": "It's the origin story of the guest in the arts"
+    },
+    {
+      "rank": 2,
+      "start": 1304,
+      "end": 1345,
+      "reason": "He addresses understanding one's own value"
+    },
+    {
+      "rank": 3,
+      "start": 699,
+      "end": 722,
+      "reason": "practical advice on how to approach writing"
+    },
+    {
+      "rank": 4,
+      "start": 1080,
+      "end": 1130,
+      "reason": "He advises the next generation of creatives and breaks the fourth wall, which I like."
+    },
+    {
+      "rank": 5,
+      "start": 749,
+      "end": 780,
+      "reason": "motivational"
+    }
+  ]
+}

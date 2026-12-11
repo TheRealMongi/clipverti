@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-12-08T01:02:17.495524+00:00",
+  "task": "2.2",
+  "status": "local_validation_complete_deployment_not_authorised",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationAccountEmail": "sandiledlmn@gmail.com",
+  "workersPlanObserved": "Free / $0 / Current plan",
+  "workersPlanEvidenceUrl": "https://dash.cloudflare.com/7f5b0b8b0b9a6b6ff21ca2ef97a34476/workers/plans",
+  "preflightSession": 90353,
+  "postBuildCheckSession": 89141,
+  "checksExitCode": 0,
+  "testsPassed": 20,
+  "buildSession": 49384,
+  "buildExitCode": 0,
+  "workerBuildRetriesPerformed": 1,
+  "previewDryRunSession": 83385,
+  "productionDryRunSession": 50491,
+  "dryRunExitCodes": [
+    0,
+    0
+  ],
+  "bundleUncompressedKiB": 4466.7,
+  "bundleGzipKiB": 933.63,
+  "assetFilesReported": 33,
+  "runtimeVerification": {
+    "verifiedAt": "2026-12-08T00:56:54.038247+00:00",
+    "localOnly": true,
+    "remoteBindingsDisabled": true,
+    "runtimeSession": 74469,
+    "passed": true,
+    "requests": [
+      {
+        "method": "GET",
+        "status": 200,
+        "headers": {
+          "Transfer-Encoding": "chunked",
+          "Content-Type": "application/json",
+          "Cache-Control": "no-store",
+          "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+          "Connection": "close"
+        },
+        "body": "{\"service\":\"clipverti-web\",\"configuration\":\"valid\"}"
+      },
+      {
+        "method": "POST",
+        "status": 405,
+        "headers": {
+          "Transfer-Encoding": "chunked",
+          "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+          "Connection": "close"
+        },
+        "body": ""
+      }
+    ],
+    "productUiTested": false,
+    "liveDeployment": false
+  },
+  "temporaryRuntimeStopped": true,
+  "runtimeStopExitCode": 130,
+  "sourceAndBuildRefs": [
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/biome.json",
+      "bytes": 595,
+      "sha256": "08c17324be056aa818f66524cd4bfa46370b7da1c211b7e319264fc9b242818d"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/next.config.ts",
+      "bytes": 210,
+      "sha256": "861b0865f9764a9774ed50812af429ff9398a72c86b2a42ea587d4c74699d8fc"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/open-next.config.ts",
+      "bytes": 107,
+      "sha256": "8e02c850592160eb80d1aed908789f317babcb76985792a86bb79e7c0dd4b1d9"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/next-env.d.ts",
+      "bytes": 288,
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/tsconfig.json",
+      "bytes": 453,
+      "sha256": "f017c37df6d506414f05512b329efeec84a1f68e4bdf819383cd4848a9f03914"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/wrangler.jsonc",
+      "bytes": 1700,
+      "sha256": "de7134242ff0140ef128083d8075b48d885bd6d12e7530d94e68410d9617044c"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/package.json",
+      "bytes": 912,
+      "sha256": "b314036a17d81d37691ea22e0d40b90d65369db882fa83e94279e0cb0ba745c9"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/src/lib/config.ts",
+      "bytes": 3209,
+      "sha256": "371e39448e209e3e450e76b0085f11b9696aa3004a7944e602519860dae7f4b3"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/src/lib/config.test.ts",
+      "bytes": 3230,
+      "sha256": "3405023999bfde09db8b7f4fec313aabaac86d000cbe9f00a519d6bb60db31f3"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/src/app/api/health/route.ts",
+      "bytes": 720,
+      "sha256": "35f46841916f129521d6c3a61d9fd2b6ceedac5a8147de035f8e8a40ea26f170"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/pnpm-lock.yaml",
+      "bytes": 171821,
+      "sha256": "7b56b75421fb80e85731e0565e072ca426833f0d7b1b6414f5b0a0cd9ba93f42"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/worker.js",
+      "bytes": 2216,
+      "sha256": "c406d26d42dfcd5bca77d368c8f353e7a21764c08de32bbc3c861350a77bada0"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.wrangler/dry-run-preview/worker.js",
+      "bytes": 4573899,
+      "sha256": "3cfc24f7e09cf3d975bd091a0c082727f3554c146dd31a301581848c30191d5b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.wrangler/dry-run-production/worker.js",
+      "bytes": 4573899,
+      "sha256": "3cfc24f7e09cf3d975bd091a0c082727f3554c146dd31a301581848c30191d5b"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/BUILD_ID",
+      "bytes": 21,
+      "sha256": "32c49fc0fdc7c0de5b402d7062e6aa87a2a4b305109d0b14db13dcb15a7acd5e"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/L4OuW36KwhlcrKOyjPqob/_buildManifest.js",
+      "bytes": 440,
+      "sha256": "4ed07045f9c99406ff31aa32e5d3c615f683573b151e3edbad650b90954156ff"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/L4OuW36KwhlcrKOyjPqob/_ssgManifest.js",
+      "bytes": 80,
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/514-9291a14c272df261.js",
+      "bytes": 244492,
+      "sha256": "30a382814c31d8c730949c62741a9d16555e9f8c5170ad29b24bccc8c32cb243"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/6300b97a-a295fd16d5da897a.js",
+      "bytes": 204652,
+      "sha256": "c05586f568b2339777b61c54c257f70b06f676d67e79eb25c24cfb207f02e7ec"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/app/_global-error/page-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/app/_not-found/page-3d1eae713ee32fee.js",
+      "bytes": 2667,
+      "sha256": "76163d88ca3ce1165fff526ea9ae8ddc87c3766a2792a5e1994b166b28afffb3"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/app/api/health/route-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/framework-9da82624040d8afd.js",
+      "bytes": 218915,
+      "sha256": "a8188375b1b86311abcef2960df7da22fff4ec3ae9b8114d10ddb0c11900954e"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/main-app-b65db27f1180ad36.js",
+      "bytes": 514,
+      "sha256": "397f526d2a460b5d5c803f8b3d46237e447403a905c49da7b939d80da22a42c8"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/main-f764551cae0c68fa.js",
+      "bytes": 138104,
+      "sha256": "037d57cae7f13d823e527873140be8751fe6c859c4acff94f929ab1b5300647c"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/app-error-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/forbidden-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/global-error-7652b9147cac7b1f.js",
+      "bytes": 179,
+      "sha256": "1391cc97f77fb0a34bef88e5e21f9c93259c117250e6d89c07e9d7cfbafdf3a1"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/layout-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/not-found-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/next/dist/client/components/builtin/unauthorized-1066f58923c7addb.js",
+      "bytes": 155,
+      "sha256": "4622d76d5f03532b8bce04391d305b634a4b79ec98b2bd7c0ba79026557ba74b"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets/_next/static/chunks/webpack-70c336f9a46f13b1.js",
+      "bytes": 3232,
+      "sha256": "66e72eb3cc81fcead9004456e41a189f047bf790adc9efdd68a96d05777e4c25"
+    }
+  ],
+  "plannedWorkers": [
+    {
+      "name": "clipverti-web-preview",
+      "env": "preview",
+      "url": "https://clipverti-web-preview.sandiledlmn.workers.dev"
+    },
+    {
+      "name": "clipverti-web-production",
+      "env": "production",
+      "url": "https://app.clipverti.com",
+      "customDomain": "app.clipverti.com"
+    }
+  ],
+  "liveDeployments": 0,
+  "newUiScreens": 0,
+  "newPaidUsageAuthorised": false,
+  "actualAssetFileCount": 19,
+  "assetDirectoryCount": 14,
+  "assetCountNote": "Wrangler reports 33 scanned entries: 19 files plus 14 directories; all 19 files are hash-bound and there are no symlinks."
+}

@@ -1,0 +1,17 @@
+# HELDOUT-03 — Pheello PJ Makosholo independent check
+
+Task 1.5/1.9 development validation. The owner replaced the proposed Macbeth source with the full Pheello PJ Makosholo Film Biz Show interview before any Macbeth excerpt or processing started. Owner supplied the new path in the context of selecting a permitted source; this records permission context and does not independently verify a licence.
+
+Source: `/home/dlaminimongi/Downloads/04.Filmmaker - Pheello PJ Makosholo  Disruption, respecting audiences & distribution methods - The Film Biz Show (1080p, h264).mp4`.
+
+Read-only probe: 3,285.842721 seconds (54:45.843), 780,711,870 bytes, 1,920 × 1,080 H.264/AAC, 30000/1001 fps. Video starts at 0.033367 seconds, audio at 0; preserve the common source clock in later stages. Full source SHA-256 `c9ef925d84a9cf5c3edb9dfe7617d21742de9a920ad7afba955b4547ff77f928`. Size/modification time unchanged during hashing. The full interview fits current duration/size limits; no excerpt is needed or created. No matching Pheello/Makosholo entry was found in existing evaluation records, but owner must still confirm no app suggestions were seen before freezing picks.
+
+[Source declaration](iteration-03/heldout-03/source-candidate-bf56322d0246151ee18226497159c4ad06bff6b4901668dc4ffdf0e7dfb9e194.json) and [pre-collection protocol](iteration-03/heldout-03/review-protocol.json) bind the full scope before picks: sentence-v3 generation; optional measured-frame-room preference 0.034 seconds from nominal 29.97fps cadence (actual native guards remain mandatory); clearly separate 20-second following speech in ranking; owner-preferred 1.5-second minimum crop run with existing safety fallbacks. Ten unchanged outputs are required for the 60% Keep target. Original benchmark, failed independent trial and post-hoc development scores remain separate; this source cannot alone establish global go.
+
+Next collect five 20–90-second owner picks from the original video, each with a reason, then the owner's ranking and explicit unseen-app-suggestions confirmation. Store them privately and exclude them from provider prompts. Collection file: `iteration-03/heldout-03/blind-picks-pending.json`. No app suggestions, transcription, analysis, upload or provider call has started. Exact processing manifests, budgets and authority remain to be prepared. Gate remains ITERATE.
+
+## Picks frozen; local audio timing recovery pending
+
+Owner supplied five valid moments and ranked them **3, 4, 2, 5, 1**, explicitly confirming no app suggestions seen. All messages and snapshots remain preserved. Canonical review-schema export SHA `2f14d029d544089433451320361bf3ee5b4191f4524f2b50a9f5d75a6cae2fc9` and rich collection freeze are bound by `frozen-input-bindings.json`; no blind content enters provider prompts. Added full read-only source metadata for the existing audio preparer while preserving original source identity/declaration; active metadata reference is retained separately.
+
+Local audio preparation session 56371 stopped at its strict duration check: decoded audio is about 33ms short because a matching internal source timestamp gap is not filled by the resampler's default 100ms threshold. No upload occurred. [Prepared local recovery](heldout-03-audio-recovery.md) retains original evidence and an unapplied extractor/test correction; owner input required before applying/retrying. Current official Deepgram pricing reference is recorded, but no submission scope or upload/spend approval exists. Source and frozen picks remain unchanged; gate remains ITERATE.

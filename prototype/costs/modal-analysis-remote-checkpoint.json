@@ -1,0 +1,53 @@
+{
+  "verifiedAt": "2026-11-23T07:35:17.900341+00:00",
+  "volume": "clipverti-cost-analysis-results",
+  "verifiedResultCount": 5,
+  "temporarySourceCount": 0,
+  "results": [
+    {
+      "inputId": "ADDED-06",
+      "localPath": "prototype/outputs/costs/modal-analysis-streamed-recovery/ADDED-06-result.json",
+      "localReceiptSha256": "53b8ae7dcd8c5d222a5c472d1d7e0cdd1233abf6aa2aa2b51b2852690a1ed1ca",
+      "remotePath": "ADDED-06-12a266d778536f2189dc35e3ae1b0376b2e13981160a982fccb4ab0db3e59c8c.json",
+      "remoteReceiptSha256": "9bab474241da74ab53d52dbd55ddcd25904d088e6afde97bd9943c630bd7774d",
+      "remoteBytes": 1529205,
+      "payloadMatches": true
+    },
+    {
+      "inputId": "ADDED-10",
+      "localPath": "prototype/outputs/costs/modal-analysis-streamed-recovery/ADDED-10-result.json",
+      "localReceiptSha256": "00f782ab3761bb4a46ff70af6838680476a5e3e0ff73f4842444a0010c22a6b0",
+      "remotePath": "ADDED-10-ef558315d4a3c9e017dbe07c41c376e80606982e025dcfe03bd699f1ea35f423.json",
+      "remoteReceiptSha256": "69c1626a8e56d511b685cfed38dc071d3719c76769eb73c59094a4bdaf8e6a0e",
+      "remoteBytes": 387740,
+      "payloadMatches": true
+    },
+    {
+      "inputId": "LOCAL-08",
+      "localPath": "prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-08-result.json",
+      "localReceiptSha256": "7544fb74b6c5924113bc7aca6cfd4e0625a6fb3ff9713337d023107464b83686",
+      "remotePath": "LOCAL-08-f5ec9d313fb2c73d061f138bc739c918b745f35e693e9a6b5bfaac32f0115dfd.json",
+      "remoteReceiptSha256": "9c3c6092978a68db8384b5d7d1e4a3ecbbbb47a5aed8d8a386028e2f42944e2a",
+      "remoteBytes": 1095426,
+      "payloadMatches": true
+    },
+    {
+      "inputId": "LOCAL-10",
+      "localPath": "prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-10-result.json",
+      "localReceiptSha256": "db995d55df7edd7ee23d76de09bf6eb0dcd927fefd9caf84757f70a90b8aeeee",
+      "remotePath": "LOCAL-10-a72dcf2128cee25db7a8f8397227ea7dd2b6d9f902a6bf794ff39d85980d88b1.json",
+      "remoteReceiptSha256": "56811ac1517e866e35a4870f015b53b255cdbc80237ae250904c157159b55b12",
+      "remoteBytes": 2226301,
+      "payloadMatches": true
+    },
+    {
+      "inputId": "LOCAL-11",
+      "localPath": "prototype/outputs/costs/modal-analysis-streamed-recovery/LOCAL-11-result.json",
+      "localReceiptSha256": "e376becf422b2f8c8468fb4315ef910a9c392e66c437fa82678c091e1104d060",
+      "remotePath": "LOCAL-11-87b5b318675e0fd4f115d543b4f6b32d8bb086f43c9198be1319bccdb1caad40.json",
+      "remoteReceiptSha256": "a09d18731992ecf1fea3ea7ab75f24e6bf35d4079dd9d883bc14038a5f7b0a22",
+      "remoteBytes": 1878811,
+      "payloadMatches": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "icons": [
+    {
+      "path": "apps/web/public/icons/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "sha256": "470017a7308a4409161dc11364ea67b16533584a474498971b46609e938f0b1e"
+    },
+    {
+      "path": "apps/web/public/icons/favicon-16.png",
+      "width": 16,
+      "height": 16,
+      "sha256": "5415244991518f686abf07044d3c31e8bca562a8b132bb38a4f59a767b53a105"
+    },
+    {
+      "path": "apps/web/public/icons/favicon-32.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "518ca5f119277c6cb03aaa9084f1061fb1031d0d7474790d2ecd1dd2d4d10f43"
+    },
+    {
+      "path": "apps/web/public/icons/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "sha256": "7c2934d679daf88eb45a96fe6b6c9f3cd93dcc4c7555caa55efd6de1937fba26"
+    },
+    {
+      "path": "apps/web/public/icons/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "fe340bdc577834dff94651a0eea42d89562c6772402886421f998c633623f76d"
+    },
+    {
+      "path": "apps/web/public/icons/maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "aab3a407d72cfef420d1c093848d79cab3bf41d00b206d44e2aec51014e25b19"
+    }
+  ],
+  "maskableForegroundConservativeRadius": 45.024314829419644,
+  "maskableGuaranteedRadius": 51.2,
+  "temporaryNativeUpdateFixtureRemoved": true
+}

@@ -1,0 +1,33 @@
+{
+  "recordedAt": "2026-12-07T23:50:07.598373+00:00",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "domain": "clipverti.com",
+  "zonePlan": "Free",
+  "observedDomainRow": "clipverti.com / Invalid nameservers / Free",
+  "dnsRecord": {
+    "type": "TXT",
+    "name": "clipverti.com",
+    "content": "\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\"",
+    "ttl": 3600,
+    "proxied": false
+  },
+  "observedDnsRow": "TXT apex record; quoted content matches source; DNS only; 1 hr; one record total",
+  "assignedNameservers": [
+    "cora.ns.cloudflare.com",
+    "kanye.ns.cloudflare.com"
+  ],
+  "nameserversChangedByAgent": false,
+  "sourceZoneAfterPreparation": {
+    "accountId": "d56cccf2b181b6c1d811625edee7f83f",
+    "status": "active",
+    "nameservers": [
+      "frida.ns.cloudflare.com",
+      "nikon.ns.cloudflare.com"
+    ]
+  },
+  "registrationMoveSubmitted": false,
+  "paidPlanSelected": false,
+  "sourceWorkerOrR2Modified": false,
+  "nextStep": "Source browser sign-in and Registrar Move to another account; do not manually change nameservers via generic instructions."
+}

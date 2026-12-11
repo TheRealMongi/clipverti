@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-23 08:50:59 UTC",
+  "appId": "ap-O2uR5DHX7fz4JvQpDKy4lU",
+  "appState": "stopped",
+  "liveContainers": 0,
+  "stoppedAt": "2026-11-23 10:43:19+02:00",
+  "reportedUsageUSD": "0.00069897",
+  "approvedCeilingUSD": "0.10",
+  "providerRows": [
+    {
+      "Object ID": "ap-O2uR5DHX7fz4JvQpDKy4lU",
+      "Description": "clipverti-cost-startup-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T08:00:00",
+      "Cost": "0.00069897"
+    }
+  ],
+  "scope": "Observed provider app usage; reporting may lag. Not evidence of cash payment, credit allocation or billed GPU seconds.",
+  "lifecycle": {
+    "appId": "ap-O2uR5DHX7fz4JvQpDKy4lU",
+    "containerId": "ta-01M83S5MYCBY0T54DZ1YGAAQ0R",
+    "enqueuedAt": 1795423392.771375,
+    "startedAt": 1795423396.852227,
+    "finishedAt": 1795423398.868911,
+    "gpuType": "A10G",
+    "enqueuedToStartedSeconds": 4.080852031707764,
+    "startedToFinishedSeconds": 2.016684055328369
+  },
+  "historicalASRLifecycle": {
+    "appId": "ap-lHYpz5Uc2buytF8DKOiifx",
+    "containerId": "ta-01M81G26JRW7K0MK2P13F2SS0R",
+    "enqueuedAt": 1795346733.80793,
+    "startedAt": 1795346737.768202,
+    "finishedAt": 1795346822.320534,
+    "gpuType": "A10G",
+    "enqueuedToStartedSeconds": 3.9602720737457275,
+    "startedToFinishedSeconds": 84.55233192443848
+  },
+  "lifecycleMeaning": "Timestamp differences only. Enqueue-to-start includes queueing/initialization; started-to-finished is not asserted to equal billed GPU or kernel time.",
+  "sameWorkerVerification": "prototype/outputs/costs/modal-startup-trial-v1/verification.json"
+}

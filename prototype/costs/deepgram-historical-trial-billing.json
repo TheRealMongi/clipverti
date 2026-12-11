@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "scope": "Historical two-minute development trial only; separate from the nine accepted full-source transcripts. Provider usage cost is not proof of cash payment or credit allocation.",
+  "sourceOffsetSeconds": 60,
+  "audioDurationSeconds": 120,
+  "responsePath": "prototype/outputs/deepgram-trial/LOCAL-05-60s-180s.response.json",
+  "responseSha256": "6353b9e311df8cbb34b9bf6f2546d866b280d0dc7d1b03ce0376b0d7d9691c81",
+  "acceptedFullSourceDeepgramUSD": "0.66300",
+  "thisHistoricalTrialUSD": "0.00867",
+  "knownFourSavedRequestsUSD": "0.67167",
+  "retrievedAt": "2026-11-23T08:16:43.522Z",
+  "httpStatus": 200,
+  "inputId": "LOCAL-05",
+  "projectId": "5f704121-e81e-49fb-9f4f-d183878da8b0",
+  "requestId": "01a1474e-8895-7b50-9d87-b8877e2608eb",
+  "created": "2026-10-17T00:41:31.541388Z",
+  "completed": "2026-10-17T00:41:32.132705Z",
+  "responseCode": 200,
+  "details": {
+    "duration": 120,
+    "total_audio": 120,
+    "channels": 1,
+    "usd": 0.00867
+  }
+}

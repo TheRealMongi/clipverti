@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "scope": "Static account-design geometry only; not physical-device or keyboard implementation testing",
+  "results": [
+    {
+      "width": 320,
+      "theme": "light",
+      "noOverflow": true,
+      "lastControlAboveTabs": true,
+      "targetHeights": [
+        48,
+        48,
+        48,
+        57,
+        57,
+        57,
+        57
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "noOverflow": true,
+      "lastControlAboveTabs": true,
+      "targetHeights": [
+        48,
+        48,
+        48,
+        57,
+        57,
+        57,
+        57
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "noOverflow": true,
+      "lastControlAboveTabs": true,
+      "targetHeights": [
+        48,
+        48,
+        48,
+        57,
+        57,
+        57,
+        57
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "noOverflow": true,
+      "lastControlAboveTabs": true,
+      "targetHeights": [
+        48,
+        48,
+        48,
+        57,
+        57,
+        57,
+        57
+      ]
+    }
+  ]
+}

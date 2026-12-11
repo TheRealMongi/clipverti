@@ -1,0 +1,46 @@
+{
+  "task": "2.3",
+  "completionApproval": "owner approved in reply to completion review",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "databases": {
+    "preview": "17e14799-e3b5-403e-a0c8-764beeb4a8b6",
+    "production": "122e4a75-3318-419f-96b1-e86ef1c266a9"
+  },
+  "migration": "0001_init.sql",
+  "migrationSessions": {
+    "preview": 70151,
+    "production": 50140,
+    "local": 82859
+  },
+  "migrationExitCodes": [
+    0,
+    0,
+    0
+  ],
+  "tests": {
+    "session": 99818,
+    "passed": 21,
+    "exitCode": 0,
+    "processPermissionRequired": true
+  },
+  "lintFormatStrictTypecheck": "passed in sessions15185 and95343; sandbox test subprocess blocked with EPERM",
+  "workerRedeployed": false,
+  "refs": [
+    {
+      "path": "apps/web/migrations/0001_init.sql",
+      "sha256": "e887a3c65ad0c15d0ec5e8d573cac34bc3ece9547f4d161dcc13b90b265bd46b"
+    },
+    {
+      "path": "apps/web/src/db/client.ts",
+      "sha256": "fe00f3f424157b766404ab07369e4bdb7703fcff5f00e574b1ca8137b2ac2541"
+    },
+    {
+      "path": "apps/web/src/db/schema.test.ts",
+      "sha256": "6e9f7fefa645a76afd2e565f5ab4a31eea61312f13b951cb4f93b1b2f65430c8"
+    },
+    {
+      "path": "apps/web/wrangler.jsonc",
+      "sha256": "22958b833a5a8829c7ae330f2322d99b2a7d87544d64d217b5d3d20c97daa2b3"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "savedChoice": "dark",
+  "devicePreference": "light",
+  "localNextScriptDelayMs": 600,
+  "paints": [
+    {
+      "name": "first-paint",
+      "startTime": 160,
+      "dark": false,
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "name": "first-contentful-paint",
+      "startTime": 160,
+      "dark": false,
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "failure": "Saved Dark theme absent at first contentful paint",
+  "backend": "Native local Worker; GET APIs mocked",
+  "noRealAccountMutations": true
+}

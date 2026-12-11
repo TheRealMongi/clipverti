@@ -1,0 +1,69 @@
+{
+  "task": "2.11",
+  "revision": 1,
+  "ownerApprovalPending": true,
+  "taskMarkedComplete": false,
+  "scope": "Desktop/mobile shell, account/theme access, wordmark/app-icon proposal, safe-area and contextual-action placement; both themes",
+  "refs": [
+    {
+      "path": "docs/task-2.11/design-proposal.md",
+      "sha256": "f18c3c7d64437178aeeb3d9bd71fca81fd14d461d92c26d8e5595d5f99af186b"
+    },
+    {
+      "path": "docs/task-2.11/shell-preview.html",
+      "sha256": "19ab60fe1c8ce2569d7d6877c9f263633ae54f63f927d1462812210e0f9bb80f"
+    },
+    {
+      "path": "docs/task-2.11/identity-preview.html",
+      "sha256": "d412b595023f5c6ff7be845a114b46b49b32dbc080ce63f642623ae4c40cc211"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-mark.svg",
+      "sha256": "6fad49ffb1edff25fc5782908c0b1f88091796d2f1bb70cd08c5a86aa2e91b5c"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-wordmark-light.svg",
+      "sha256": "483ebebfea18bafa386206a827afade9e03b0d31094d1e8d703dbd976cab5428"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-wordmark-dark.svg",
+      "sha256": "6b47e0c074d9b83a2b3e2e0a3b0d06af87b3e8920af7eee086813e26331b3122"
+    },
+    {
+      "path": "docs/task-2.11/identity-board.png",
+      "sha256": "959eca8edfdd4535e78c06f3d4d55a325e64e066f103b499f3dc2be2ca8cb3bc"
+    },
+    {
+      "path": "docs/task-2.11/shell-desktop-light.png",
+      "sha256": "3bdd681d39174f2a3051dc4d16bdd9b7f30f31794ee957a9434689993236d2c9"
+    },
+    {
+      "path": "docs/task-2.11/shell-desktop-dark.png",
+      "sha256": "de1c518585742ebc353f0ca96e703844c2973d20a0df8a0050fb02b7ff1d577d"
+    },
+    {
+      "path": "docs/task-2.11/shell-mobile-light.png",
+      "sha256": "3bc2e63fa3708fe1793907a913b883aa8ce7385d2e66ee86910d16c242fbe4f9"
+    },
+    {
+      "path": "docs/task-2.11/shell-mobile-dark.png",
+      "sha256": "940c3231bfcd4a1816233a8d4df1dc16fbcba07692e2ea512b713fd1fdbdfca6"
+    },
+    {
+      "path": "docs/task-2.11/account-menu-desktop-light.png",
+      "sha256": "24366b43a8f44f7be29f526df65b08c332e8498b210b5f10330e3e7d817d75c9"
+    },
+    {
+      "path": "docs/task-2.11/account-menu-desktop-dark.png",
+      "sha256": "182166ddfaf8789473627c55ed9b6e7445862f52114924fe1ae949e2be90701d"
+    },
+    {
+      "path": "docs/task-2.11/account-mobile-light.png",
+      "sha256": "71ba462434ab443dfd4b03ac868458f34f954acbd64672c0d80c9484561e39aa"
+    },
+    {
+      "path": "docs/task-2.11/account-mobile-dark.png",
+      "sha256": "bd0cf7b7a34f0a95f3932875187db90ebe9ec3ec586c7762d9408e01d840a30d"
+    }
+  ]
+}

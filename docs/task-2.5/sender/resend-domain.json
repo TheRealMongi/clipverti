@@ -1,0 +1,30 @@
+{
+  "domainId": "02d313f4-112f-4acb-8abf-97c5b32fbabf",
+  "domain": "clipverti.com",
+  "region": "eu-west-1",
+  "tracking": false,
+  "statusAtCreation": "not_started",
+  "records": [
+    {
+      "type": "TXT",
+      "name": "resend._domainkey.clipverti.com",
+      "content": "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDG3hw5NU5nCEl0NSNJEiCcYZMnGjXjTVEdCp1AWgGj2HLN7x9R7Vai5GpUaP3u/y7DBSfYmJyvyETPychXVmQ4e6fMuSiwoNppP9XZPyv61q0OvG3kyIKzn66U1CS1HXlRnTYg3rs44ugZaePn9jIWi6TqqIWRI5XBcC4oAa5WTQIDAQAB"
+    },
+    {
+      "type": "MX",
+      "name": "send.clipverti.com",
+      "content": "feedback-smtp.eu-west-1.amazonses.com",
+      "priority": 10
+    },
+    {
+      "type": "TXT",
+      "name": "send.clipverti.com",
+      "content": "v=spf1 include:amazonses.com ~all"
+    },
+    {
+      "type": "CNAME",
+      "name": "rsend.clipverti.com",
+      "content": "send.forge.rmta.net"
+    }
+  ]
+}

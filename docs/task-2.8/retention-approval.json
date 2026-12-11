@@ -1,0 +1,8 @@
+{
+  "approvedBy": "Owner selected Preserve confirmations separately (recommended)",
+  "recordedDate": "2026-12-10",
+  "scope": "Interim exact confirmation archive separate from account/media; no final legal retention period",
+  "source": "docs/task-2.8/retention-proposal.md",
+  "sha256": "2d18bfdc888359aa14e1bd55f636bf2059467dd6b7795bea2b1625a555e7f2a9",
+  "realUserOrMediaDeletionApproved": false
+}

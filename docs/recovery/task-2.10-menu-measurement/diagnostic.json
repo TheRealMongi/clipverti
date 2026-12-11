@@ -1,0 +1,40 @@
+{
+  "failure": "Theme touch rows too small",
+  "viewport": {
+    "width": 390,
+    "height": 1000
+  },
+  "variant": "light",
+  "settledRows": [
+    {
+      "text": "Light",
+      "height": 48,
+      "minHeight": "48px",
+      "offsetHeight": 48,
+      "fontSize": "14px"
+    },
+    {
+      "text": "Dark",
+      "height": 48,
+      "minHeight": "48px",
+      "offsetHeight": 48,
+      "fontSize": "14px"
+    },
+    {
+      "text": "System",
+      "height": 48,
+      "minHeight": "48px",
+      "offsetHeight": 48,
+      "fontSize": "14px"
+    }
+  ],
+  "settledMenu": {
+    "transform": "none",
+    "animation": "enter",
+    "animationDuration": "1e-05s",
+    "running": 0
+  },
+  "failedMeasurementNumbersNotRetained": true,
+  "causeAssessment": "Immediate geometry sampling can race the opening transform; settled measurements pass. Exact failing geometry was not captured, so race is supported rather than proven exclusive cause.",
+  "appCodeChanged": false
+}

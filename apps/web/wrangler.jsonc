@@ -1,0 +1,114 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clipverti-web",
+  "main": "custom-worker.ts",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "send_metrics": false,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "dev": {
+    "port": 8787
+  },
+  "vars": {
+    "APP_ENV": "development",
+    "APP_URL": "http://localhost:8787",
+    "PRODUCTION_APP_URL": "https://app.clipverti.com",
+    "EMAIL_FROM": "support@clipverti.com",
+    "SUPPORT_EMAIL": "support@clipverti.com",
+    "LEGAL_EMAIL": "legal@clipverti.com",
+    "TAKEDOWN_EMAIL": "takedown@clipverti.com",
+    "GOOGLE_SIGN_IN_ENABLED": "false",
+    "ACCOUNT_DELETION_ENABLED": "false"
+  },
+  "env": {
+    "preview": {
+      "name": "clipverti-web-preview",
+      "workers_dev": true,
+      "vars": {
+        "APP_ENV": "preview",
+        "APP_URL": "https://clipverti-web-preview.sandiledlmn.workers.dev",
+        "PRODUCTION_APP_URL": "https://app.clipverti.com",
+        "EMAIL_FROM": "support@clipverti.com",
+        "SUPPORT_EMAIL": "support@clipverti.com",
+        "LEGAL_EMAIL": "legal@clipverti.com",
+        "TAKEDOWN_EMAIL": "takedown@clipverti.com",
+        "GOOGLE_SIGN_IN_ENABLED": "true",
+        "GOOGLE_AUTH_DIAGNOSTICS": "false",
+        "ACCOUNT_DELETION_ENABLED": "true"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "clipverti-preview",
+          "database_id": "17e14799-e3b5-403e-a0c8-764beeb4a8b6",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "MEDIA",
+          "bucket_name": "clipverti-media-preview"
+        }
+      ],
+      "triggers": {
+        "crons": ["*/10 * * * *"]
+      }
+    },
+    "production": {
+      "name": "clipverti-web-production",
+      "workers_dev": false,
+      "routes": [
+        {
+          "pattern": "app.clipverti.com",
+          "custom_domain": true
+        }
+      ],
+      "vars": {
+        "APP_ENV": "production",
+        "APP_URL": "https://app.clipverti.com",
+        "PRODUCTION_APP_URL": "https://app.clipverti.com",
+        "EMAIL_FROM": "support@clipverti.com",
+        "SUPPORT_EMAIL": "support@clipverti.com",
+        "LEGAL_EMAIL": "legal@clipverti.com",
+        "TAKEDOWN_EMAIL": "takedown@clipverti.com",
+        "GOOGLE_SIGN_IN_ENABLED": "true",
+        "ACCOUNT_DELETION_ENABLED": "true"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "clipverti-production",
+          "database_id": "122e4a75-3318-419f-96b1-e86ef1c266a9",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "MEDIA",
+          "bucket_name": "clipverti-media-production"
+        }
+      ],
+      "triggers": {
+        "crons": ["*/10 * * * *"]
+      }
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "clipverti-local",
+      "database_id": "local-only",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "clipverti-media-local"
+    }
+  ]
+}

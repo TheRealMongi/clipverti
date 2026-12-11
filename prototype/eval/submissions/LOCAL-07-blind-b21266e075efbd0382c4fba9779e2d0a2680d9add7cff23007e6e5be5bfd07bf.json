@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-07",
+  "sourceSha256": "52eba67cd25c1963e77f42bece408676dae944de4c56a4be11ddac4bb63077b8",
+  "sourceDuration": 2172.366077,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-02T19:44:13.459Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 1265,
+      "end": 1288,
+      "reason": "I like the description of writers being the spiritual medium in which stories come into the world."
+    },
+    {
+      "rank": 2,
+      "start": 780,
+      "end": 823,
+      "reason": "A beautiful case for cinema over other mediums, accessing an audience."
+    },
+    {
+      "rank": 3,
+      "start": 143,
+      "end": 233,
+      "reason": "The initial inspiration for her film and the dramatic question, including the protagonist's main challenge and premise of the story."
+    },
+    {
+      "rank": 4,
+      "start": 235,
+      "end": 270,
+      "reason": "She discusses more of her inspiration for her story."
+    },
+    {
+      "rank": 5,
+      "start": 340,
+      "end": 405,
+      "reason": "She talks about an animal wrangler, who is seldom discussed in such conversations, and I personally like it."
+    }
+  ]
+}

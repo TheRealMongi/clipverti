@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "validMeasurement": false,
+  "foregroundConservativeBoundingRadius": 962.8058588168885,
+  "guaranteedRadius": 51.2,
+  "reason": "Group CTM returned viewport coordinates; criterion used root SVG viewBox units. Test-only correction prepared, not run."
+}

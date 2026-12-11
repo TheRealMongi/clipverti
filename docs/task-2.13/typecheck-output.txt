@@ -1,0 +1,12 @@
+$ pnpm -r --include-workspace-root run typecheck:package
+Scope: all 5 workspace projects
+. typecheck:package$ tsc --noEmit --project tsconfig.json
+packages/shared typecheck:package$ tsc --noEmit --project tsconfig.json
+packages/shared typecheck:package: Done
+apps/web typecheck:package$ tsc --noEmit --project tsconfig.json
+services/processing typecheck:package$ tsc --noEmit --project tsconfig.json
+services/orchestrator typecheck:package$ tsc --noEmit --project tsconfig.json
+services/orchestrator typecheck:package: Done
+services/processing typecheck:package: Done
+. typecheck:package: Done
+apps/web typecheck:package: Done

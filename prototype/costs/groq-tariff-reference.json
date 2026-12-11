@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-23",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+  "crossCheck": "https://console.groq.com/docs/models",
+  "inputUSDPerMillionTokens": "0.15",
+  "cachedInputUSDPerMillionTokens": "0.075",
+  "outputUSDPerMillionTokens": "0.60",
+  "inputNanodollarsPerToken": 150,
+  "outputNanodollarsPerToken": 600,
+  "contextWindowTokens": 131072,
+  "maximumOutputTokens": 65536,
+  "scope": "Current public tariff reference, not proof of historical account tier, invoice, cash payment or credit allocation. No cache/free-tier discount is applied. Missing usage reserve assumes the listed model capacity and the saved requested output cap; it is a planning reserve, not a provider bill or hard dollar limit."
+}

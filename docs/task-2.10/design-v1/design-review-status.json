@@ -1,0 +1,30 @@
+{
+  "task": "2.10",
+  "ownerApprovalPending": true,
+  "refs": [
+    {
+      "path": "docs/task-2.10/design-proposal.md",
+      "sha256": "82586212ea12420ee2efa8fabc297c382e7e7f95006102ed1bf65b75cdf0a2cb"
+    },
+    {
+      "path": "docs/task-2.10/design-preview.html",
+      "sha256": "5b74fecfd46edac2fa3e1066220471c9d3fa7fd2b315d8bc3550ddf931ad982a"
+    },
+    {
+      "path": "docs/task-2.10/design-desktop-light.png",
+      "sha256": "b7c58d82de6e7907c500ee8beae3aca4fab742eba9631772e48c6831ceff9344"
+    },
+    {
+      "path": "docs/task-2.10/design-desktop-dark.png",
+      "sha256": "5208dd404821ad823c2abbdedf05b83392cb0c5fb7e1e578439a52dd815b1358"
+    },
+    {
+      "path": "docs/task-2.10/design-mobile-light.png",
+      "sha256": "e774580141b1bce9cea319f49a58ffcf10020533cc925c9bf989e46617953177"
+    },
+    {
+      "path": "docs/task-2.10/design-mobile-dark.png",
+      "sha256": "312232e28abc57614d2411db0d29ae8ecc1a848fc3c70bb24d12f85e35f2ec36"
+    }
+  ]
+}

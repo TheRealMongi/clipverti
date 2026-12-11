@@ -1,0 +1,13 @@
+{
+  "worker": "clipverti-web-preview",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "versionId": "65876492-aee4-4fe5-bac6-b25f836e7b5e",
+  "startupMs": 275,
+  "bundleUncompressedKiB": 5037.11,
+  "bundleGzipKiB": 1058.49,
+  "migration": "0003_google_auth.sql",
+  "migrationApplied": true,
+  "googleSecretsProvisioned": true,
+  "googleEnabled": true,
+  "productionChanged": false
+}

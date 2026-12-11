@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-23",
+  "status": "draft_not_launch_approved",
+  "currency": "USD",
+  "creditSourceMinutes": 1,
+  "paidCreditsExpire": false,
+  "targetMargin": 0.6,
+  "stageUSDPerSourceMinute": {
+    "transcription": 0.0044,
+    "analysis": 0.0004,
+    "selection": 0.002,
+    "rendering": 0.05,
+    "storageAndTransfer": 0.003,
+    "orchestrationAndEmail": 0.005,
+    "startup": 0.001,
+    "variableSupport": 0.005
+  },
+  "retryAndUnmeasuredMultiplier": 1.5,
+  "budgetUSDPerSourceMinute": 0.11,
+  "paymentFeeRate": 0.05,
+  "paymentFixedUSD": 0.5,
+  "checkoutTaxRateAssumption": 0.2,
+  "refundAndDisputeReserveRate": 0.02,
+  "trial": {
+    "sourceMinutes": 5,
+    "maximumProjects": 1,
+    "expiryDays": 7,
+    "watermarkedExports": true,
+    "assumedTrialToPayerConversion": 0.1
+  },
+  "packs": [
+    {"name": "Small", "sourceMinutes": 60, "priceUSD": 45},
+    {"name": "Medium", "sourceMinutes": 180, "priceUSD": 100},
+    {"name": "Large", "sourceMinutes": 360, "priceUSD": 190}
+  ],
+  "renderWorkloadAssumptions": {
+    "sourceMinutes": 60,
+    "moments": 10,
+    "secondsPerMoment": 90,
+    "platformVariants": 6,
+    "encodesPerVariantIncludingEdits": 2,
+    "resolutionCostMultiplier": 2.25,
+    "captionAndLayoutCostMultiplier": 2
+  },
+  "stressUSDPerSourceMinute": 0.19,
+  "stressTrialToPayerConversion": 0.05,
+  "sources": {
+    "paymentReference": "https://www.paddle.com/pricing",
+    "storageReference": "https://developers.cloudflare.com/r2/pricing/",
+    "deepgramEvidence": "prototype/costs/deepgram-billing-report.json",
+    "analysisEvidence": "prototype/costs/modal-analysis-billing-report.json",
+    "renderEvidence": "prototype/costs/modal-render-billing-report.json",
+    "selectionReference": "prototype/outputs/costs/selection-reference-costs.json"
+  }
+}

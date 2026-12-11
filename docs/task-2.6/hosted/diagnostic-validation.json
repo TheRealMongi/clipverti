@@ -1,0 +1,15 @@
+{
+  "previewOnly": true,
+  "requiresExplicitFlag": true,
+  "publicErrorsUnchanged": true,
+  "allWorkspaceChecksPassed": true,
+  "testCount": 79,
+  "diagnosticTests": 7,
+  "tailSanitizerSelfTestPassed": true,
+  "rawTailMetadataSaved": false,
+  "allowedLiveRetries": 1,
+  "liveRetriesUsed": 0,
+  "productionChanged": false,
+  "buildPassed": true,
+  "buildSession": 56353
+}

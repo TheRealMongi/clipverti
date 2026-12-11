@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "ADDED-10",
+  "reviewer": "owner",
+  "blindPicksSha256": "54363a4d714e3341d79f51c6d8a14aec51ff5a51dac520d94404ee68cf187e84",
+  "selectionSha256": "22fc9770fbc601954b8df53e05af2d3014df3f160c6c06a346b04650adcfef03",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-06T22:22:57.018Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": false,
+      "reason": "Extend to 03:31 to cover unit vectors î, ĵ, k̂ and building vectors from them. Keep the new version and remove the original."
+    },
+    {
+      "rank": 2,
+      "keep": false,
+      "reason": "The professor takes longer than the selected timecodes to explain how to calculate the length of a vector."
+    },
+    {
+      "rank": 3,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 4,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 5,
+      "keep": false,
+      "reason": "Extend to 12:07 so the clip is complete and standalone. The professor explains treating vectors as geometric objects versus numerically. Keep the new version and remove the original."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "Keep only the revised 03:35–04:17 version for the whole context; remove the original."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "Begin at 13:06 and end at 13:30 for the whole context. Keep the new version and remove the original."
+    },
+    {
+      "rank": 8,
+      "keep": true,
+      "reason": "Short and sweet; I like it."
+    },
+    {
+      "rank": 9,
+      "keep": false,
+      "reason": "No context; the clip cannot stand alone."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "The clip seems to be in the middle of nowhere and does not feel self-sufficient."
+    }
+  ]
+}

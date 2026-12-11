@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "stage": "heldout_failed_transcription_transport_cost_evidence",
+  "inputId": "HELDOUT-03",
+  "scope": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-03/transcription-scope/scope-cb7b393e929b458f94fea96c046d4067163c20cf9b2a4130a8b8b1193336087c.json",
+    "sha256": "c9811c3c9f304a607ac7eaae63dddec5b90e15271899ac266f56bf18051d0d0d"
+  },
+  "audioSubmissionAttempts": 1,
+  "readOnlyAccountChecks": 2,
+  "uploadStreamBytes": 393216,
+  "totalAudioBytes": 19253350,
+  "localRequestElapsedSeconds": 600.120804031,
+  "providerResponseCodeFromMatchingLog": 408,
+  "providerProcessingSeconds": null,
+  "gpuSeconds": null,
+  "billedUSD": null,
+  "referenceUSD": 0.372395512,
+  "authorizedCeilingUSD": 0.5,
+  "reservationStatus": "held_uncertain_outcome",
+  "retryPerformed": false,
+  "limits": "No client request ID or response body captured. Unique request-log time/options association; null cost is not a zero-charge assertion."
+}

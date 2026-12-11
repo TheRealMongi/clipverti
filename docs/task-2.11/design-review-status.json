@@ -1,0 +1,98 @@
+{
+  "task": "2.11",
+  "revision": 2,
+  "ownerApprovalPending": false,
+  "taskMarkedComplete": true,
+  "scope": "Desktop/mobile shell, account/theme access, wordmark/app-icon proposal, safe-area and contextual-action placement; both themes",
+  "refs": [
+    {
+      "path": "docs/task-2.11/design-proposal.md",
+      "sha256": "e7441980764de397939d939feb2db16c0c7348cb64efdb4a95621736bad6ec5e"
+    },
+    {
+      "path": "docs/task-2.11/shell-preview.html",
+      "sha256": "19ab60fe1c8ce2569d7d6877c9f263633ae54f63f927d1462812210e0f9bb80f"
+    },
+    {
+      "path": "docs/task-2.11/identity-preview.html",
+      "sha256": "fc4566421ca12db78bd859c2255e1042021d8952d59d71977416eb964dec85f0"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-mark.svg",
+      "sha256": "8d80bffe6258a5d84a2dcb5e5332201d0b428bbbbb348bc2e29493aad4c9a962"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-wordmark-light.svg",
+      "sha256": "3b5334f3a8290189058cb472ddc7accbb632b2520ddf5619385fdd12e2396852"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-wordmark-dark.svg",
+      "sha256": "96369e1daca550ebaadc06abb0416c62955f3120b172656db83c8b9cfcf36654"
+    },
+    {
+      "path": "docs/task-2.11/identity-board.png",
+      "sha256": "a40300b1d73f84f40910417d6ca9af4c5f83ba9f8e22c0ff3e9b529f74342d26"
+    },
+    {
+      "path": "docs/task-2.11/shell-desktop-light.png",
+      "sha256": "f088483985eb5be9e9d102bed126776b933e50790ef33d9043cfa31c04e6c935"
+    },
+    {
+      "path": "docs/task-2.11/shell-desktop-dark.png",
+      "sha256": "10c21fabf3e9f297055c1a6356ee13e444662fec9aec6e9bb57506b22349396d"
+    },
+    {
+      "path": "docs/task-2.11/shell-mobile-light.png",
+      "sha256": "ad242a5efff76f806040ea57a17164d21cf3ea2734df21057e4958cf02ab8335"
+    },
+    {
+      "path": "docs/task-2.11/shell-mobile-dark.png",
+      "sha256": "7145b67c6d19ebdae7090b16e2447aaa09e7a284fb7368a32e596044ba5c86e3"
+    },
+    {
+      "path": "docs/task-2.11/account-menu-desktop-light.png",
+      "sha256": "dc421aab0950609a8033bef2bdf2589a88542c4d3234fd8e7cca62e8f53bb0c1"
+    },
+    {
+      "path": "docs/task-2.11/account-menu-desktop-dark.png",
+      "sha256": "6c5a04cd0687c30d7e6aa198cb1d44a6c1b415133b2f97fa7e8e0d887d8d476c"
+    },
+    {
+      "path": "docs/task-2.11/account-mobile-light.png",
+      "sha256": "d31869921f75b324bb869844436551b6ebea029a38b3ad0beb275aadf296e81b"
+    },
+    {
+      "path": "docs/task-2.11/account-mobile-dark.png",
+      "sha256": "73f3fde7a27016b4dd551b0951cab2c8aa761d42468123bda4fdb45f64fb2237"
+    },
+    {
+      "path": "docs/task-2.11/icon-comparison.png",
+      "sha256": "48c7fd9bd53f354a44e77974ad4aadc5c25f546c026ad4404d062bc4ec74fa21"
+    },
+    {
+      "path": "docs/task-2.11/icon-comparison.html",
+      "sha256": "4965bcf7b6110f8bcdc09d693eb11b5b55cbfbda647e3bebfbd7959bf4c14072"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-mark-two.svg",
+      "sha256": "56974895b51d8707067e7d2c98f98dc0befd1ae5c50d32c6b4486c273cef1f79"
+    },
+    {
+      "path": "docs/task-2.11/clipverti-mark-three.svg",
+      "sha256": "8d80bffe6258a5d84a2dcb5e5332201d0b428bbbbb348bc2e29493aad4c9a962"
+    }
+  ],
+  "ownerConditionalApproval": true,
+  "shellDesignApproved": true,
+  "identityRevisionCondition": "Break upright strip into2or3vertically stacked parts to avoid reading CI",
+  "identityRevisionPending": false,
+  "ownerApproved": true,
+  "conditionFulfilled": true,
+  "selectedUprightSegmentCount": 3,
+  "selectionWithinApprovedRange": [
+    2,
+    3
+  ],
+  "selectedBy": "Assistant recommendation within owner condition; comparison retained",
+  "approvalDate": "2026-12-11"
+}

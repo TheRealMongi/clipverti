@@ -1,0 +1,6 @@
+{
+  "approvedBy": "Owner explicit instruction to apply verifier fix, retry preview once and continue production if it passes",
+  "appliedAt": "2026-12-08T01:13:36.242187+00:00",
+  "sha256": "6f73306b5c646418aee924cd7e6cac889b4335dd4ce0021db221fc27da8be539",
+  "target": "docs/deployments/task-2.2/probe.py"
+}

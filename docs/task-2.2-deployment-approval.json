@@ -1,0 +1,14 @@
+{
+  "approvedAt": "2026-12-08T01:06:02.555362+00:00",
+  "ownerExactReply": "you may",
+  "proposal": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-2.2-deployment-proposal.md",
+    "sha256": "623562827778857c75aff081056f6c5f1c845776bccc8794f217ac182229aa88"
+  },
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "previewFirst": true,
+  "productionOnlyAfterHostedPreviewPasses": true,
+  "freePlanOnly": true,
+  "upgradeAuthorised": false,
+  "rebuildAuthorised": false
+}

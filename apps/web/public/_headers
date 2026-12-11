@@ -1,0 +1,5 @@
+/sw.js
+  Cache-Control: no-cache, max-age=0, must-revalidate
+  Service-Worker-Allowed: /
+/offline
+  Cache-Control: public, max-age=0, must-revalidate

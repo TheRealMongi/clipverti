@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "inputId": "HELDOUT-03",
+  "stage": "local_review_renders",
+  "clips": 8,
+  "metrics": {
+    "elapsedSeconds": 702.4477262739965,
+    "cpuSeconds": 1453.796192,
+    "gpuSeconds": 0,
+    "billedUSD": 0
+  },
+  "limits": "Sum of saved renderer metrics only; excludes prior transcription/analysis, operator time and unmeasured local overhead.",
+  "providerRequests": 0
+}

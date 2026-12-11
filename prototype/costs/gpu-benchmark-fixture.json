@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "stage": "task_1_10_gpu_provider_benchmark_fixture",
+  "status": "prepared_not_submitted",
+  "inputId": "LOCAL-04",
+  "source": {
+    "sourceSha256": "14592292ac0d032c112d3001394d85242e45bbd4eb2a5e4bdfb4b0257a394878",
+    "selectedIntervalSeconds": {
+      "start": 0,
+      "end": 600
+    },
+    "permissionRecord": "prototype/corpus.md#source-and-permission-record"
+  },
+  "audioFixture": {
+    "path": "prototype/outputs/costs/LOCAL-04-first-10m-16k-mono.wav",
+    "sha256": "b193ee5dd0396881c18d07ab30981d1ba7f6f57688778fae473999d6ed09b659",
+    "durationSeconds": 600,
+    "sampleRateHz": 16000,
+    "channels": 1,
+    "encoding": "pcm_s16le",
+    "sizeBytes": 19200078
+  },
+  "requiredRunsPerProvider": [
+    "cold",
+    "warm"
+  ],
+  "requiredEvidencePerRun": [
+    "provider name and region",
+    "machine or GPU type",
+    "container and model image digest",
+    "request start, ready, and completion timestamps",
+    "provider usage or billing receipt",
+    "GPU, CPU, and memory seconds where the provider exposes them",
+    "transcript output checksum"
+  ],
+  "nonClaims": [
+    "Fixture preparation is not a provider submission.",
+    "No provider, API key, account, model version, charge, cold-start result, or GPU benchmark has been selected or inferred."
+  ]
+}

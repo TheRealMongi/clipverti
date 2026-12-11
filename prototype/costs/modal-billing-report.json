@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "source": "modal billing report --start 2026-11-22 --resolution h --json",
+  "scope": "Provider-reported workspace usage cost, not cash payment or credit allocation evidence",
+  "rows": [
+    {"Object ID":"ap-wtpYSOZvmuaeH91ldTLN5w","Description":"clipverti-cost-asr-trial","Environment":"main","Interval Start":"2026-11-22T04:00:00","Cost":"0.00089148"},
+    {"Object ID":"ap-etz9kUxxdCBJfRfxsI8PfJ","Description":"clipverti-cost-asr-trial","Environment":"main","Interval Start":"2026-11-22T11:00:00","Cost":"0.00202810"},
+    {"Object ID":"ap-lHYpz5Uc2buytF8DKOiifx","Description":"clipverti-cost-asr-trial","Environment":"main","Interval Start":"2026-11-22T11:00:00","Cost":"0.03006681"}
+  ],
+  "successfulTrialUSD": "0.03006681",
+  "failedAttemptsUSD": "0.00291958",
+  "totalReportedUSD": "0.03298639"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "source_zone_confirmed_inventory_scopes_missing",
+  "connectedEmail": "oligasibanda@gmail.com",
+  "visibleAccountId": "d56cccf2b181b6c1d811625edee7f83f",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "clipvertiZoneConfirmed": true,
+  "zoneId": "d764ee8204501051b093a9789d2eb368",
+  "zoneStatus": "active",
+  "nameservers": [
+    "frida.ns.cloudflare.com",
+    "nikon.ns.cloudflare.com"
+  ],
+  "inventoryReads": {
+    "dns": {
+      "httpStatus": 403,
+      "requiredReadScope": "dns.read"
+    },
+    "dnssec": {
+      "httpStatus": 403,
+      "requiredReadScope": "dns.read"
+    },
+    "zoneSettings": {
+      "httpStatus": 403,
+      "requiredReadScope": "zone-settings.read"
+    },
+    "workerRoutes": {
+      "httpStatus": 403,
+      "requiredReadScope": "workers-routes.read"
+    },
+    "emailRoutingSettings": {
+      "httpStatus": 403,
+      "requiredReadScope": "zone-settings.read"
+    }
+  },
+  "proposedRecovery": "Request these three read-only inventory scopes together, preserving existing scopes. Await owner approval. No write scopes, retry or migration performed.",
+  "mutations": 0
+}

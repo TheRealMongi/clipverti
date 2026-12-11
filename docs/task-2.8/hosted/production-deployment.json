@@ -1,0 +1,14 @@
+{
+  "worker": "clipverti-web-production",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "versionId": "579bbfef-de3f-4943-953d-f3e6b1e6f72d",
+  "migration": "0004_account_deletion.sql",
+  "migrationApplied": true,
+  "deletionEnabled": true,
+  "schedule": "*/10 * * * *",
+  "startupMs": 108,
+  "bundleUncompressedKiB": 5584.76,
+  "bundleGzipKiB": 1143.57,
+  "sameValidatedBuild": true,
+  "productionAccountsDeletedByTest": 0
+}

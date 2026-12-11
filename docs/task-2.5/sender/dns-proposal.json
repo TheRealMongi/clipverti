@@ -1,0 +1,46 @@
+{
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "zoneId": "6f996bb3f5775d1390e28abbd18b73c7",
+  "approved": true,
+  "records": [
+    {
+      "type": "TXT",
+      "name": "resend._domainkey.clipverti.com",
+      "content": "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDG3hw5NU5nCEl0NSNJEiCcYZMnGjXjTVEdCp1AWgGj2HLN7x9R7Vai5GpUaP3u/y7DBSfYmJyvyETPychXVmQ4e6fMuSiwoNppP9XZPyv61q0OvG3kyIKzn66U1CS1HXlRnTYg3rs44ugZaePn9jIWi6TqqIWRI5XBcC4oAa5WTQIDAQAB",
+      "ttl": 1,
+      "proxied": false
+    },
+    {
+      "type": "MX",
+      "name": "send.clipverti.com",
+      "content": "feedback-smtp.eu-west-1.amazonses.com",
+      "priority": 10,
+      "ttl": 1,
+      "proxied": false
+    },
+    {
+      "type": "TXT",
+      "name": "send.clipverti.com",
+      "content": "v=spf1 include:amazonses.com ~all",
+      "ttl": 1,
+      "proxied": false
+    },
+    {
+      "type": "CNAME",
+      "name": "rsend.clipverti.com",
+      "content": "send.forge.rmta.net",
+      "ttl": 1,
+      "proxied": false
+    },
+    {
+      "type": "TXT",
+      "name": "_dmarc.clipverti.com",
+      "content": "v=DMARC1; p=none;",
+      "ttl": 1,
+      "proxied": false
+    }
+  ],
+  "existingRecords": "Preserve all existing records; recheck before changes",
+  "verification": "After approval/additions, ask Resend to check once then read status; no email send included",
+  "approval": "Owner explicitly approved five records and verification"
+}

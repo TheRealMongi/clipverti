@@ -1,0 +1,12 @@
+{
+ "worker":"clipverti-web-preview",
+ "versionId":"d6e9f907-9a31-41a7-9e1d-9f278c8642d7",
+ "startupMs":283,
+ "bundleUncompressedKiB":5044.32,
+ "bundleGzipKiB":1061.80,
+ "diagnosticsPreviewOnly":true,
+ "workspaceTestsPassed":79,
+ "buildPassed":true,
+ "liveRetriesUsed":0,
+ "productionChanged":false
+}

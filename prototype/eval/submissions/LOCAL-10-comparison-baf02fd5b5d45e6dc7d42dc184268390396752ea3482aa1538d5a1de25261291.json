@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-11-05T22:12:42.175Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-10-blind-597bf6d40f0b10902c41933f47b942703b7ad280d95670a4d40b36162ae8f211.json",
+    "sha256": "e4378e2337b9448d3e3b6a58d436137c00decc36b85747a41119de0429c6109a"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-10-sectioned-8ee3cb09e0c2db1e5ae3ef03d9cca240a59461f402ed4ca7df8ecd4a860e3052/result.json",
+    "sha256": "1e97fe07bdaab438e1c9576b6995732c9feb666a2c99e83e66b1a349b406eca2"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-10-decisions-7a086e2fc361ab7f35b6616823fa3667d4058593b4c3ff7b74ac4a58ca294cd4.json",
+    "sha256": "213e4eb52c196dfbcc6538a93334c8d543fb65c7c04a88f5f90a0b353597284a"
+  },
+  "assessmentScope": "One finished original render and nine source passages; source-passage judgements do not resolve technical boundary flags.",
+  "technicalStatus": {
+    "renderedOriginalClips": 1,
+    "renderedKeepCount": 1,
+    "renderedRemoveCount": 0,
+    "unresolvedSpeechShotProposals": 5,
+    "unresolvedFrameProposals": 4,
+    "completeRenderedSource": false
+  },
+  "requestedOwnerAmendments": [
+    {
+      "rank": 1,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Here we see Zwo’s reason and motivation for writing: “I write for real people.”",
+      "requestedSourceRanges": [
+        {
+          "start": 156.03,
+          "end": 191
+        }
+      ],
+      "nominalDurationSeconds": 34.97,
+      "boundaryInterpretation": "Owner changed only the end; original exact start 156.03 seconds retained.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T21:27:19.926403+00:00"
+    },
+    {
+      "rank": 2,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "The host talks about the deep-seated loneliness found in a city that is seemingly buzzing with life.",
+      "requestedSourceRanges": [
+        {
+          "start": 678,
+          "end": 740
+        }
+      ],
+      "nominalDurationSeconds": 62,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T21:32:19.171459+00:00"
+    },
+    {
+      "rank": 3,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Mandisa talks about auditioning for a lesser part, but her audition was so good that Zwo asked her to play the lead.",
+      "requestedSourceRanges": [
+        {
+          "start": 840,
+          "end": 904.92
+        }
+      ],
+      "nominalDurationSeconds": 64.92,
+      "boundaryInterpretation": "Owner changed only the start; original exact end 904.92 seconds retained, previously displayed as 15:05.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T21:41:11.540451+00:00"
+    },
+    {
+      "rank": 6,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Zwo discusses how he and his Director of Photography use lighting and framing as part of their storytelling and to engage the audience instead of spoon-feeding them, which could be seen as patronising the audience.",
+      "requestedSourceRanges": [
+        {
+          "start": 1604.44,
+          "end": 1680
+        }
+      ],
+      "nominalDurationSeconds": 75.56,
+      "boundaryInterpretation": "Owner changed only the end; original exact start 1604.44 seconds retained, previously displayed as 26:44.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T21:59:08.052841+00:00"
+    },
+    {
+      "rank": 7,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "The host notes how the audience is introduced to the storytelling style of the film from the very first scene.",
+      "requestedSourceRanges": [
+        {
+          "start": 1682.9349,
+          "end": 1760
+        }
+      ],
+      "nominalDurationSeconds": 77.0651,
+      "boundaryInterpretation": "Owner changed only the end; original exact start 1682.9349 seconds retained, previously displayed as 28:03.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T22:03:48.607441+00:00"
+    },
+    {
+      "rank": 9,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Zwo talks about drawing from his personal lived experiences when writing his characters and stories.",
+      "requestedSourceRanges": [
+        {
+          "start": 516.91,
+          "end": 602
+        }
+      ],
+      "nominalDurationSeconds": 85.09,
+      "boundaryInterpretation": "Owner changed only the end; original exact start 516.91 seconds retained, previously displayed as 08:37.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T22:07:56.642520+00:00"
+    },
+    {
+      "rank": 10,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "From the very first shot and scene, audiences are not spoon-fed, and it is plot twist after plot twist from then on.",
+      "requestedSourceRanges": [
+        {
+          "start": 1725,
+          "end": 1764.015
+        }
+      ],
+      "nominalDurationSeconds": 39.015,
+      "boundaryInterpretation": "Owner changed only the start; original exact end 1764.015 seconds retained, previously displayed as 29:24.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T22:12:42.175Z"
+    }
+  ],
+  "improvementNotes": [
+    {
+      "rank": 8,
+      "suggestion": "Prefer a vertical single shot of the speaker instead of the wide two-shot with a blurred background.",
+      "originalVersionAccepted": true,
+      "status": "suggestion_no_edit_applied",
+      "receivedAt": "2026-11-05T21:17:21.713244+00:00"
+    }
+  ],
+  "result": {
+    "inputId": "LOCAL-10",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 1,
+    "candidates": 10,
+    "keepRate": 0.1,
+    "meetsProposedKeepTarget": false,
+    "independentTopFiveMatched": 1,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": [
+      {
+        "appRank": 1,
+        "editorRank": 2
+      }
+    ]
+  },
+  "taskComplete": false
+}

@@ -1,0 +1,7 @@
+{
+  "failure": "End did not focus System",
+  "sourceEvidence": "@radix-ui/react-roving-focus/dist/index.mjs: End -> last; setTimeout(() => focusFirst(candidateNodes))",
+  "scope": "Test asserted deferred focus synchronously",
+  "appChanged": false,
+  "runOutput": "docs/task-2.10/browser/themes-remaining-output.txt"
+}

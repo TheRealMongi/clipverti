@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "googleTarget": 48,
+      "style": {
+        "font": "\"Google Sans\", Inter, \"Inter Fallback\", system-ui, sans-serif",
+        "color": "rgb(31, 31, 31)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(116, 119, 117)"
+      },
+      "entryAndEmail": true,
+      "linkAndStatus": true,
+      "signout": true,
+      "overflow": false
+    }
+  ],
+  "callbackMessages": true,
+  "untrustedRedirectBlocked": true,
+  "rateLimit": true,
+  "starts": 14,
+  "pageErrors": [],
+  "backend": "mocked; no external calls or emails"
+}

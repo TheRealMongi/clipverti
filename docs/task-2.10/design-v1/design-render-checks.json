@@ -1,0 +1,36 @@
+{
+  "designArtifactsRendered": true,
+  "runner": "Playwright CLI0.1.22",
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "font": "Inter, system-ui, sans-serif",
+      "interLoaded": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "font": "Inter, system-ui, sans-serif",
+      "interLoaded": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "font": "Inter, system-ui, sans-serif",
+      "interLoaded": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "font": "Inter, system-ui, sans-serif",
+      "interLoaded": true
+    }
+  ],
+  "productionUiImplemented": false,
+  "isolatedSessionClosed": true
+}

@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "stage": "lifecycle load",
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8787/account\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8787/account\", waiting until \"load\"\u001b[22m\n",
+  "completed": [],
+  "observed": null
+}

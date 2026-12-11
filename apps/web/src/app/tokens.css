@@ -1,0 +1,96 @@
+/* Approved option B, including the design spec's contrast corrections. */
+:root {
+  /* Google provider branding exception, per its official button guidelines. */
+  --google-fill: #fff;
+  --google-stroke: #747775;
+  --google-text: #1f1f1f;
+  --background: #f2f2f7;
+  --overlay: #0006;
+  --foreground: #1c1c1e;
+  --card: #fff;
+  --card-foreground: #1c1c1e;
+  --popover: #fff;
+  --popover-foreground: #1c1c1e;
+  --primary: #0062cc;
+  --primary-hover: #0058b8;
+  --link: #0062cc;
+  --primary-foreground: #fff;
+  --secondary: #e5e5ea;
+  --secondary-foreground: #1c1c1e;
+  --muted: #f2f2f7;
+  --muted-foreground: #636366;
+  --accent: #e5e5ea;
+  --accent-foreground: #1c1c1e;
+  --destructive: #b3261e;
+  --destructive-foreground: #fff;
+  --border: #d1d1d6;
+  --input: #86868b;
+  --ring: #0062cc;
+  --success: #1f7a36;
+  --success-foreground: #fff;
+  --warning: #9a5b00;
+  --warning-foreground: #fff;
+  --switch-off: #e5e5ea;
+  --radius: 0.75rem;
+  --radius-control: 999px;
+  --radius-dropzone: 1rem;
+  --radius-icon: 0.5625rem;
+  --radius-checkbox: 0.3125rem;
+  --radius-tooltip-arrow: 0.125rem;
+  --switch-height: 1.25rem;
+  --switch-width: 2.25rem;
+  --switch-height-small: 1rem;
+  --switch-width-small: 1.75rem;
+  --text-caption: 0.8125rem;
+  --text-component-title: 1.4375rem;
+  --space-page: 1.5rem;
+  --control-height: 3rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-title: 1.5rem;
+  --text-hero: 2.25rem;
+  --text-offline-title: 1.75rem;
+  --pwa-guide-width: 28.75rem;
+  --shell-header-height: 3.5rem;
+  --shell-tabs-height: 4rem;
+  --shell-header-rail: 78rem;
+  --shell-content-rail: 72rem;
+  --shell-action-rail: 69rem;
+  --shell-menu-width: 16.5rem;
+  --text-brand: 1.3125rem;
+  --text-tab: 0.75rem;
+  --tracking-brand: -0.040625rem;
+  --shadow-shell: 0 0.375rem 1.5rem
+    color-mix(in srgb, var(--foreground) 7%, transparent);
+  --shadow-shell-active: 0 1px 3px
+    color-mix(in srgb, var(--foreground) 7%, transparent);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+.dark {
+  --background: #000;
+  --foreground: #f5f5f7;
+  --card: #1c1c1e;
+  --card-foreground: #f5f5f7;
+  --popover: #1c1c1e;
+  --popover-foreground: #f5f5f7;
+  --primary: #0071e3;
+  --primary-hover: #0064c9;
+  --link: #70b8ff;
+  --primary-foreground: #fff;
+  --secondary: #2c2c2e;
+  --secondary-foreground: #f5f5f7;
+  --muted: #1c1c1e;
+  --muted-foreground: #b6b6b8;
+  --accent: #39393d;
+  --accent-foreground: #f5f5f7;
+  --destructive: #ffaaa5;
+  --destructive-foreground: #1c1c1e;
+  --border: #48484a;
+  --input: #8e8e93;
+  --ring: #70b8ff;
+  --success: #30d158;
+  --success-foreground: #1c1c1e;
+  --warning: #ff9f0a;
+  --warning-foreground: #1c1c1e;
+  --switch-off: #39393d;
+}

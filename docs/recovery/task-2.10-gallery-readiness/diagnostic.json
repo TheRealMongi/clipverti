@@ -1,0 +1,17 @@
+{
+  "stage": 1,
+  "target": "light:light",
+  "appearance": null,
+  "deviceDark": false,
+  "rootDark": false,
+  "beforeMount": {
+    "dark": false,
+    "scheme": "light"
+  },
+  "storedChoice": "light",
+  "completedWaits": [],
+  "transitionWaitMs": 5000,
+  "toolSessionRefreshed": true,
+  "connectedPlaywrightUsed": true,
+  "assessment": "Startup script ran, but React gallery output absent within transition timeout; separate startup readiness from theme state. Exact exclusive loading cause not established."
+}

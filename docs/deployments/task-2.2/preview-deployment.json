@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-08T01:08:31.387689+00:00",
+  "environment": "preview",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "worker": "clipverti-web-preview",
+  "url": "https://clipverti-web-preview.sandiledlmn.workers.dev",
+  "versionId": "c055da69-7f6f-4b8d-a3eb-1eaa4f16d349",
+  "deploySession": 79258,
+  "exitCode": 0,
+  "startupMilliseconds": 114,
+  "uploadedAssetFiles": 13,
+  "reusedAssetFiles": 6,
+  "bundleUncompressedKiB": 4466.7,
+  "bundleGzipKiB": 933.63,
+  "runtimeVerificationPending": false,
+  "productionDeployed": true,
+  "upgradePerformed": false,
+  "runtimeVerificationStatus": "passed_with_identified_client",
+  "verification": "preview-hosted-verification-identified-client.json"
+}

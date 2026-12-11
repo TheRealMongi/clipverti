@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "inputId": "HELDOUT-03",
+  "stage": "local_reviewed_excerpt_alignment",
+  "device": "cpu",
+  "threads": 2,
+  "successfulAlignmentElapsedSeconds": 35.12497588199767,
+  "failedAttemptElapsedSeconds": null,
+  "gpuSeconds": 0,
+  "externalRequests": 0,
+  "billedUSD": null,
+  "note": "Local alignment runtime only; excludes imports, failed attempts and any provider processing. No provider call or charge during alignment."
+}

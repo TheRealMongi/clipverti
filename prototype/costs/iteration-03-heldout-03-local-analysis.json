@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "inputId": "HELDOUT-03",
+  "stage": "local_analysis",
+  "resultSha256": "1e51d680e45949f14e86c93d4850d607776078a31b91e811ddd8573268f3edbb",
+  "elapsedSeconds": 639.2185634259986,
+  "mediaPassSeconds": 600.7612873620128,
+  "faceInferenceSeconds": 257.20305539402034,
+  "cpuSeconds": 1245.117611,
+  "gpuSeconds": 0,
+  "billedUSD": null,
+  "sampleCount": 6572,
+  "samplesWithFaces": 6483,
+  "providerRequests": 0
+}

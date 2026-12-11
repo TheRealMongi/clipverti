@@ -1,0 +1,13 @@
+{
+  "id": "1a26003c2c5a9b26",
+  "date": "2026-12-10T12:53:08+00:00",
+  "labels": [
+    "UNREAD",
+    "IMPORTANT",
+    "CATEGORY_UPDATES",
+    "INBOX"
+  ],
+  "deliveryConfirmed": true,
+  "codeWithheldByConnector": true,
+  "codeRecorded": false
+}

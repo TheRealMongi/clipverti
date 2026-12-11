@@ -1,0 +1,17 @@
+{
+  "inputId": "ADDED-10",
+  "reviewer": "owner",
+  "variant": "raw_model",
+  "kept": 3,
+  "candidates": 10,
+  "keepRate": 0.3,
+  "meetsProposedKeepTarget": false,
+  "independentTopFiveMatched": 1,
+  "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+  "matches": [
+    {
+      "appRank": 6,
+      "editorRank": 4
+    }
+  ]
+}

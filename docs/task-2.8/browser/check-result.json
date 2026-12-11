@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "cancelInitialFocus": true,
+      "focusTrap": true,
+      "escapeAndFocusReturn": true,
+      "typedConfirmation": true,
+      "minimumTarget": 48,
+      "overflow": false,
+      "noPrematureSuccess": true,
+      "retryThenCompletion": true
+    }
+  ],
+  "unauthorized": true,
+  "serviceFailure": true,
+  "pageErrors": [],
+  "backend": "mocked; zero real account/media deletions"
+}

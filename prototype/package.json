@@ -1,0 +1,31 @@
+{
+  "name": "@clipverti/prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "transcribe": "node --env-file-if-exists=../.env.prototype stages/transcribe.ts",
+    "transcribe:assemble": "node stages/transcribe.ts --assemble-saved",
+    "transcribe:deepgram:smart-casuals": "node --env-file=../.env.prototype stages/deepgram-request.ts outputs/deepgram-trial/LOCAL-10-import-request.json outputs/deepgram-trial/LOCAL-10-full.flac outputs/deepgram-trial/LOCAL-10-direct",
+    "transcribe:deepgram:smart-casuals:small": "node --env-file=../.env.prototype stages/deepgram-request.ts outputs/deepgram-trial/LOCAL-10-small-import-request.json outputs/deepgram-trial/LOCAL-10-small.ogg outputs/deepgram-trial/LOCAL-10-small-direct",
+    "transcribe:deepgram:remaining": "node --env-file=../.env.prototype stages/deepgram-batch.ts outputs/deepgram-corpus/remaining-plan.json",
+    "analyze": "node stages/analyze.ts",
+    "analyze:smoke": "node stages/analyze-smoke.ts",
+    "select-clips": "node --env-file-if-exists=../.env.prototype stages/select-clips.ts",
+    "snap-cuts": "node stages/snap-cuts.ts",
+    "reframe": "node stages/reframe.ts",
+    "reframe:preview": ".venv/bin/python stages/reframe-preview.py",
+    "render": "node stages/render.ts",
+    "pipeline": "node --env-file-if-exists=../.env.prototype run.ts"
+  },
+  "dependencies": {
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.4",
+    "vitest": "5.0.4"
+  }
+}

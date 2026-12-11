@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-07T22:54:04.615243+00:00",
+  "destination": {
+    "email": "sandiledlmn@gmail.com",
+    "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476"
+  },
+  "sourceZoneVisible": false,
+  "browserAccess": "host_unavailable",
+  "namedDestinationCollisionChecks": {
+    "workers": {
+      "clipvertiNamedResources": [],
+      "scope": "Names only; not a full dependency inventory."
+    },
+    "r2": {
+      "clipvertiNamedResources": [],
+      "scope": "Names only; not proof no differently named related resource exists."
+    },
+    "pages": {
+      "status": "incomplete",
+      "httpStatus": 400,
+      "errorCode": 8000024,
+      "reason": "List options rejected: page=1, per_page=100.",
+      "proposedRecovery": "Use documented/default pagination for a read-only Pages listing after owner recovery approval. No retry performed."
+    }
+  },
+  "publicBaseline": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/docs/migrations/clipverti-account/public-baseline-2026-12-08.json",
+    "sha256": "4fd7d69bc51ff3e369270f912b52fa24514ffe942e5982fe8f9ae63b3cde115a"
+  },
+  "mutations": 0
+}

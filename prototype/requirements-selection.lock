@@ -1,0 +1,2 @@
+# Existing prototype runtime used for local token counting.
+tokenizers==0.22.2

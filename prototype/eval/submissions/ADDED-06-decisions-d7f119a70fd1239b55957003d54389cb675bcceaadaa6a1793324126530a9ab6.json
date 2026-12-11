@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "ADDED-06",
+  "reviewer": "owner",
+  "blindPicksSha256": "6308a331e97385ae04a8acfe018a5660f5a3d7dcf2cd9f04d095c5bcfa1a881c",
+  "selectionSha256": "eca9dee645fda54f7a27a7bf3fa9dcb6ad9c6208e6ea814ef0e04167a8415467",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-05T19:34:08.114Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": true,
+      "reason": "Cleanly cut; I like it. It shows the clairvoyant’s power without much else."
+    },
+    {
+      "rank": 2,
+      "keep": true,
+      "reason": "Clean cuts and a few shot changes, as in the previous clip, which I like. I like the contrast in how both characters feel about trains."
+    },
+    {
+      "rank": 3,
+      "keep": true,
+      "reason": "Cleanly cut and introduces McFee and his jolly and chatty nature in contrast to the murderous man of few words that is Harold."
+    },
+    {
+      "rank": 4,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version beginning at 13:23. It's Harold's official reception at Mrs Mitchell's boarding house and shows her eagerness to be of service."
+    },
+    {
+      "rank": 5,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised 14:38–15:48 version. This is the first sign of Harold's peculiarity, or that something is not quite right with him."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "The clip cannot stand alone; a lot of context is left out."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 19:25. Mrs Mitchell walks in on Willie and Barney discussing how to manipulate her."
+    },
+    {
+      "rank": 8,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised 20:53–21:33 version. It's Mike's sudden disappearance and Harold offering to go find him."
+    },
+    {
+      "rank": 9,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised 26:18–26:50 version. Mike asks Harold whether he was the man Mike saw at the train station putting a bundle on the train."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised 31:53–33:21 version. McFee breaks the story of a dead woman’s body discovered on a train; Ruth is shaken for her son Mike’s sake, and Harold offers to help talk to Mike."
+    }
+  ]
+}

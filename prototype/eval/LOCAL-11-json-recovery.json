@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "stage": "provider_json_recovery_proposal",
+  "inputId": "LOCAL-11",
+  "status": "recovered_section_validated",
+  "recordedAt": "2026-11-05T10:58:53.797551+00:00",
+  "errorEvidence": {
+    "path": "prototype/outputs/selection/LOCAL-11-sectioned-7acf13e8d97ae472963ce390afc788eb3d2bd5fe4547c3f984a3e531788bdfaa/requests/LOCAL-11-selection-dbad125af4b0231af30639f50391818c48f80d287dc112bbcf3ba064d86bdffb/attempt-1-response.json",
+    "sha256": "bd3d3fcf64a617d014a9679844db8d5a51a5fce269158c75b942c98bdb37fe83",
+    "httpStatus": 400,
+    "code": "json_validate_failed"
+  },
+  "validatedSections": 10,
+  "totalSections": 19,
+  "proposedBehavior": [
+    "Recognize only the explicit provider json_validate_failed error as a malformed-generation attempt.",
+    "Retain original HTTP 400 and failed_generation privately, without using it as a clip list.",
+    "Use the existing single correction-attempt allowance with the same source window, count, model and strict output schema.",
+    "Do not retry other HTTP 400 errors or unknown outcomes. Stop if the correction also fails.",
+    "Retain the error in result provenance and keep unavailable token/cost measurements unknown."
+  ],
+  "authorizedProviderCorrectionsRequested": 1,
+  "unchangedChecks": [
+    "20\u201390 second durations",
+    "source and context bounds",
+    "exact ranking pool membership",
+    "speech-safe and frame-safe cuts",
+    "blind review order"
+  ],
+  "approvedAt": "2026-11-05T11:08:00.502164+00:00",
+  "approvalText": "recovery proposal approved",
+  "approvalInterpretation": "Most recent proposal: LOCAL-11 JSON recovery and one correction request. Inner Sanctum timestamp recovery remains pending.",
+  "recoveredAt": "2026-11-05T11:09:22.711082+00:00",
+  "correctionHttpStatus": 200,
+  "correctionElapsedSeconds": 2.180617,
+  "validatedResult": {
+    "status": "complete",
+    "inputId": "LOCAL-11",
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-11-sectioned-7acf13e8d97ae472963ce390afc788eb3d2bd5fe4547c3f984a3e531788bdfaa/requests/LOCAL-11-selection-9904800ac4b20eb0156015f99c848121a77a2abea0f4740c6915b80fefd8cd34/result.json",
+    "sha256": "6d8f6233da9ff0ac1690e63e6e55ec11acdfefd101cad18214650704f5296460",
+    "clips": 3
+  },
+  "originalRejectionPreserved": true,
+  "providerCorrectionRequestsSent": 1,
+  "tests": {
+    "typecheckPassed": true,
+    "vitestPassed": 102
+  }
+}

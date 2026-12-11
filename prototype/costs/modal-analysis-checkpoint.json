@@ -1,0 +1,15 @@
+{
+  "schemaVersion":1,
+  "appId":"ap-mezu8dxjAzrJ9aZqMYsyF4",
+  "status":"stopped_client_disconnected",
+  "stoppedAt":"2026-11-22T23:46:24+02:00",
+  "validation":"analysisResultSchema plus attempt source/transcript/duration identities and current worker hash",
+  "verifiedResults":[
+    {"inputId":"LOCAL-04","path":"prototype/outputs/costs/modal-analysis-trial/LOCAL-04-result.json","sha256":"0326158e3a0051568144165640d31b77b2fc0b6491cce5c968203f92d8dfc96a"},
+    {"inputId":"LOCAL-05","path":"prototype/outputs/costs/modal-analysis-trial/LOCAL-05-result.json","sha256":"b1a9c0f4aa5e87d9e3b636db58766f04c555daf57b50dade9a627d1b381c3afa"},
+    {"inputId":"LOCAL-07","path":"prototype/outputs/costs/modal-analysis-trial/LOCAL-07-result.json","sha256":"290424d6a07820ba00f84241bbf03406dabedd318677e3daab92431adf0da0b6"},
+    {"inputId":"LOCAL-09","path":"prototype/outputs/costs/modal-analysis-trial/LOCAL-09-result.json","sha256":"3177ae371d76cbb43fbc2da061556cc9c4a55779f95ae793a807bd37c40a6f12"}
+  ],
+  "remainingInputIds":["LOCAL-08","ADDED-06","LOCAL-10","LOCAL-11","ADDED-10"],
+  "reportedCostRows":[{"Object ID":"ap-mezu8dxjAzrJ9aZqMYsyF4","Description":"clipverti-cost-analysis-trial","Environment":"main","Interval Start":"2026-11-22T21:00:00","Cost":"0.02338384"}]
+}

@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-08T01:15:55.003826+00:00",
+  "environment": "production",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "worker": "clipverti-web-production",
+  "url": "https://app.clipverti.com",
+  "customDomain": "app.clipverti.com",
+  "versionId": "782ee49f-2a94-473c-adfc-688dc43e8750",
+  "deploySession": 92918,
+  "exitCode": 0,
+  "startupMilliseconds": 212,
+  "uploadedAssetFiles": 13,
+  "reusedAssetFiles": 6,
+  "bundleUncompressedKiB": 4466.7,
+  "bundleGzipKiB": 933.63,
+  "runtimeVerificationPassed": true,
+  "verification": "production-hosted-verification-identified-client.json",
+  "upgradePerformed": false,
+  "sameValidatedBuildHashesRechecked": true
+}

@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "keyboardSystemChoice": true,
+      "crossTabSystemDeviceResolution": true,
+      "crossTabStorageClearRestoresSystem": true
+    },
+    {
+      "deniedStorageStartup": true,
+      "deniedStorageCurrentChoiceUsable": true,
+      "inMemoryChoiceSurvivesDeviceChanges": true
+    }
+  ],
+  "completedWaits": [
+    {
+      "stage": 1,
+      "target": "light:light"
+    },
+    {
+      "stage": 2,
+      "target": "light:light"
+    },
+    {
+      "stage": 3,
+      "target": "system:light"
+    },
+    {
+      "stage": 4,
+      "target": "system:dark"
+    },
+    {
+      "stage": 5,
+      "target": "dark:dark"
+    },
+    {
+      "stage": 6,
+      "target": "dark:dark"
+    },
+    {
+      "stage": 7,
+      "target": "system:dark"
+    },
+    {
+      "stage": 8,
+      "target": "system:dark"
+    },
+    {
+      "stage": 9,
+      "target": "light:light"
+    },
+    {
+      "stage": 10,
+      "target": "light:light"
+    }
+  ],
+  "scope": "Remaining theme behaviours only; original stages1\u20137 preserved in diagnostic receipt; isolated connected Playwright contexts",
+  "runner": "Connected Playwright",
+  "appSourceChangedByRecovery": false
+}

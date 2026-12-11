@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "docs/task-2.10/browser/components.cjs",
+      "originalSha256": "e6826f281d66795ea1f7fadf6a23b563afeb02a9bb7a80a309f650cda1933ee3",
+      "snapshot": "docs/recovery/task-2.10-menu-measurement/components.cjs",
+      "replacementSha256": "a10ec7f05100816b0d1d54c8d32f4fef2be89a79520f35519b22556226239bee"
+    },
+    {
+      "path": "docs/task-2.10/browser/components-phone-light.cjs",
+      "originalSha256": "588f725f3e60e973593fb93a2cd50df98779a3d89bd94c6c971eceb15d60c33b",
+      "snapshot": "docs/recovery/task-2.10-menu-measurement/components-phone-light.cjs",
+      "replacementSha256": "af9588d84f430037cba622db1d94d49d204f00ccd1eeb9f76e992f466a760079"
+    },
+    {
+      "path": "docs/task-2.10/browser/components-phone-dark.cjs",
+      "originalSha256": "ca64e482174aa39cb35abaf15426e5ada70320323665830ff85c86b771ebe6d6",
+      "snapshot": "docs/recovery/task-2.10-menu-measurement/components-phone-dark.cjs",
+      "replacementSha256": "abf8d527869182778bb34bd859b3c80eefb0fd42241ebbb367cc14f26c09168d"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

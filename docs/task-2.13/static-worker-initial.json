@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "stage": "waiting update without takeover",
+  "error": "TypeError: Cannot read properties of undefined (reading 'endsWith')",
+  "completed": [],
+  "observed": {
+    "body": "Private document fixture\n\nfixture-only-user-a",
+    "controller": "http://127.0.0.1:8790/sw.js",
+    "worker": "activated",
+    "cacheNames": [
+      "clipverti-static-vc3ecc6a47d945711"
+    ]
+  }
+}

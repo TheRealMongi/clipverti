@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-12-08T21:00:58.680982+00:00",
+  "rows": [
+    {
+      "name": "resend._domainkey.clipverti.com",
+      "type": "TXT",
+      "answer": "resend._domainkey.clipverti.com. 300 IN\tTXT\t\"p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDG3hw5NU5nCEl0NSNJEiCcYZMnGjXjTVEdCp1AWgGj2HLN7x9R7Vai5GpUaP3u/y7DBSfYmJyvyETPychXVmQ4e6fMuSiwoNppP9XZPyv61q0OvG3kyIKzn66U1CS1HXlRnTYg3rs44ugZaePn9jIWi6TqqIWRI5XBcC4oAa5WTQIDAQAB\""
+    },
+    {
+      "name": "send.clipverti.com",
+      "type": "MX",
+      "answer": "send.clipverti.com.\t300\tIN\tMX\t10 feedback-smtp.eu-west-1.amazonses.com."
+    },
+    {
+      "name": "send.clipverti.com",
+      "type": "TXT",
+      "answer": "send.clipverti.com.\t300\tIN\tTXT\t\"v=spf1 include:amazonses.com ~all\""
+    },
+    {
+      "name": "rsend.clipverti.com",
+      "type": "CNAME",
+      "answer": "rsend.clipverti.com.\t300\tIN\tCNAME\tsend.forge.rmta.net."
+    },
+    {
+      "name": "_dmarc.clipverti.com",
+      "type": "TXT",
+      "answer": "_dmarc.clipverti.com.\t300\tIN\tTXT\t\"v=DMARC1; p=none;\""
+    },
+    {
+      "name": "clipverti.com",
+      "type": "TXT",
+      "answer": "clipverti.com.\t\t3600\tIN\tTXT\t\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\""
+    }
+  ],
+  "existingAppWorkerPreserved": "dashboard observed"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "prepared_not_applied",
+  "snapshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/recovery/task-2.2-worker-export/export-worker.py.snapshot",
+  "snapshotSha256": "9d674e2deac2b1592444512378fbd3db611c30deb8a8a55cc9d42c17ff8524bc",
+  "archiveSha256": "2ce3d4517950187a12dc476f72197b74a32973b462da813933d1013c4e0689b9",
+  "target": "docs/migrations/clipverti-account/export-worker.py",
+  "localRetriesProposed": 1,
+  "newProviderRequests": 0,
+  "additionalPermissionProposed": "Workers R2 Storage Read",
+  "r2CopyAuthorized": false
+}

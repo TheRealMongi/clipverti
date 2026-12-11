@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-04",
+  "sourceSha256": "14592292ac0d032c112d3001394d85242e45bbd4eb2a5e4bdfb4b0257a394878",
+  "sourceDuration": 2240.052245,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-07T15:36:55.918Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 111,
+      "end": 185,
+      "reason": "An overview of what FAME Week Africa is all about."
+    },
+    {
+      "rank": 2,
+      "start": 57,
+      "end": 84,
+      "reason": "A brief introduction to what it takes to market the FAME Week Africa event."
+    },
+    {
+      "rank": 3,
+      "start": 188,
+      "end": 257,
+      "reason": "More details about the events under FAME Week Africa."
+    },
+    {
+      "rank": 4,
+      "start": 666,
+      "end": 736,
+      "reason": "About the short film festival, Steven's favourite part of the event."
+    },
+    {
+      "rank": 5,
+      "start": 738,
+      "end": 787,
+      "reason": "What Steven is most excited about: how projects to be viewed or considered for the event have been categorised."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-12-07T23:57:47.156875+00:00",
+  "domain": "clipverti.com",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "observedRegistrationStatus": "Pending Account Move In",
+  "actionCenterUrl": "https://dash.cloudflare.com/7f5b0b8b0b9a6b6ff21ca2ef97a34476/domains/registrations/action-center",
+  "requestCreatedDisplay": "December 8, 2026",
+  "requestExpiresDisplay": "December 13, 2026 1:54 AM",
+  "acceptVisible": true,
+  "acceptClicked": false,
+  "destinationDnsAndFreePlanPrepared": true,
+  "sourceServicesExcluded": true,
+  "effectToConfirm": "Complete domain account move; destination responsible for future renewals; Cloudflare 30-day transfer lock after move."
+}

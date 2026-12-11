@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "status": "completed_verified",
+  "appId": "ap-O2uR5DHX7fz4JvQpDKy4lU",
+  "scope": "Two small-payload readiness probes, no audio or transcription; app/image preparation excluded from request timers; network/scheduling remain included.",
+  "firstClientSeconds": 4.70815309399768,
+  "warmClientSeconds": 0.7176826290015015,
+  "clientDifferenceSeconds": 3.9904704649961786,
+  "moduleImportSeconds": 0.421302029,
+  "modelConstructionSeconds": 1.672130249,
+  "modelSetupSeconds": 2.093432278,
+  "runtime": {
+    "python": "3.12.1",
+    "fasterWhisper": "1.2.1",
+    "ctranslate2": "4.6.0"
+  },
+  "sameInitializedWorker": true,
+  "firstReceiptPath": "prototype/outputs/costs/modal-startup-trial-v1/first.json",
+  "firstReceiptSha256": "21bb3a18a24c43a20d4a1f6758a04117359c454e204e03f695428f80f8b30d61",
+  "warmReceiptPath": "prototype/outputs/costs/modal-startup-trial-v1/warm.json",
+  "warmReceiptSha256": "25807f803f46101fed2e04a174884a1e90d875f52449826ae149416953c43882",
+  "verificationPath": "prototype/outputs/costs/modal-startup-trial-v1/verification.json",
+  "verificationSha256": "8da91121383ee4c1353c0f329555899404b24ad2286a00bb6fe725672ba61750",
+  "reportedUsageUSD": "0.00069897",
+  "billingEvidence": "prototype/costs/modal-startup-billing-report.json",
+  "providerEnqueueToStartedSeconds": 4.080852031707764,
+  "providerStartedToFinishedSeconds": 2.016684055328369,
+  "providerTimestampMeaning": "Timestamp differences only. Enqueue-to-start includes queueing/initialization; started-to-finished is not asserted to equal billed GPU or kernel time.",
+  "appStopped": true,
+  "liveContainers": 0
+}

@@ -1,0 +1,307 @@
+{
+  "passed": true,
+  "variants": [
+    {
+      "name": "desktop",
+      "theme": "light",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#f2f2f7",
+          "#f2f2f7"
+        ],
+        "dark": false,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    },
+    {
+      "name": "phone",
+      "theme": "light",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#f2f2f7",
+          "#f2f2f7"
+        ],
+        "dark": false,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    },
+    {
+      "name": "narrow",
+      "theme": "light",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#f2f2f7",
+          "#f2f2f7"
+        ],
+        "dark": false,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    },
+    {
+      "name": "desktop",
+      "theme": "dark",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#000",
+          "#000"
+        ],
+        "dark": true,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    },
+    {
+      "name": "phone",
+      "theme": "dark",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#000",
+          "#000"
+        ],
+        "dark": true,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    },
+    {
+      "name": "narrow",
+      "theme": "dark",
+      "passed": true,
+      "metadata": {
+        "manifest": "/manifest.webmanifest",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "themeColors": [
+          "#000",
+          "#000"
+        ],
+        "dark": true,
+        "overflow": false,
+        "actionHeight": 48,
+        "apple": "/icons/apple-touch-icon.png"
+      },
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "width": 192,
+          "height": 192,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "any"
+        },
+        {
+          "src": "/icons/maskable-512.png",
+          "width": 512,
+          "height": 512,
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ],
+      "workerHeaders": {
+        "transfer-encoding": "chunked",
+        "content-type": "text/javascript; charset=utf-8",
+        "cache-control": "no-cache, max-age=0, must-revalidate",
+        "content-encoding": "gzip",
+        "etag": "\"dbe90b562177f6706b773d1165844fae\"",
+        "cf-cache-status": "HIT",
+        "service-worker-allowed": "/"
+      },
+      "mutations": []
+    }
+  ],
+  "accountApi": "GET fixture responses only; no real account operations",
+  "realOsInstallation": false
+}

@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "buildSession": 98740,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "loginAndAccountRendered": true,
+      "noOverflow": true,
+      "menuGuttersAndFocus": true,
+      "accountThemePersistsAfterReload": true,
+      "destructiveConfirmationNeverOpened": true
+    }
+  ],
+  "runtimeErrors": [],
+  "apiMutationRequests": 0,
+  "backend": "Native local Worker pages/assets, browser GET API mocks; no real account mutation"
+}

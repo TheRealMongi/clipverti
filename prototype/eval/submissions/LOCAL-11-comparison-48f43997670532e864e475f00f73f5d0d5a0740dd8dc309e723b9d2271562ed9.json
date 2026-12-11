@@ -1,0 +1,12 @@
+{
+  "inputId": "LOCAL-11",
+  "reviewer": "owner",
+  "variant": "raw_model",
+  "kept": 2,
+  "candidates": 10,
+  "keepRate": 0.2,
+  "meetsProposedKeepTarget": false,
+  "independentTopFiveMatched": 0,
+  "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+  "matches": []
+}

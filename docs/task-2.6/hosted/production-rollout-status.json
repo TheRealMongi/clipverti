@@ -1,0 +1,33 @@
+{
+  "migrationApplied": "0003_google_auth.sql",
+  "googleSecretsProvisioned": true,
+  "secretUploadRejectedByAutomaticReview": true,
+  "destinationWorker": "clipverti-web-production",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "secretNames": [
+    "GOOGLE_CLIENT_ID",
+    "GOOGLE_CLIENT_SECRET"
+  ],
+  "privateSource": ".cache/task-2.6-secrets/production.json",
+  "googleEnabled": true,
+  "newBuildDeployed": true,
+  "liveGoogleVerified": true,
+  "specificSecretUploadApproved": true,
+  "secretProvisionExitCode": 0,
+  "secretProvisionSession": 84154,
+  "versionId": "44cedf55-cc93-41b6-a967-1aa0caae1ede",
+  "deployExitCode": 0,
+  "startupMs": 129,
+  "bundleUncompressedKiB": 5045.53,
+  "bundleGzipKiB": 1062.1,
+  "configFormatCheckPassed": true,
+  "productionPreflightChecksPassed": 16,
+  "sessionStatus": 200,
+  "expectedOwnerMatched": true,
+  "googleStatus": 200,
+  "linked": true,
+  "logoutVerified": true,
+  "sessionAfterLogout": 401,
+  "googleStatusAfterLogout": 401,
+  "extraEmailsSent": 0
+}

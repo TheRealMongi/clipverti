@@ -1,0 +1,19 @@
+{
+  "task": "2.2",
+  "status": "prepared_not_applied",
+  "failedBuildSession": 75468,
+  "failedBuildExitCode": 1,
+  "diagnostic": "Next.js getTypeScriptConfigurationCli child exited 0 with stdoutLength=0 and stderrLength=0; TypeScript API parsed same config with zero errors and strict=true. Underlying child-output transport cause remains unestablished.",
+  "typescript": "5.9.3",
+  "next": "16.5.1",
+  "target": "/media/dlaminimongi/Storage/devs/clipverti/apps/web/next.config.ts",
+  "beforeSha256": "c5cd330bd40a6d5ec8826aa37337c2bf9682fd2718002a5c4d7989675ae93963",
+  "preparedSnapshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/recovery/task-2.2-typescript-api/next.config.ts.snapshot",
+  "afterSha256": "861b0865f9764a9774ed50812af429ff9398a72c86b2a42ea587d4c74699d8fc",
+  "change": {
+    "experimental.useTypeScriptCli": false
+  },
+  "typeCheckingRemainsEnabled": true,
+  "newExternalRequestsAuthorized": false,
+  "singleBuildRetryProposed": true
+}

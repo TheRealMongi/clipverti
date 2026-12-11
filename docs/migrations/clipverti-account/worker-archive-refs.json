@@ -1,0 +1,17 @@
+{
+  "status": "raw_archive_saved_extracted_validation_pending",
+  "privateArtifacts": [
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/.cache/migrations/clipverti-source/worker-settings.json",
+      "bytes": 957,
+      "sha256": "2897a218cc83d15981b2d1719c3224441c2e6e97468a2c2a0d5d520a9bf9d517"
+    },
+    {
+      "path": "/media/dlaminimongi/Storage/devs/clipverti/.cache/migrations/clipverti-source/worker-download-complete.json",
+      "bytes": 100137,
+      "sha256": "2ce3d4517950187a12dc476f72197b74a32973b462da813933d1013c4e0689b9"
+    }
+  ],
+  "liveWorker": "verti-studio",
+  "domain": "vertistudio.clipverti.com"
+}

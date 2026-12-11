@@ -1,0 +1,32 @@
+[
+  {
+    "name": "clipverti.com",
+    "type": "TXT",
+    "answer": "clipverti.com.\t\t3600\tIN\tTXT\t\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\""
+  },
+  {
+    "name": "send.clipverti.com",
+    "type": "TXT",
+    "answer": ""
+  },
+  {
+    "name": "send.clipverti.com",
+    "type": "MX",
+    "answer": ""
+  },
+  {
+    "name": "resend._domainkey.clipverti.com",
+    "type": "TXT",
+    "answer": ""
+  },
+  {
+    "name": "rsend.clipverti.com",
+    "type": "CNAME",
+    "answer": ""
+  },
+  {
+    "name": "_dmarc.clipverti.com",
+    "type": "TXT",
+    "answer": ""
+  }
+]

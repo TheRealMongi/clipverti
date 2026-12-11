@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "counts": {
+    "owner_users": 0,
+    "owner_projects": 0,
+    "fixture_clips": 0,
+    "fixture_jobs": 0,
+    "owner_ledger": 0,
+    "owner_confirmations": 0,
+    "owner_sessions": 0,
+    "owner_google_identities": 0,
+    "owner_oauth_states": 0,
+    "owner_challenges": 0,
+    "exact_archive": 1,
+    "deletion_receipts": 1,
+    "completed_receipts": 1
+  },
+  "readOnly": true
+}

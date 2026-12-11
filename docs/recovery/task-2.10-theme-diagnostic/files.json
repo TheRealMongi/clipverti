@@ -1,0 +1,8 @@
+{
+  "path": "docs/task-2.10/browser/themes.cjs",
+  "originalSha256": "4c683536882731e2658fa8ffbb2a0dbd84ad1531d08b73ec92b685106e958260",
+  "snapshot": "docs/recovery/task-2.10-theme-diagnostic/themes.cjs",
+  "replacementSha256": "e2c65f203030c62bc7c4e9021a8c3dbe5bd352c36c5ffb8370b937e307977993",
+  "applied": true,
+  "ownerApproved": true
+}

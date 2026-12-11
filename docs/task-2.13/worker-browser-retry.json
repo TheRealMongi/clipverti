@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "stage": "page control after reload light",
+  "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+  "completed": [],
+  "observed": {
+    "body": "Skip to content\nClipverti\nCredits\nNew\nProjects\nCredits\nAccount\nAccount settings\n\nLocal PWA verification. No live account or upload service.\n\nYour account\n\nIllustrative identity\n\nAppearance\nSystem\nSign out\nInstall Clipverti\n\nOpen Clipverti in its own window, straight from your device.\n\nHow to install\n\nYou can keep using Clipverti in your browser.\n\n{\"ready\":true,\"installed\":false,\"ios\":false,\"available\":false,\"phase\":\"idle\",\"workerError\":false,\"update\":false}",
+    "worker": "activated",
+    "cacheNames": [
+      "clipverti-static-vc3ecc6a47d945711"
+    ]
+  }
+}

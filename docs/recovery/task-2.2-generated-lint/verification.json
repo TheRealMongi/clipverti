@@ -1,0 +1,39 @@
+{
+  "status": "resolved_local_build_and_runtime_verified",
+  "checkSession": 90353,
+  "checkExitCode": 0,
+  "lintFilesChecked": 20,
+  "testsPassed": 20,
+  "testFiles": 1,
+  "buildSession": 49384,
+  "buildRetriesPerformed": 1,
+  "sourceReferences": [
+    {
+      "path": "biome.json",
+      "sha256": "08c17324be056aa818f66524cd4bfa46370b7da1c211b7e319264fc9b242818d"
+    },
+    {
+      "path": "apps/web/next.config.ts",
+      "sha256": "861b0865f9764a9774ed50812af429ff9398a72c86b2a42ea587d4c74699d8fc"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "sha256": "f017c37df6d506414f05512b329efeec84a1f68e4bdf819383cd4848a9f03914"
+    },
+    {
+      "path": "apps/web/next-env.d.ts",
+      "sha256": "879741880b6ab48da99dcc06dcc674d381c9826137b0496bf7bb368f302de9fc"
+    },
+    {
+      "path": "apps/web/wrangler.jsonc",
+      "sha256": "de7134242ff0140ef128083d8075b48d885bd6d12e7530d94e68410d9617044c"
+    }
+  ],
+  "buildExitCode": 0,
+  "postBuildCheckSession": 89141,
+  "postBuildCheckExitCode": 0,
+  "localRuntimePassed": true,
+  "temporaryRuntimeStopped": true,
+  "previewDryRunExitCode": 0,
+  "productionDryRunExitCode": 0
+}

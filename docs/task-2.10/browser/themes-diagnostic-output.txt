@@ -1,0 +1,2 @@
+### Error
+Error: Theme transition diagnostic: {"stage":8,"target":"system:light","observed":{"appearance":"light:light","deviceDark":false,"rootDark":false,"beforeMount":{"dark":true,"scheme":"dark"},"storedChoice":"light"},"completedWaits":[{"stage":1,"target":"system:dark"},{"stage":2,"target":"system:light"},{"stage":3,"target":"dark:dark"},{"stage":4,"target":"dark:dark"},{"stage":5,"target":"dark:dark"},{"stage":6,"target":"dark:dark"},{"stage":7,"target":"light:light"}],"error":"TimeoutError: page.waitForFunction: Timeout 5000ms exceeded."}

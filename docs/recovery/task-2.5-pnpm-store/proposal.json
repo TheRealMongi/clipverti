@@ -1,0 +1,22 @@
+{
+  "status": "prepared_not_executed",
+  "command": "pnpm --store-dir /media/dlaminimongi/Storage/devs/clipverti/.cache/pnpm-store add --save-exact --ignore-scripts tailwindcss@4.3.5 @tailwindcss/postcss@4.3.5",
+  "cwd": "apps/web",
+  "originalSession": 31862,
+  "originalExitCode": 1,
+  "changedSetting": "Only use existing absolute pnpm store path",
+  "refs": [
+    {
+      "path": "apps/web/package.json",
+      "sha256": "b314036a17d81d37691ea22e0d40b90d65369db882fa83e94279e0cb0ba745c9"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "7b56b75421fb80e85731e0565e072ca426833f0d7b1b6414f5b0a0cd9ba93f42"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "536b2a8ffa08e7fdff60544fc29e812b5e6c66f7f7978b5ea869d19a9ed6410a"
+    }
+  ]
+}

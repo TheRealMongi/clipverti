@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "inputId": "HELDOUT-03",
+  "stage": "bounded_scoring_recovery",
+  "manifest": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-03/selection-scope/ranking-recovery/scoring/execution-manifest.json",
+    "sha256": "6397f23542cda6d0814faef2d088ecc27e15161c7f812cb28c672f8e51a578a4"
+  },
+  "status": "insufficient_candidates",
+  "scoredCandidates": 34,
+  "selectedCandidates": 8,
+  "submittedAttempts": 5,
+  "originalAttempts": 22,
+  "combinedAttempts": 27,
+  "originalMaxAttempts": 32,
+  "inputTokens": 18668,
+  "outputTokens": 4911,
+  "summedProviderRequestSeconds": 15.610563250000016,
+  "publishedRateReferenceUSD": 0.00964725,
+  "billedUSD": null,
+  "freeTierOnly": true,
+  "automaticRetries": 0,
+  "originalStoppedTrialPreserved": true
+}

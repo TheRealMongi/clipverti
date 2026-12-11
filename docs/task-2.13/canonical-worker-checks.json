@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "actualCompiledWorker": true,
+  "staticFixture": true,
+  "uiUpdateNoticeCoveredSeparately": true,
+  "variants": [
+    {
+      "theme": "light",
+      "passed": true,
+      "probes": {
+        "publicText": "const carriedCredentials=false;",
+        "api": {
+          "private": "fixture-only-user-a"
+        },
+        "cachesList": [
+          "clipverti-static-vf81ee8f6f1c8195c"
+        ],
+        "urls": [
+          "/offline",
+          "/brand/clipverti-mark.svg",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png",
+          "/icons/maskable-512.png",
+          "/icons/apple-touch-icon.png",
+          "/icons/favicon-16.png",
+          "/icons/favicon-32.png",
+          "/_next/static/pwa-public-probe.js"
+        ]
+      },
+      "offlineProbes": {
+        "publicText": "const carriedCredentials=false;",
+        "apiFailed": true,
+        "mediaFailed": true
+      },
+      "offline": {
+        "dark": false,
+        "body": "Clipverti\nYou’re offline\n\nConnect to the internet to sign in, load projects, upload videos or process clips.\n\nTry again",
+        "overflow": false,
+        "button": 48,
+        "themeColors": [
+          "#f2f2f7",
+          "#f2f2f7"
+        ]
+      },
+      "update": {
+        "controller": "http://127.0.0.1:8790/sw.js",
+        "active": "http://127.0.0.1:8790/sw.js",
+        "waiting": "http://127.0.0.1:8790/_pwa-test-update.js",
+        "marker": "preserved"
+      },
+      "realOsInstallation": false
+    },
+    {
+      "theme": "dark",
+      "passed": true,
+      "probes": {
+        "publicText": "const carriedCredentials=false;",
+        "api": {
+          "private": "fixture-only-user-a"
+        },
+        "cachesList": [
+          "clipverti-static-vf81ee8f6f1c8195c"
+        ],
+        "urls": [
+          "/offline",
+          "/brand/clipverti-mark.svg",
+          "/icons/icon-192.png",
+          "/icons/icon-512.png",
+          "/icons/maskable-512.png",
+          "/icons/apple-touch-icon.png",
+          "/icons/favicon-16.png",
+          "/icons/favicon-32.png",
+          "/_next/static/pwa-public-probe.js"
+        ]
+      },
+      "offlineProbes": {
+        "publicText": "const carriedCredentials=false;",
+        "apiFailed": true,
+        "mediaFailed": true
+      },
+      "offline": {
+        "dark": true,
+        "body": "Clipverti\nYou’re offline\n\nConnect to the internet to sign in, load projects, upload videos or process clips.\n\nTry again",
+        "overflow": false,
+        "button": 48,
+        "themeColors": [
+          "#000",
+          "#000"
+        ]
+      },
+      "update": {
+        "controller": "http://127.0.0.1:8790/sw.js",
+        "active": "http://127.0.0.1:8790/sw.js",
+        "waiting": "http://127.0.0.1:8790/_pwa-test-update.js",
+        "marker": "preserved"
+      },
+      "realOsInstallation": false
+    }
+  ]
+}

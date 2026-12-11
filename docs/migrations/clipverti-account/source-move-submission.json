@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-12-07T23:55:08.707063+00:00",
+  "domain": "clipverti.com",
+  "sourceAccountId": "d56cccf2b181b6c1d811625edee7f83f",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "ownerApproval": "yes to checking the two source acknowledgements and submitting this prepared domain-only move request",
+  "sourceAcknowledgementsChecked": true,
+  "submitClicked": true,
+  "observedRegistrationStatus": "Pending Account Move Out",
+  "observedAction": "Cancel account move",
+  "destinationAcceptanceCompleted": false,
+  "registrationMoveComplete": false,
+  "paidPlanOrEarlyRenewalPurchased": false,
+  "sourceWorkerOrR2Changed": false
+}

@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "titleToken": {
+        "size": "24px",
+        "weight": "600"
+      },
+      "minimumTarget": 48
+    }
+  ],
+  "shortPhone": [
+    {
+      "theme": "light",
+      "boundedAndScrollable": true
+    },
+    {
+      "theme": "dark",
+      "boundedAndScrollable": true
+    }
+  ],
+  "signedInSettingsLink": true,
+  "backend": "mocked; no deletions"
+}

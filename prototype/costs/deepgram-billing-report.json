@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-11-23T07:13:07.711Z",
+  "source": "Deepgram GET /v1/projects/:project_id/requests/:request_id; allowlisted billing fields only",
+  "documentation": "https://developers.deepgram.com/reference/manage/requests/get",
+  "scope": "Provider-reported usage cost for three saved successful requests; no new audio processing. Does not prove cash payment or credit allocation.",
+  "totalUSD": "0.66300",
+  "requests": [
+    {
+      "inputId": "LOCAL-10",
+      "httpStatus": 200,
+      "projectId": "5f704121-e81e-49fb-9f4f-d183878da8b0",
+      "requestId": "01a14926-84e2-75f0-a4ca-293a1fc522f2",
+      "created": "2026-10-17T09:17:03.586329Z",
+      "responseCode": 200,
+      "completed": "2026-10-17T09:17:33.468095Z",
+      "details": {"duration":2957.502,"total_audio":2957.502,"channels":1,"usd":0.21363}
+    },
+    {
+      "inputId": "LOCAL-11",
+      "httpStatus": 200,
+      "projectId": "5f704121-e81e-49fb-9f4f-d183878da8b0",
+      "requestId": "01a14941-dbeb-7be1-b642-f0e9215c88ac",
+      "created": "2026-10-17T09:46:55.339504Z",
+      "responseCode": 200,
+      "completed": "2026-10-17T09:47:43.220361Z",
+      "details": {"duration":3899.488,"total_audio":3899.488,"channels":1,"usd":0.28167}
+    },
+    {
+      "inputId": "ADDED-10",
+      "httpStatus": 200,
+      "projectId": "5f704121-e81e-49fb-9f4f-d183878da8b0",
+      "requestId": "01a14942-d2d7-7400-bdbb-dbf28cfde1e5",
+      "created": "2026-10-17T09:47:58.551406Z",
+      "responseCode": 200,
+      "completed": "2026-10-17T09:48:21.890367Z",
+      "details": {"duration":2321.066,"total_audio":2321.066,"channels":1,"usd":0.1677}
+    }
+  ]
+}

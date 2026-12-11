@@ -1,0 +1,22 @@
+{
+  "recordedAt": "2026-12-07T23:53:08.753246+00:00",
+  "domain": "clipverti.com",
+  "sourceAccountEmail": "oligasibanda@gmail.com",
+  "sourceAccountId": "d56cccf2b181b6c1d811625edee7f83f",
+  "destinationAccountEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationPrepared": true,
+  "destinationFreePlan": true,
+  "verificationTxtPreserved": true,
+  "browserUrl": "https://dash.cloudflare.com/d56cccf2b181b6c1d811625edee7f83f/domains/registrations/clipverti.com",
+  "currentStep": "final_source_acknowledgements",
+  "acknowledgements": [
+    "I acknowledge and understand that upon completion of the move, the domain will no longer be managed by this account",
+    "I acknowledge and understand that the current zone and any services, plans, or configurations will not be moved to the new account"
+  ],
+  "acknowledgementsChecked": false,
+  "submitClicked": false,
+  "destinationAcceptanceStillRequired": true,
+  "existingWorkerAndBucketExcluded": true,
+  "newPaidPlanOrPurchaseAuthorized": false
+}

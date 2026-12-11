@@ -1,0 +1,8 @@
+{
+  "path": "apps/web/src/app/layout.tsx",
+  "originalSha256": "3b4a8e94dffd0868dedcb21562c5d2de70a16a6c9648500e54aa5654b0ec123d",
+  "snapshot": "docs/recovery/task-2.10-first-paint/layout.tsx",
+  "replacementSha256": "1061609a7565668d16ba4f2678ff99af1d81bfe3ccea74a478cc185b452919f2",
+  "applied": true,
+  "ownerApproved": true
+}

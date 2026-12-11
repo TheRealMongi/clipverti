@@ -1,0 +1,53 @@
+{
+  "task": "2.4",
+  "completionApproval": "owner approved in reply to completion review",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "readBack": {
+    "preview": {
+      "chunk_id": "862750",
+      "wall_time_seconds": 3.0141e-05,
+      "exit_code": 0,
+      "original_token_count": 92,
+      "output": "\n \u26c5\ufe0f wrangler 4.171.1\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nListing CORS rules for bucket 'clipverti-media-preview'...\nallowed_origins:  https://clipverti-web-preview.sandiledlmn.workers.dev\nallowed_methods:  PUT, GET, HEAD\nallowed_headers:  Content-Type, Range\nexposed_headers:  ETag, Content-Range, Accept-Ranges\nmax_age_seconds:  3600\n"
+    },
+    "production": {
+      "chunk_id": "f1a4b8",
+      "wall_time_seconds": 2.3657e-05,
+      "exit_code": 0,
+      "original_token_count": 85,
+      "output": "\n \u26c5\ufe0f wrangler 4.171.1\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nListing CORS rules for bucket 'clipverti-media-production'...\nallowed_origins:  https://app.clipverti.com\nallowed_methods:  PUT, GET, HEAD\nallowed_headers:  Content-Type, Range\nexposed_headers:  ETag, Content-Range, Accept-Ranges\nmax_age_seconds:  3600\n"
+    }
+  },
+  "privacy": {
+    "r2DevEnabled": false,
+    "customDomains": [],
+    "verifiedSessions": [
+      68026,
+      53498,
+      89002,
+      8362
+    ]
+  },
+  "configurationCheck": {
+    "exitCode": 0,
+    "filesChecked": 3
+  },
+  "mediaUploaded": false,
+  "signingCredentialsCreated": false,
+  "workerRedeployed": false,
+  "policiesMatchLiveReadBack": true,
+  "refs": [
+    {
+      "path": "apps/web/wrangler.jsonc",
+      "sha256": "201ca8be2c76836f620779687909546154b430ae0ae7ac02ba09835098573204"
+    },
+    {
+      "path": "apps/web/infra/r2/cors.preview.json",
+      "sha256": "7157b08c6e6d49393eab694ca3b94ca5d374985b64798428c32141c27a324b4e"
+    },
+    {
+      "path": "apps/web/infra/r2/cors.production.json",
+      "sha256": "94803196844b701418e0b5a6b9bfa3d050e03396ba822fbe01832659901b5295"
+    }
+  ]
+}

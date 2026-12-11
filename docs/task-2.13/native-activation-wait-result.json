@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "stage": "native activation",
+  "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+  "completed": [],
+  "observed": {
+    "body": "Clipverti\nAppearance\nBack to your account\nAccount settings\n\nyou@example.com\n\nYour projects, videos, clips and remaining credits will be permanently deleted. This cannot be undone.\n\nUpload-rights confirmations are kept separately while we finalise our retention policy.\n\nDelete account\nHelp\nInstall Clipverti\n\nOpen Clipverti in its own window, straight from your device.\n\nHow to install\n\nYou can keep using Clipverti in your browser.",
+    "worker": "activated"
+  }
+}

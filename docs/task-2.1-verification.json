@@ -1,0 +1,53 @@
+{
+  "task": "2.1",
+  "status": "owner_approved_complete",
+  "node": "24.19.0",
+  "pnpm": "12.23.0",
+  "workspacePackages": [
+    "apps/web",
+    "services/orchestrator",
+    "services/processing",
+    "packages/shared"
+  ],
+  "strictTypeScript": [
+    {
+      "path": ".",
+      "sourceFiles": 1,
+      "strict": true
+    },
+    {
+      "path": "apps/web",
+      "sourceFiles": 0,
+      "strict": true
+    },
+    {
+      "path": "services/orchestrator",
+      "sourceFiles": 0,
+      "strict": true
+    },
+    {
+      "path": "services/processing",
+      "sourceFiles": 0,
+      "strict": true
+    },
+    {
+      "path": "packages/shared",
+      "sourceFiles": 0,
+      "strict": true
+    }
+  ],
+  "localSharedLinksVerified": true,
+  "installationScriptsDisabled": true,
+  "frozenOfflineInstallPassed": true,
+  "checkSession": 80248,
+  "checkExitCode": 0,
+  "lintPassed": true,
+  "formatPassed": true,
+  "typecheckPassed": true,
+  "vitestConfigured": true,
+  "workspaceTestFiles": 0,
+  "productTestsClaimed": false,
+  "prototypeIncludedInWorkspace": false,
+  "deployments": 0,
+  "ownerApprovedOn": "2026-12-08"
+}

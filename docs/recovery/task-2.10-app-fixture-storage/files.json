@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "docs/task-2.10/browser/app-screens.cjs",
+      "originalSha256": "30c4a170feef15bb77c25787befe83cc2c58c443733ffca5003984e7c6263f04",
+      "snapshot": "docs/recovery/task-2.10-app-fixture-storage/app-screens.cjs",
+      "replacementSha256": "198a0ec5352c58983642ca73dda0585692b4cab1575a9e9b13c8a79589e23747"
+    },
+    {
+      "path": "docs/task-2.10/browser/app-screens-1440.cjs",
+      "originalSha256": "d63749bd33ddf25e34fdea4b3ef3544256ffee5fa34b94398b2679ab183bc65d",
+      "snapshot": "docs/recovery/task-2.10-app-fixture-storage/app-screens-1440.cjs",
+      "replacementSha256": "e0a08028dcf115e5cf66ef016c8e8150ee13b2e8a255f4522c14506fc158841c"
+    },
+    {
+      "path": "docs/task-2.10/browser/app-screens-390.cjs",
+      "originalSha256": "a6564bf4988e25eeb51d47a41d593c4924f159e06602591d8919a94ea5d15324",
+      "snapshot": "docs/recovery/task-2.10-app-fixture-storage/app-screens-390.cjs",
+      "replacementSha256": "42615b83272534eb789f70fe5f966d4a26dc3c15006dd57059131b0364ed7432"
+    },
+    {
+      "path": "docs/task-2.10/browser/app-screens-320.cjs",
+      "originalSha256": "8c31f054533d1c2d2e8f3ac7eee2962462c0835afc6c93ce7dc29696aaf5babe",
+      "snapshot": "docs/recovery/task-2.10-app-fixture-storage/app-screens-320.cjs",
+      "replacementSha256": "7fae6eaaf6717c167cdb86df9afe4567be25e4206927845382e50a497dd22734"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

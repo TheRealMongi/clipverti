@@ -1,0 +1,16 @@
+{
+  "worker": "clipverti-web-production",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "versionId": "2513ee94-04ec-4b6e-992d-c053e22f6e65",
+  "deploySession": 3198,
+  "exitCode": 0,
+  "startupMs": 87,
+  "bundleUncompressedKiB": 4921.83,
+  "bundleGzipKiB": 1031.13,
+  "productionMigrationSession": 56335,
+  "secretProvisionSession": 76511,
+  "sameSavedBuild": true,
+  "productionChecksSession": 62558,
+  "productionChecksPassed": 11,
+  "emailsSentByProductionProbe": 0
+}

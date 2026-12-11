@@ -1,0 +1,56 @@
+{
+  "status": "local_backend_checks_passed_UI_live_checks_pending",
+  "session": 53093,
+  "exitCode": 0,
+  "testsPassed": 35,
+  "testFiles": 3,
+  "strictTypecheck": true,
+  "realEmailsSent": 0,
+  "authMigrationAppliedRemotely": false,
+  "refs": [
+    {
+      "path": "apps/web/src/lib/auth/otp.ts",
+      "sha256": "f76e48f650e931356050c563c19c3af8655c15dd0cd8e37c2ea5f5b1754a5337"
+    },
+    {
+      "path": "apps/web/src/lib/auth/email.ts",
+      "sha256": "eca567a1115c141e009393f6d88d4c92de48e5e46bf2f40ff5db5821f9367ae8"
+    },
+    {
+      "path": "apps/web/src/lib/auth/auth.test.ts",
+      "sha256": "875c0380b3b65fb4f94fb6e38f17474002c099593dea9d8614b96ab88e3c7fda"
+    },
+    {
+      "path": "apps/web/src/lib/auth/handler.ts",
+      "sha256": "795fc904346a15c0579b07e9abe4ad8aaffcfedb44c4819f7f5cc78309115e11"
+    },
+    {
+      "path": "apps/web/src/lib/auth/rate-limit.ts",
+      "sha256": "4f8a4d980e680f1dc4c40b547e3aa0c73493deb17bb73371d1bb2d2f232adcc6"
+    },
+    {
+      "path": "apps/web/src/lib/auth/database.ts",
+      "sha256": "e448f2ef35376c54f385634fda1c40dc78729fd6b0423b5ed722fc41dac4d409"
+    },
+    {
+      "path": "apps/web/src/lib/auth/crypto.ts",
+      "sha256": "acbfcb9752ebdbcc3a4387d32da968d0192dcded20dd464a69c396fa529abae8"
+    },
+    {
+      "path": "apps/web/src/lib/auth/session.ts",
+      "sha256": "89df6f868734dea2cdefd7063c9e428b113746ae29257b17d8d91ea1d9e92d82"
+    },
+    {
+      "path": "apps/web/src/lib/i18n/en.ts",
+      "sha256": "f9b02544d605b607e04e06b398e1b91f89ab93c8dc753c24109beb80441b6702"
+    },
+    {
+      "path": "apps/web/src/app/api/auth/[action]/route.ts",
+      "sha256": "3c7b7a963096e1f9d7bbf12b1f646faf44f3d7b278570adacf0e715c2fff2699"
+    },
+    {
+      "path": "apps/web/migrations/0002_auth.sql",
+      "sha256": "13503ba3206dc84b3032f4886d69588be762849101d3b471c3fa790504a19bd2"
+    }
+  ]
+}

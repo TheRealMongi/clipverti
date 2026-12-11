@@ -1,0 +1,764 @@
+{
+  "inspected_on": "2026-10-14",
+  "source_directory": "/home/dlaminimongi/Downloads/the_film_biz_show",
+  "permission_record": "corpus.md#source-and-permission-record",
+  "inspection_scope": "ffprobe metadata plus sampled video/audio decode at 10%, 50%, and 90%; SHA-256 distinguishes local files, not ownership.",
+  "files": [
+    {
+      "id": "LOCAL-04",
+      "filename": "37_Steven_Beckett_FAME_Week_Africa.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/37_Steven_Beckett_FAME_Week_Africa.mp4",
+      "size_bytes": 302184620,
+      "duration_seconds": 2240.052245,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "14592292ac0d032c112d3001394d85242e45bbd4eb2a5e4bdfb4b0257a394878",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Remote guest on webcam and an indoor host view.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "sound is mostly clear but could be better",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/37. Head of Marketing Steven Beckett Tells Us Everything About FAME Week Africa.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "id": "LOCAL-05",
+      "filename": "39_Anthony_Oseyemi_Mental_Health_Filmmaking.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/39_Anthony_Oseyemi_Mental_Health_Filmmaking.mp4",
+      "size_bytes": 244151309,
+      "duration_seconds": 1948.781134,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "bead45a3dbc044454d71bb866a3a93b1824c4ec6420901514b4de0a19c66351a",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor interview; guest close-ups in all three sampled frames.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "sound is clear and crisp but it dips a bit towards the end",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/39. Anthony Oseyemi on the Relationship Between Mental Health and Better Filmmaking.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "id": "LOCAL-07",
+      "filename": "ARIFF_Phumi_Morare_Folktales_Painting_Films.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/ARIFF_Phumi_Morare_Folktales_Painting_Films.mp4",
+      "size_bytes": 328296774,
+      "duration_seconds": 2172.366077,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "52eba67cd25c1963e77f42bece408676dae944de4c56a4be11ddac4bb63077b8",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Interview by large windows; two-person view and guest close-ups.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "the sound has a bit too much reverb and background chatter throughout",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/ARIFF__ Phumi Morare Speaks on the Influences  from Folktales to Painting in Creating Her Films.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "id": "LOCAL-09",
+      "filename": "FAME_Week_David_Max_Brown_South_African_Cinema.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/FAME_Week_David_Max_Brown_South_African_Cinema.mp4",
+      "size_bytes": 340425694,
+      "duration_seconds": 1871.551565,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "2de910be1c12d4412ba79d25a6eb4462e06d65f76e8d2d98098317ae8f907d3a",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Interview against an event-branded backdrop; host and guest close-ups.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "the video begins with a whole lot of noise, so much that the host is barely audible, the noise subsides but the background chatter is veru audible and carries through the video",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/FAME Week SPECIAL _ David Max Brown’s Journey and Vision for South African Cinema.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "id": "LOCAL-08",
+      "filename": "FAME_Week_Jackie_Jackson_Jamaican_Creativity.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/FAME_Week_Jackie_Jackson_Jamaican_Creativity.mp4",
+      "size_bytes": 518376310,
+      "duration_seconds": 2524.659229,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "2e7dfd9e9a7e3352751041562d2e65bdcb55105c359ffdd57955bc7ee396c98f",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Interview against an event-branded backdrop; guest close-ups.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "there's a bit abover moderate chatter in the background",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/FAME WEEK SPECIAL _ Jackie Jackson _ Championing Jamaican Creativity and Global Collaborations.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/Inner_Sanctum.avi",
+      "filename": "Inner_Sanctum.avi",
+      "size_bytes": 414001382,
+      "duration_seconds": 3721.272,
+      "format": "avi",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 512,
+          "height": 384,
+          "r_frame_rate": "24000/1001",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "mp3",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "sha256": "c2958b8689cfe46709812ae537c1e5a48ece047120d9aee374667ba39a9be1c9",
+      "id": "ADDED-06",
+      "permission_status": "Project owner confirmed on 2026-10-14: \"I have permission, proceed.\" Owner attestation; underlying permission documentation not inspected.",
+      "corpus_role": "Long-video quality corpus; prototype-processing permission attested by owner.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "this is a 1940's film and its sound is synonymous with its era, some crackling and hum here and there, the openning has some sort of engine sound and train horn in the background",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "duration_eligible": true,
+      "permission_record": {
+        "confirmed_on": "2026-10-14",
+        "confirmed_by": "Project owner",
+        "scope": "Prototype processing",
+        "basis": "User confirmed permission for both named files in response to the source/permission question.",
+        "restrictions": "No authorization for public redistribution or model training recorded."
+      },
+      "sample_decode": {
+        "scope": "Five seconds of video and audio at 10%, 50%, and 90%; not a full-file integrity check.",
+        "checks": [
+          {
+            "fraction": 0.1,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.5,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.9,
+            "passed": true,
+            "diagnostics": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/Pope_Joan_2009_AC3_DVDRip.avi",
+      "filename": "Pope_Joan_2009_AC3_DVDRip.avi",
+      "size_bytes": 1462677504,
+      "duration_seconds": 8539.04,
+      "format": "avi",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "mpeg4",
+          "width": 640,
+          "height": 256,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "ac3",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 6
+        }
+      ],
+      "sha256": "8222c8aaadb9f107d68c563a0748e783a26514d47f1760e95b35dd75691bd502",
+      "id": "ADDED-07",
+      "permission_status": "Source and permission or licence covering prototype processing not yet recorded.",
+      "corpus_role": "Excluded from long-video quality corpus: outside 30–90 minute range.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "sound is clear",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "duration_eligible": false
+    },
+    {
+      "id": "LOCAL-10",
+      "filename": "Smart_Casuals_Farisani_Constable_Film_Making.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/Smart_Casuals_Farisani_Constable_Film_Making.mp4",
+      "size_bytes": 499219800,
+      "duration_seconds": 2957.502404,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "sha256": "1d80a4b1877d1bf0420b97a5ab066ca47f33a7f9df41bf6b3d37e4872da6eeea",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor discussion; two guests together and a wider view including the host.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "this one has audible reverb throughout",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Downloads/the_film_biz_show/_Smart Casuals_ Zwo Farisani and Mandisa Constable Walk Us Through the Making of the Film.mp4"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "id": "LOCAL-11",
+      "filename": "The_Celebrity_Traitors_S02E04_1080p.mkv",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/The_Celebrity_Traitors_S02E04_1080p.mkv",
+      "size_bytes": 757833114,
+      "duration_seconds": 3899.488,
+      "format": "matroska,webm",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "hevc",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "ac3",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        },
+        {
+          "codec_type": "subtitle",
+          "codec_name": "dvb_subtitle",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "subtitle",
+          "codec_name": "subrip",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": null,
+          "channels": null
+        }
+      ],
+      "corpus_role": "Long-video quality corpus; prototype-processing permission attested by owner.",
+      "permission_status": "Project owner confirmed on 2026-10-14 that they have rights-holder permission or a licence covering prototype processing of this TV episode. Owner attestation; underlying documentation not inspected.",
+      "permission_record": {
+        "confirmed_on": "2026-10-14",
+        "confirmed_by": "Project owner",
+        "scope": "Prototype processing",
+        "basis": "Owner answered \"I do\" when asked whether they have rights-holder permission or a licence covering prototype processing.",
+        "restrictions": "No authorization for public redistribution or model training recorded."
+      },
+      "sample_decode": {
+        "scope": "Five seconds of video and audio at 10%, 50%, and 90%; not a full-file integrity check.",
+        "checks": [
+          {
+            "fraction": 0.1,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.5,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.9,
+            "passed": true,
+            "diagnostics": ""
+          }
+        ]
+      },
+      "sha256": "de169fe1b8bcb39428804c330beb077ae58a11e7dc54187a9428c2f941ca5edf",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "sound is great except for the occasional background music",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "previous_paths": [
+        "/home/dlaminimongi/Videos/The.Celebrity.Traitors.S02E04.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv"
+      ],
+      "duration_eligible": true
+    },
+    {
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/ocw-18_02-f07-lec01_220k.rm",
+      "filename": "ocw-18_02-f07-lec01_220k.rm",
+      "size_bytes": 66088370,
+      "duration_seconds": 2321.07,
+      "format": "rm",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "rv30",
+          "width": 320,
+          "height": 240,
+          "r_frame_rate": "982057/65536",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "cook",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "22050",
+          "channels": 2
+        }
+      ],
+      "sha256": "c72befcbd25a5cb7d76362e35e0947a038bc0a7d9c593d8d05d20451d784fe2b",
+      "id": "ADDED-10",
+      "permission_status": "Project owner confirmed on 2026-10-14: \"I have permission, proceed.\" Owner attestation; underlying permission documentation not inspected.",
+      "corpus_role": "Long-video quality corpus; use recovered working copy for reliable seeking. Original retained as RealMedia format fixture.",
+      "background_noise_assessment": {
+        "reviewer": "Project owner",
+        "recorded_on": "2026-10-14",
+        "source": "audio-review-notes.txt",
+        "note": "this is a lecture from 2007, there's a soft hum in the background, along with the occasional sniff and cough from a student",
+        "scope": "Owner-supplied listening notes; sample timestamps and listening duration were not provided."
+      },
+      "duration_eligible": true,
+      "permission_record": {
+        "confirmed_on": "2026-10-14",
+        "confirmed_by": "Project owner",
+        "scope": "Prototype processing",
+        "basis": "User confirmed permission for both named files in response to the source/permission question.",
+        "restrictions": "No authorization for public redistribution or model training recorded."
+      },
+      "sample_decode": {
+        "scope": "Five seconds of video and audio at 10%, 50%, and 90%; not a full-file integrity check.",
+        "checks": [
+          {
+            "fraction": 0.1,
+            "passed": false,
+            "diagnostics": "[in#0 @ 0x614c8fe34840] Invalid stream index 2 for index at pos 66088370\n[rv30 @ 0x614c8fe3ae80] Invalid decoder state: B-frame without reference data.\n[vist#0:0/rv30 @ 0x614c8fe34d80] [dec:rv30 @ 0x614c8fe8dc00] Decoding error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x614c8fe34d80] [dec:rv30 @ 0x614c8fe8dc00] Error processing packet in decoder: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x614c8fe34d80] [dec:rv30 @ 0x614c8fe8dc00] Task finished with error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x614c8fe34d80] [dec:rv30 @ 0x614c8fe8dc00] Terminating thread with error: Invalid data found when processing input\n[vost#0:0/wrapped_avframe @ 0x614c8fe3bec0] [enc:wrapped_avframe @ 0x614c8feeacc0] Could not open encoder before EOF\n[vost#0:0/wrapped_avframe @ 0x614c8fe3bec0] Task finished with error: Invalid argument\n[vost#0:0/wrapped_avframe @ 0x614c8fe3bec0] Terminating thread with error: Invalid argument\n[out#0/null @ 0x614c8fee7580] Nothing was written into output file, because at least one of its streams received no packets."
+          },
+          {
+            "fraction": 0.5,
+            "passed": false,
+            "diagnostics": "[in#0 @ 0x5da6f8638840] Invalid stream index 2 for index at pos 66088370\n[rv30 @ 0x5da6f863ee80] Invalid decoder state: B-frame without reference data.\n[vist#0:0/rv30 @ 0x5da6f8638d80] [dec:rv30 @ 0x5da6f8691c00] Decoding error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x5da6f8638d80] [dec:rv30 @ 0x5da6f8691c00] Error processing packet in decoder: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x5da6f8638d80] [dec:rv30 @ 0x5da6f8691c00] Task finished with error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x5da6f8638d80] [dec:rv30 @ 0x5da6f8691c00] Terminating thread with error: Invalid data found when processing input\n[vost#0:0/wrapped_avframe @ 0x5da6f863fec0] [enc:wrapped_avframe @ 0x5da6f86eecc0] Could not open encoder before EOF\n[vost#0:0/wrapped_avframe @ 0x5da6f863fec0] Task finished with error: Invalid argument\n[vost#0:0/wrapped_avframe @ 0x5da6f863fec0] Terminating thread with error: Invalid argument\n[out#0/null @ 0x5da6f86eb580] Nothing was written into output file, because at least one of its streams received no packets."
+          },
+          {
+            "fraction": 0.9,
+            "passed": false,
+            "diagnostics": "[in#0 @ 0x59bf3a49e840] Invalid stream index 2 for index at pos 66088370\n[rv30 @ 0x59bf3a4a4e80] Invalid decoder state: B-frame without reference data.\n[vist#0:0/rv30 @ 0x59bf3a49ed80] [dec:rv30 @ 0x59bf3a4f7c00] Decoding error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x59bf3a49ed80] [dec:rv30 @ 0x59bf3a4f7c00] Error processing packet in decoder: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x59bf3a49ed80] [dec:rv30 @ 0x59bf3a4f7c00] Task finished with error: Invalid data found when processing input\n[vist#0:0/rv30 @ 0x59bf3a49ed80] [dec:rv30 @ 0x59bf3a4f7c00] Terminating thread with error: Invalid data found when processing input\n[vost#0:0/wrapped_avframe @ 0x59bf3a4a5ec0] [enc:wrapped_avframe @ 0x59bf3a554cc0] Could not open encoder before EOF\n[vost#0:0/wrapped_avframe @ 0x59bf3a4a5ec0] Task finished with error: Invalid argument\n[vost#0:0/wrapped_avframe @ 0x59bf3a4a5ec0] Terminating thread with error: Invalid argument\n[out#0/null @ 0x59bf3a551580] Nothing was written into output file, because at least one of its streams received no packets."
+          }
+        ]
+      },
+      "linear_decode": {
+        "scope": "Full video and audio decode from beginning without input seeking",
+        "passed": true,
+        "exit_code": 0,
+        "diagnostics": "[in#0 @ 0x5a025c2ee7c0] Invalid stream index 2 for index at pos 66088370",
+        "elapsed_seconds": 12.47
+      },
+      "working_copy": {
+        "path": "prototype/outputs/recovered/ocw-18_02-f07-lec01.mkv",
+        "format": "matroska,webm",
+        "duration_seconds": 2321.095,
+        "duration_difference_seconds": 0.025,
+        "size_bytes": 138759032,
+        "sha256": "df07bfba46b07641e138eb72d74142436322c23dfb5a024251c53b6c7188b026",
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 320,
+            "height": 240,
+            "r_frame_rate": "2997/200",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "width": null,
+            "height": null,
+            "r_frame_rate": "0/0",
+            "sample_rate": "22050",
+            "channels": 2
+          }
+        ],
+        "sample_decode": [
+          {
+            "fraction": 0.1,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.5,
+            "passed": true,
+            "diagnostics": ""
+          },
+          {
+            "fraction": 0.9,
+            "passed": true,
+            "diagnostics": ""
+          }
+        ],
+        "method": "Sequential decode and re-encode to H.264 CRF 18 (fast preset) and AAC 128 kbit/s in MKV; no seeking, scaling, or trimming.",
+        "original_sha256_reverified": true
+      },
+      "processing_input": "prototype/outputs/recovered/ocw-18_02-f07-lec01.mkv"
+    }
+  ],
+  "auxiliary_fixtures": [
+    {
+      "id": "AUX-01",
+      "filename": "test_1_.mkv",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/test_1_.mkv",
+      "size_bytes": 13077300,
+      "duration_seconds": 34.111,
+      "format": "matroska,webm",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "field_order": "tt",
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "field_order": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "sha256": "ec8048a2466eaad7e6abe17baf52fb92c15821f43294818306c5ee0b60f0e550",
+      "decode_check": {
+        "scope": "Full video and audio decode",
+        "passed": true,
+        "diagnostics": ""
+      },
+      "corpus_role": "Auxiliary format fixture; too short for the 30–90 minute quality corpus.",
+      "permission_status": "Owner, source, and testing permission not yet recorded for this added file.",
+      "availability_status": "Previous path absent on 2026-10-14."
+    }
+  ],
+  "pending_candidates": [],
+  "archived_files": [
+    {
+      "id": "LOCAL-01",
+      "filename": "16. Post-Production Extraordinaire Alastair Orr __  Fixing it in Post, Passion & Making Mistakes!.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/16. Post-Production Extraordinaire Alastair Orr __  Fixing it in Post, Passion & Making Mistakes!.mp4",
+      "size_bytes": 386731967,
+      "duration_seconds": 3135.042177,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "3135.040000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2,
+          "duration": "3135.042177"
+        }
+      ],
+      "sha256": "46bf16a222fb2596582ddc25ab57deb995ff3bb7c3245e71aba6bca470ae34d8",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor interview; wide two-person view and side-by-side close-ups.",
+      "background_noise_assessment": "Not assessed by listening.",
+      "availability_status": "Previous path absent from current supplied folder inventory on 2026-10-14."
+    },
+    {
+      "id": "LOCAL-02",
+      "filename": "21. Chola Makgamathe __ Bills, Bills, Bills_ Why is the Copyright Bill a Threat to Creatives_.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/21. Chola Makgamathe __ Bills, Bills, Bills_ Why is the Copyright Bill a Threat to Creatives_.mp4",
+      "size_bytes": 582384491,
+      "duration_seconds": 2953.926531,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "2953.920000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2,
+          "duration": "2953.926531"
+        }
+      ],
+      "sha256": "071df0aa1f37f1fbe4becf56134260e13a6d59fc0fc123bff2a7c7e695d54059",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor interview; host and guest shown in separate close-ups.",
+      "background_noise_assessment": "Not assessed by listening.",
+      "availability_status": "Previous path absent from current supplied folder inventory on 2026-10-14."
+    },
+    {
+      "id": "LOCAL-03",
+      "filename": "22. _IEC Representative_ Moagisi Sibanda __ The Creative vs Policy_ Why Filmmakers Should Care.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/22. _IEC Representative_ Moagisi Sibanda __ The Creative vs Policy_ Why Filmmakers Should Care.mp4",
+      "size_bytes": 315531415,
+      "duration_seconds": 2097.528163,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "2097.520000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2,
+          "duration": "2097.528163"
+        }
+      ],
+      "sha256": "c588882d590005c2b800407f7988f4f93bc156e4fbaa717337285013e0e7bf88",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor interview; guest close-ups in all three sampled frames.",
+      "background_noise_assessment": "Not assessed by listening.",
+      "availability_status": "Previous path absent from current supplied folder inventory on 2026-10-14."
+    },
+    {
+      "id": "LOCAL-06",
+      "filename": "41. Vuyani Bila Speaks on Having His Films in Cinema and The Industry Setting a Filmic Standard.mp4",
+      "path": "/home/dlaminimongi/Downloads/the_film_biz_show/41. Vuyani Bila Speaks on Having His Films in Cinema and The Industry Setting a Filmic Standard.mp4",
+      "size_bytes": 525937957,
+      "duration_seconds": 3581.886984,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "3581.880000"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "sample_rate": "44100",
+          "channels": 2,
+          "duration": "3581.886984"
+        }
+      ],
+      "sha256": "990694761d3eae9222ba0a069b07c3e968837b996747aba217b192b22d32bc9d",
+      "sample_decode": "Video frame and five seconds of audio decoded at 10%, 50%, and 90%; not a full-file integrity check.",
+      "sampled_visual_observation": "Indoor interview; guest close-ups in all three sampled frames.",
+      "background_noise_assessment": "Not assessed by listening.",
+      "availability_status": "Previous path absent from current supplied folder inventory on 2026-10-14."
+    }
+  ],
+  "task_1_1_approval": {
+    "status": "complete",
+    "approved_on": "2026-10-14",
+    "approved_by": "Project owner",
+    "basis": "User explicitly approved marking Task 1.1 complete.",
+    "duration_eligible_file_count": 9
+  }
+}

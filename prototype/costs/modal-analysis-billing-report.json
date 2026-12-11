@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-11-23 07:37:00 UTC",
+  "command": "modal billing report --start 2026-11-22 --end 2026-11-24 --resolution h --json",
+  "scope": "Provider-reported app usage only. Billing may lag. Does not establish cash payment, credit allocation, storage costs or billed resource seconds.",
+  "reportedAppUsageUSD": "0.06877241",
+  "approvedCumulativeAnalysisCeilingUSD": "1.00",
+  "missingAppUsageRows": [
+    "ap-nGA42GlQNUcuqtcU9JDG1Z"
+  ],
+  "missingRowMeaning": "No app-usage row is reported for the interrupted bytes-argument recovery; absence is not treated as a zero invoice.",
+  "apps": [
+    {
+      "appId": "ap-mezu8dxjAzrJ9aZqMYsyF4",
+      "inputIds": [
+        "LOCAL-04",
+        "LOCAL-05",
+        "LOCAL-07",
+        "LOCAL-09"
+      ],
+      "reportedAppUsageUSD": "0.02338384",
+      "attribution": "Shared four-source app total; not allocated as observed per-source charges"
+    },
+    {
+      "appId": "ap-vmFdRVFwewGTY0ySXAke82",
+      "inputIds": [
+        "LOCAL-08"
+      ],
+      "reportedAppUsageUSD": "0.00859076",
+      "attribution": "Single-source app usage, including app overhead"
+    },
+    {
+      "appId": "ap-jHDauc4lRMQuenaBvcgAQW",
+      "inputIds": [
+        "ADDED-06"
+      ],
+      "reportedAppUsageUSD": "0.00651339",
+      "attribution": "Single-source app usage, including app overhead"
+    },
+    {
+      "appId": "ap-I63UcsOzfayPpigyYPLyHC",
+      "inputIds": [
+        "LOCAL-10"
+      ],
+      "reportedAppUsageUSD": "0.00865688",
+      "attribution": "Single-source app usage, including app overhead"
+    },
+    {
+      "appId": "ap-d8qC7Qq0uzFDoDZUATwmAO",
+      "inputIds": [
+        "LOCAL-11"
+      ],
+      "reportedAppUsageUSD": "0.01933046",
+      "attribution": "Single-source app usage, including app overhead"
+    },
+    {
+      "appId": "ap-FfEuvDH9ZofHMwcPkajckT",
+      "inputIds": [
+        "ADDED-10"
+      ],
+      "reportedAppUsageUSD": "0.00229708",
+      "attribution": "Single-source app usage, including app overhead"
+    }
+  ],
+  "providerRows": [
+    {
+      "Object ID": "ap-mezu8dxjAzrJ9aZqMYsyF4",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-22T21:00:00",
+      "Cost": "0.02338384"
+    },
+    {
+      "Object ID": "ap-jHDauc4lRMQuenaBvcgAQW",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T06:00:00",
+      "Cost": "0.00458115"
+    },
+    {
+      "Object ID": "ap-vmFdRVFwewGTY0ySXAke82",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T06:00:00",
+      "Cost": "0.00859076"
+    },
+    {
+      "Object ID": "ap-FfEuvDH9ZofHMwcPkajckT",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T07:00:00",
+      "Cost": "0.00229708"
+    },
+    {
+      "Object ID": "ap-I63UcsOzfayPpigyYPLyHC",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T07:00:00",
+      "Cost": "0.00865688"
+    },
+    {
+      "Object ID": "ap-d8qC7Qq0uzFDoDZUATwmAO",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T07:00:00",
+      "Cost": "0.01933046"
+    },
+    {
+      "Object ID": "ap-jHDauc4lRMQuenaBvcgAQW",
+      "Description": "clipverti-cost-analysis-trial",
+      "Environment": "main",
+      "Interval Start": "2026-11-23T07:00:00",
+      "Cost": "0.00193224"
+    }
+  ]
+}

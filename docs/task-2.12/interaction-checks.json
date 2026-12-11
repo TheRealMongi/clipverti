@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "variants": [
+    {
+      "name": "desktop",
+      "theme": "light",
+      "passed": true,
+      "skip": true,
+      "menu": {
+        "x": 1056,
+        "right": 1320,
+        "width": 264,
+        "items": [
+          {
+            "text": "Your account",
+            "height": 44
+          },
+          {
+            "text": "Light",
+            "height": 44
+          },
+          {
+            "text": "Dark",
+            "height": 44
+          },
+          {
+            "text": "System",
+            "height": 44
+          },
+          {
+            "text": "Sign out",
+            "height": 44
+          }
+        ]
+      },
+      "escapeReturn": true,
+      "themePersistence": true,
+      "deviceTheme": true,
+      "singleBodyOnResize": true,
+      "balanceStates": 5,
+      "signout": {
+        "attempts": 2,
+        "duplicateBlocked": true,
+        "errorAndRetry": true
+      },
+      "externalRequests": []
+    },
+    {
+      "name": "phone",
+      "theme": "light",
+      "passed": true,
+      "skip": true,
+      "menu": {
+        "x": 138,
+        "right": 358,
+        "width": 220,
+        "items": [
+          {
+            "text": "Light",
+            "height": 48
+          },
+          {
+            "text": "Dark",
+            "height": 48
+          },
+          {
+            "text": "System",
+            "height": 48
+          }
+        ]
+      },
+      "escapeReturn": true,
+      "themePersistence": true,
+      "deviceTheme": true,
+      "singleBodyOnResize": true,
+      "balanceStates": 5,
+      "signout": {
+        "attempts": 2,
+        "duplicateBlocked": true,
+        "errorAndRetry": true
+      },
+      "externalRequests": []
+    },
+    {
+      "name": "desktop",
+      "theme": "dark",
+      "passed": true,
+      "skip": true,
+      "menu": {
+        "x": 1056,
+        "right": 1320,
+        "width": 264,
+        "items": [
+          {
+            "text": "Your account",
+            "height": 44
+          },
+          {
+            "text": "Light",
+            "height": 44
+          },
+          {
+            "text": "Dark",
+            "height": 44
+          },
+          {
+            "text": "System",
+            "height": 44
+          },
+          {
+            "text": "Sign out",
+            "height": 44
+          }
+        ]
+      },
+      "escapeReturn": true,
+      "themePersistence": true,
+      "deviceTheme": true,
+      "singleBodyOnResize": true,
+      "balanceStates": 5,
+      "signout": {
+        "attempts": 2,
+        "duplicateBlocked": true,
+        "errorAndRetry": true
+      },
+      "externalRequests": []
+    },
+    {
+      "name": "phone",
+      "theme": "dark",
+      "passed": true,
+      "skip": true,
+      "menu": {
+        "x": 138,
+        "right": 358,
+        "width": 220,
+        "items": [
+          {
+            "text": "Light",
+            "height": 48
+          },
+          {
+            "text": "Dark",
+            "height": 48
+          },
+          {
+            "text": "System",
+            "height": 48
+          }
+        ]
+      },
+      "escapeReturn": true,
+      "themePersistence": true,
+      "deviceTheme": true,
+      "singleBodyOnResize": true,
+      "balanceStates": 5,
+      "signout": {
+        "attempts": 2,
+        "duplicateBlocked": true,
+        "errorAndRetry": true
+      },
+      "externalRequests": []
+    }
+  ]
+}

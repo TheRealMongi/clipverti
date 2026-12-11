@@ -1,0 +1,8 @@
+{
+  "status": "prepared_not_applied",
+  "target": "docs/task-2.5/browser/check.cjs",
+  "sourceSha256": "7c24623641c8d6da73feff6c15bebb4d7f9ebf507d2e9570f6dffcf23ce575ce",
+  "snapshotSha256": "e1f1a90366237e001d401803518fc7e2c714209dd51669bb14b3a3db253d5fac",
+  "applicationChanges": false,
+  "mockEmailsOnly": true
+}

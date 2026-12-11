@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "path": "docs/task-2.10/harness/gallery.tsx",
+      "originalSha256": "6b9c82f17c1ab0f607cde220bd02b6026aee726f8bd2fa40df683fcb90a9d45e",
+      "snapshot": "docs/recovery/task-2.10-drawer-focus/gallery.tsx",
+      "replacementSha256": "552c88e5c0dfee14235dcb885e8ae310d95f64ab18c63e930ff7dcce8413c6ff"
+    },
+    {
+      "path": "docs/task-2.10/browser/components.cjs",
+      "originalSha256": "98c09741f7d955e8d02114aaedfa2c4439cdc97c6d41ab99eec827d072f3b894",
+      "snapshot": "docs/recovery/task-2.10-drawer-focus/components.cjs",
+      "replacementSha256": "e6826f281d66795ea1f7fadf6a23b563afeb02a9bb7a80a309f650cda1933ee3"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

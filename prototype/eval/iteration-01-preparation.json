@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "scope": "Read-only preparation inventory for a possible single-source exposed development pilot. Not submitted, not approved for provider use, not a new quality score.",
+  "inputId": "ADDED-10",
+  "planPath": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/plan.json",
+  "planSha256": "3cf3b64aa4b04b1e40c90f4e303e0f24611297dd54f7045e5d155e420ec4a9a6",
+  "initialRequests": [
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-017359511cd9581fd147e9341efe9e369fda219eb1778eeaa61cab10b2ea74a6/request.json",
+      "sha256": "d7068a2616e5cc501a0f55fb91ad1f407adb558bbc685bba83fc68c751803c0a",
+      "requestSha256": "8f27aea63bf6ac350103cf705d4a3415d4d9ecf78ee2e088834c94f5678bc668",
+      "window": {
+        "start": 630,
+        "end": 930
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-4c3ecc0efd87def48141fcc162c77b3f27359974a83954a4dc1f32ca9eb50dee/request.json",
+      "sha256": "18546021e1e59d03c0f915e3e390ce02040e3d3127c9bdc6436c2c7f1c51d0ae",
+      "requestSha256": "fdc26f711ca862a0545b7efcc92517cf31e565c9d95dad5ab7a5391e1bb66776",
+      "window": {
+        "start": 2100,
+        "end": 2321.07
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-5f71eba7425fe98dfca3df5ad8e0016cbf791c559221b9f28b0a476cc523d4f4/request.json",
+      "sha256": "d165bd69cfc1dadd428d892baafe20b348fa5d25556ccc4d2f1aa9774a7bfab7",
+      "requestSha256": "72c0402bf2c9ad12edc7c300a54ae461859e2532f3059d67d4f454ab864d0eab",
+      "window": {
+        "start": 1050,
+        "end": 1350
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-7cea4b780658eda440f2def01b94702c530f687336fee90e8c3abc85411e1fd3/request.json",
+      "sha256": "d2c8c456a32b1663a2932d0d58f3627a497b43692754990b825ae56b242d6e46",
+      "requestSha256": "1c3c9a993843afaf4fd8e28976cbe937e6748d2e47eb872a28869bf2a1e66dff",
+      "window": {
+        "start": 1890,
+        "end": 2190
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-a0185232cf851a9bf9096fcce55504685de6bec2134b13b33e1af92cfe9bbe6a/request.json",
+      "sha256": "55710e8db91a8732307134afcf29f6fe093addc212be115c6605a750753efb45",
+      "requestSha256": "b599e7a113d77895a51b5a5e1c79ea163e8dda7165458f49b007f29c4ba06120",
+      "window": {
+        "start": 1680,
+        "end": 1980
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-a4b03c46a5ef366ee04155f62e65425852dfba7bb69e9e45223cf2db74f04fe5/request.json",
+      "sha256": "5fd763e43fcf7e3c0b2852be60074e8cc951fe736ddf1655cafd24dc9d76680d",
+      "requestSha256": "5e1de888ca58be00a50255387163eb8f56463d10320d424da8f734a17beb45d7",
+      "window": {
+        "start": 1260,
+        "end": 1560
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-ab53a01ff608732b091c45cbb546608b0f6907aea56e7ead955c63ab47109341/request.json",
+      "sha256": "783b02db783ea2ef1abf7b47fb3f682cf407ef8d0b655c7235c41d63cbc55ce4",
+      "requestSha256": "4b6ff9cc98e9ad33b920fe08fa0a1e3ec4b12f85ead0b96b0b6e5d59b4137856",
+      "window": {
+        "start": 1470,
+        "end": 1770
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-c1e9a8a171186f22aa68bf0814ad8330488d765afaa14d6696b54a26baac5e48/request.json",
+      "sha256": "8ebecbbfcf3e2b44793c9b98863f41b3313a9fb73edcef30be86a261781797a2",
+      "requestSha256": "b30e125adc71dbaf67d36696e690d71d3768831f478f811437caa233c7276289",
+      "window": {
+        "start": 0,
+        "end": 300
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-d33269675cd4a66883a293a7bd79f48f7c6c139f95b22813093af7496d3216dc/request.json",
+      "sha256": "4423cca64cd0a33121251aeb53e44714472d1b33324e23660d87b61a76453b75",
+      "requestSha256": "f7d1d9d40ab9098710a2de351986cedf0322fea7015592877be4bc605099ab64",
+      "window": {
+        "start": 840,
+        "end": 1140
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-dbf3a8ae4a53b9a56143cc361b1c31f3da809cd9c0397aa10e7d0f7d969b44b8/request.json",
+      "sha256": "db75f2278260b309a9b34d40b3f6ed2c06f52f3eb0dc4887639b7e9c398cec54",
+      "requestSha256": "d0bc7f7bc91a78eaa7c694f6743bac548e6609727cee709f7ecbfaf246750464",
+      "window": {
+        "start": 210,
+        "end": 510
+      }
+    },
+    {
+      "path": "prototype/outputs/selection/context-v2/ADDED-10-sectioned-86342ec651d1278819bcd75773c63e81aa469adebc7ee9194af2e31a936b7916/requests/ADDED-10-selection-f2bb26b03f908f800cb7613fda76af78d4fb93421e66955667d6622096170451/request.json",
+      "sha256": "f8670141730aa38387476427e86b6fd18a2e0cd707fe653edcca528be8813231",
+      "requestSha256": "53c46ccc5f3bc6f7a0a80b4b1d7a493bde6019a9246e92a0e01108f362947470",
+      "window": {
+        "start": 420,
+        "end": 720
+      }
+    }
+  ],
+  "sectionCount": 11,
+  "originalKeepCount": 3,
+  "originalCandidateCount": 10,
+  "savedResponses": 0,
+  "savedSubmissionIntents": 0,
+  "crossingWindowEnds": [
+    {
+      "section": 3,
+      "end": 720,
+      "intersectingWordEnd": 720.205
+    },
+    {
+      "section": 4,
+      "end": 930,
+      "intersectingWordEnd": 930.39
+    },
+    {
+      "section": 6,
+      "end": 1350,
+      "intersectingWordEnd": 1350.2001
+    },
+    {
+      "section": 7,
+      "end": 1560,
+      "intersectingWordEnd": 1560.425
+    },
+    {
+      "section": 8,
+      "end": 1770,
+      "intersectingWordEnd": 1770.335
+    },
+    {
+      "section": 9,
+      "end": 1980,
+      "intersectingWordEnd": 1980.14
+    }
+  ],
+  "nextPreparation": "Implement/test a per-pilot call and cost reservation guard, and resolve any incomplete context-window words before proposing live submission. Ranking bodies depend on returned section choices and cannot be precomputed."
+}

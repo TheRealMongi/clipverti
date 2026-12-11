@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "stage": "local_intermediate_pacing_preview_cost",
+  "inputId": "HELDOUT-02",
+  "rank": 4,
+  "minCropRunSeconds": 1.5,
+  "render": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/pacing-comparison/one-and-half-seconds/clip-04-render.json",
+    "sha256": "ad558f18aac175a6712117f4e5b9677dbcbaa92deee069d91014df3d915673af"
+  },
+  "metrics": {
+    "elapsedSeconds": 64.57965537699965,
+    "cpuSeconds": 188.37320499999998,
+    "gpuSeconds": 0,
+    "billedUSD": 0
+  },
+  "providerRequests": 0,
+  "hostedCompute": false,
+  "limitations": "Local worker time excludes source hashing/staging; not full-job/hosted cost."
+}

@@ -1,0 +1,657 @@
+{
+  "designOnly": true,
+  "applicationCodeChanged": false,
+  "passed": true,
+  "variants": [
+    {
+      "theme": "light",
+      "device": "desktop",
+      "mode": "offer",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Install",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "desktop",
+      "mode": "instructions",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Install",
+          "height": 48
+        },
+        {
+          "label": "Close instructions",
+          "height": 48
+        },
+        {
+          "label": "Got it",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": true,
+        "x": 490,
+        "y": 231.90625,
+        "right": 950,
+        "bottom": 768.09375
+      }
+    },
+    {
+      "theme": "light",
+      "device": "desktop",
+      "mode": "offline",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "desktop",
+      "mode": "error",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show instructions",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "desktop",
+      "mode": "update",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Dismiss",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "mode": "offer",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show me how",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "mode": "instructions",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show me how",
+          "height": 48
+        },
+        {
+          "label": "Close instructions",
+          "height": 48
+        },
+        {
+          "label": "Got it",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": true,
+        "x": 0,
+        "y": 348.109375,
+        "right": 390,
+        "bottom": 900
+      }
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "mode": "offline",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "mode": "error",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show instructions",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "mode": "update",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Dismiss",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "light",
+      "device": "android",
+      "mode": "offer",
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "device": "android",
+      "mode": "instructions",
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "mode": "offer",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Install",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "mode": "instructions",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Install",
+          "height": 48
+        },
+        {
+          "label": "Close instructions",
+          "height": 48
+        },
+        {
+          "label": "Got it",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": true,
+        "x": 490,
+        "y": 231.90625,
+        "right": 950,
+        "bottom": 768.09375
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "mode": "offline",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "mode": "error",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show instructions",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "mode": "update",
+      "passed": true,
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Buy credits",
+          "height": 48
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Dismiss",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "mode": "offer",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show me how",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "mode": "instructions",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show me how",
+          "height": 48
+        },
+        {
+          "label": "Close instructions",
+          "height": 48
+        },
+        {
+          "label": "Got it",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": true,
+        "x": 0,
+        "y": 348.109375,
+        "right": 390,
+        "bottom": 900
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "mode": "offline",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "mode": "error",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Show instructions",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "mode": "update",
+      "passed": true,
+      "width": 390,
+      "height": 900,
+      "scrollWidth": 390,
+      "fontLoaded": true,
+      "buttons": [
+        {
+          "label": "System",
+          "height": 48
+        },
+        {
+          "label": "Dismiss",
+          "height": 48
+        }
+      ],
+      "guide": {
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "theme": "dark",
+      "device": "android",
+      "mode": "offer",
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "device": "android",
+      "mode": "instructions",
+      "passed": true
+    }
+  ],
+  "narrowWidthsChecked": [
+    320,
+    768,
+    1024
+  ],
+  "iconBoardRendered": true
+}

@@ -1,0 +1,148 @@
+{
+  "designsRendered": true,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "noOverflow": true,
+      "interLoaded": true,
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 44
+        },
+        {
+          "label": "Projects",
+          "height": 44
+        },
+        {
+          "label": "Buy credits",
+          "height": 44
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "contentBottomPadding": 140,
+      "menuWithinGutters": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "noOverflow": true,
+      "interLoaded": true,
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 44
+        },
+        {
+          "label": "Projects",
+          "height": 44
+        },
+        {
+          "label": "Buy credits",
+          "height": 44
+        },
+        {
+          "label": "Account",
+          "height": 44
+        },
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "contentBottomPadding": 140,
+      "menuWithinGutters": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "noOverflow": true,
+      "interLoaded": true,
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        },
+        {
+          "label": "New",
+          "height": 57
+        },
+        {
+          "label": "Projects",
+          "height": 57
+        },
+        {
+          "label": "Credits",
+          "height": 57
+        },
+        {
+          "label": "Account",
+          "height": 57
+        }
+      ],
+      "contentBottomPadding": 196,
+      "menuWithinGutters": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "noOverflow": true,
+      "interLoaded": true,
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        },
+        {
+          "label": "New",
+          "height": 57
+        },
+        {
+          "label": "Projects",
+          "height": 57
+        },
+        {
+          "label": "Credits",
+          "height": 57
+        },
+        {
+          "label": "Account",
+          "height": 57
+        }
+      ],
+      "contentBottomPadding": 196,
+      "menuWithinGutters": true
+    }
+  ],
+  "responsiveWidthsChecked": [
+    320,
+    768,
+    1024
+  ],
+  "productionCodeChanged": false,
+  "identityBoardRendered": true
+}

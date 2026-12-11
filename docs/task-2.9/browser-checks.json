@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "runner": "Playwright CLI 0.1.22",
+  "results": [
+    {
+      "passed": true,
+      "theme": "light",
+      "width": 1440,
+      "noHorizontalOverflow": true,
+      "success": {
+        "background": "rgb(31, 122, 54)",
+        "foreground": "rgb(255, 255, 255)"
+      },
+      "warning": {
+        "background": "rgb(154, 91, 0)",
+        "foreground": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "passed": true,
+      "theme": "dark",
+      "width": 1440,
+      "noHorizontalOverflow": true,
+      "success": {
+        "background": "rgb(48, 209, 88)",
+        "foreground": "rgb(28, 28, 30)"
+      },
+      "warning": {
+        "background": "rgb(255, 159, 10)",
+        "foreground": "rgb(28, 28, 30)"
+      }
+    },
+    {
+      "passed": true,
+      "theme": "light",
+      "width": 390,
+      "noHorizontalOverflow": true,
+      "success": {
+        "background": "rgb(31, 122, 54)",
+        "foreground": "rgb(255, 255, 255)"
+      },
+      "warning": {
+        "background": "rgb(154, 91, 0)",
+        "foreground": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "passed": true,
+      "theme": "dark",
+      "width": 390,
+      "noHorizontalOverflow": true,
+      "success": {
+        "background": "rgb(48, 209, 88)",
+        "foreground": "rgb(28, 28, 30)"
+      },
+      "warning": {
+        "background": "rgb(255, 159, 10)",
+        "foreground": "rgb(28, 28, 30)"
+      }
+    }
+  ],
+  "scope": "Local compiled CSS/token preview; no authenticated or hosted actions",
+  "isolatedSessionClosed": true,
+  "receiptSource": "Playwright run-code result, 2026-12-10"
+}

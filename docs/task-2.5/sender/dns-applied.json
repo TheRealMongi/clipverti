@@ -1,0 +1,17 @@
+{
+  "appliedAt": "2026-12-08T21:01:46.627876+00:00",
+  "method": "Cloudflare destination dashboard visible UI",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "recordsAdded": 5,
+  "dnsOnly": true,
+  "automaticTTL": true,
+  "priorRecordsPreserved": [
+    "apex Google verification TXT",
+    "app production Worker"
+  ],
+  "providerCheckTriggeredOnce": true,
+  "status": "provider_verified",
+  "noEmailsSent": true,
+  "verifiedAt": "2026-12-08T21:02:38.280129+00:00",
+  "providerEvidence": "resend-verified.json"
+}

@@ -1,0 +1,8 @@
+
+  VITE v8.3.4  ready in 446 ms
+
+  ➜  Local:   http://127.0.0.1:8789/
+  ➜  press h + enter to show help
+11:12:04 AM [vite] docs/task-2.13/harness/vite.config.ts changed, restarting server...
+11:12:05 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+11:12:05 AM [vite] server restarted.

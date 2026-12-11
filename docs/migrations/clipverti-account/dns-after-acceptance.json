@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08T00:00:00.101290+00:00",
+  "queries": [
+    {
+      "args": [
+        "+time=3",
+        "+tries=1",
+        "+noall",
+        "+answer",
+        "+authority",
+        "clipverti.com",
+        "NS"
+      ],
+      "exitCode": 0,
+      "response": "clipverti.com.\t\t2622\tIN\tNS\tfrida.ns.cloudflare.com.\nclipverti.com.\t\t2622\tIN\tNS\tnikon.ns.cloudflare.com.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "@a.gtld-servers.net",
+        "+time=3",
+        "+tries=1",
+        "+norecurse",
+        "+noall",
+        "+answer",
+        "+authority",
+        "clipverti.com",
+        "NS"
+      ],
+      "exitCode": 0,
+      "response": "clipverti.com.\t\t172800\tIN\tNS\tcora.ns.cloudflare.com.\nclipverti.com.\t\t172800\tIN\tNS\tkanye.ns.cloudflare.com.\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "@cora.ns.cloudflare.com",
+        "+time=3",
+        "+tries=1",
+        "+norecurse",
+        "+noall",
+        "+answer",
+        "clipverti.com",
+        "TXT"
+      ],
+      "exitCode": 0,
+      "response": "clipverti.com.\t\t3600\tIN\tTXT\t\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\"\n",
+      "stderr": ""
+    }
+  ]
+}

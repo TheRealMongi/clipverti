@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "stage": "heldout_curl_transcription_cost_evidence",
+  "inputId": "HELDOUT-03",
+  "scope": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-03/transcription-scope/curl-retry/scope-5123fc33b6c0956706e92eb1344d92f3e71271249d76dcabf3729b027d8cdbf5.json",
+    "sha256": "0f6c3f4b769685fd1209f490b1e8558da84339987e77d2b612ae21c784f34296"
+  },
+  "requestId": "01a241a6-24b6-734d-b6ae-0ea8b3b06121",
+  "audioSubmissionAttempts": 1,
+  "uploadedBytes": 19253350,
+  "httpStatus": 200,
+  "localRequestElapsedSeconds": 110.421619366,
+  "audioMinutes": 54.76404583333333,
+  "billedUSD": null,
+  "processingSeconds": null,
+  "gpuSeconds": null,
+  "referenceUSD": 0.372395512,
+  "authorizedAdditionalCeilingUSD": 0.5,
+  "priorUncertainReservationUSD": 0.5,
+  "combinedReservedExposureUSD": 1.0,
+  "billingStatus": "not_yet_verified",
+  "rawResponseSha256": "29182dcc8e58bc11e1e9b3020da6994973564dab367a4191e7fe0f32f0c54269"
+}

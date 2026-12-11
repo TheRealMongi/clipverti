@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "stage": "local_cut_comparison_cost_evidence",
+  "inputId": "HELDOUT-02",
+  "verification": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/cut-comparison/verification.json",
+    "sha256": "e3e82d5813243c923799070fa69f5c3d97eba5cf5276d6d5f9a02f21bc56ec1b"
+  },
+  "metrics": {
+    "parentObservedElapsedSeconds": 835.967453466,
+    "parentCPUSeconds": 37.463782,
+    "childCPUSeconds": null,
+    "providerRequests": 0,
+    "hostedGPUSeconds": 0,
+    "actualHostedChargeUSD": null
+  },
+  "limitations": [
+    "Parent wall timer begins after native-adapter creation/source verification; not full task wall time.",
+    "Parent CPU time excludes the child ffprobe/native worker; child CPU remains unknown.",
+    "No provider, hosted render or GPU call occurred; no production cost or margin inference."
+  ]
+}

@@ -1,0 +1,1 @@
+Browser functional checks passed across1440/390/320 widths and both themes, including email fallback, linking, status, signout, callback messages, rate limit and untrusted redirect rejection. These use mocked responses; no live OAuth or email evidence. Computed button fill differs from Google brand white, indicating outline utility override; visual correction/recheck pending.

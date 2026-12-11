@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "status": "usage_costs_retrieved_and_identity_verified",
+  "billingEvidence": "prototype/costs/deepgram-billing-report.json",
+  "scope": "Lookup identifiers for existing successful requests; no new transcription or upload is required.",
+  "model": "general-nova-3",
+  "modelVersion": "2025-07-31.0",
+  "requests": [
+    {
+      "inputId": "LOCAL-10",
+      "title": "Smart Casuals interview",
+      "requestId": "01a14926-84e2-75f0-a4ca-293a1fc522f2",
+      "created": "2026-10-17T09:17:30.692Z",
+      "durationSeconds": 2957.5024,
+      "responsePath": "prototype/outputs/deepgram-trial/LOCAL-10-small-direct.response.json",
+      "responseSha256": "a10e8945346301a4b72587288d7f7f74727ca8cdf1be78b036e90cede31f5084",
+      "billedUSD": 0.21363
+    },
+    {
+      "inputId": "LOCAL-11",
+      "title": "The Celebrity Traitors",
+      "requestId": "01a14941-dbeb-7be1-b642-f0e9215c88ac",
+      "created": "2026-10-17T09:47:31.871Z",
+      "durationSeconds": 3899.488,
+      "responsePath": "prototype/outputs/deepgram-corpus/LOCAL-11-direct.response.json",
+      "responseSha256": "d4a68fc2f41830ea88abee95e1e61ebcd7b7dcea0639dec6b6a21b72c44ec108",
+      "billedUSD": 0.28167
+    },
+    {
+      "inputId": "ADDED-10",
+      "title": "Professor Auroux vector lecture",
+      "requestId": "01a14942-d2d7-7400-bdbb-dbf28cfde1e5",
+      "created": "2026-10-17T09:48:17.742Z",
+      "durationSeconds": 2321.0662,
+      "responsePath": "prototype/outputs/deepgram-corpus/ADDED-10-direct.response.json",
+      "responseSha256": "a7e706a8d38a2e050bbbf3113a344f128d1ea1c8d8a9ead8d5cde5b5dbdda6e6",
+      "billedUSD": 0.1677
+    }
+  ]
+}

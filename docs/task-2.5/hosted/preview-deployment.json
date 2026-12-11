@@ -1,0 +1,15 @@
+{
+  "worker": "clipverti-web-preview",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "versionId": "5517a900-2d8f-416b-8c83-f07b55455d79",
+  "deploySession": 8094,
+  "exitCode": 0,
+  "startupMs": 132,
+  "bundleUncompressedKiB": 4921.83,
+  "bundleGzipKiB": 1031.13,
+  "previewMigrationSession": 26929,
+  "localMigrationSession": 11071,
+  "secretProvisionSession": 11194,
+  "sameSavedBuild": true,
+  "productionTouched": false
+}

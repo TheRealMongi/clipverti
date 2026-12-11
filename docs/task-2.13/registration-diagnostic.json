@@ -1,0 +1,96 @@
+{
+  "diagnosticOnly": true,
+  "applicationChanged": false,
+  "observations": [
+    {
+      "stage": "initial rendered",
+      "time": 1796980495128,
+      "url": "http://127.0.0.1:8789/account",
+      "controller": null,
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8789/",
+          "active": {
+            "url": "http://127.0.0.1:8789/sw.js",
+            "state": "activated"
+          },
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "caches": [
+        "clipverti-static-vc3ecc6a47d945711"
+      ],
+      "ui": "{\"ready\":true,\"installed\":false,\"ios\":false,\"available\":false,\"phase\":\"idle\",\"workerError\":false,\"update\":false}"
+    },
+    {
+      "stage": "after activation wait",
+      "time": 1796980495168,
+      "url": "http://127.0.0.1:8789/account",
+      "controller": null,
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8789/",
+          "active": {
+            "url": "http://127.0.0.1:8789/sw.js",
+            "state": "activated"
+          },
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "caches": [
+        "clipverti-static-vc3ecc6a47d945711"
+      ],
+      "ui": "{\"ready\":true,\"installed\":false,\"ios\":false,\"available\":false,\"phase\":\"idle\",\"workerError\":false,\"update\":false}"
+    },
+    {
+      "stage": "after reload",
+      "time": 1796980495583,
+      "url": "http://127.0.0.1:8789/account",
+      "controller": {
+        "url": "http://127.0.0.1:8789/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8789/",
+          "active": {
+            "url": "http://127.0.0.1:8789/sw.js",
+            "state": "activated"
+          },
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "caches": [
+        "clipverti-static-vc3ecc6a47d945711"
+      ],
+      "ui": "{\"ready\":true,\"installed\":false,\"ios\":false,\"available\":false,\"phase\":\"idle\",\"workerError\":false,\"update\":false}"
+    },
+    {
+      "stage": "after controller wait",
+      "time": 1796980495609,
+      "url": "http://127.0.0.1:8789/account",
+      "controller": {
+        "url": "http://127.0.0.1:8789/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8789/",
+          "active": {
+            "url": "http://127.0.0.1:8789/sw.js",
+            "state": "activated"
+          },
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "caches": [
+        "clipverti-static-vc3ecc6a47d945711"
+      ],
+      "ui": "{\"ready\":true,\"installed\":false,\"ios\":false,\"available\":false,\"phase\":\"idle\",\"workerError\":false,\"update\":false}"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "recordedAt": "2026-12-10T12:07:38.149624+00:00",
+  "checksSession": 53823,
+  "checksExitCode": 0,
+  "testsPassed": 35,
+  "buildSession": 13211,
+  "buildExitCode": 0,
+  "runtimeSession": 81739,
+  "runtime": "loopback local D1/R2 only",
+  "browserStatus": "six_variants_passed_mocked_backend",
+  "emailsSent": 0,
+  "remoteMigrationApplied": false,
+  "deployed": false,
+  "refs": [
+    {
+      "path": "apps/web/src/lib/theme.ts",
+      "sha256": "e59b277e40ce05c5857ab11d73420030e1fd66a35f409b401ebbae4044795212"
+    },
+    {
+      "path": "apps/web/src/lib/config.test.ts",
+      "sha256": "3405023999bfde09db8b7f4fec313aabaac86d000cbe9f00a519d6bb60db31f3"
+    },
+    {
+      "path": "apps/web/src/lib/config.ts",
+      "sha256": "371e39448e209e3e450e76b0085f11b9696aa3004a7944e602519860dae7f4b3"
+    },
+    {
+      "path": "apps/web/src/lib/utils.ts",
+      "sha256": "55bbdc94cef3e0c8a8bba386e94f97228dd2c967fe61466fc565378890550c08"
+    },
+    {
+      "path": "apps/web/src/db/schema.test.ts",
+      "sha256": "6e9f7fefa645a76afd2e565f5ab4a31eea61312f13b951cb4f93b1b2f65430c8"
+    },
+    {
+      "path": "apps/web/src/db/client.ts",
+      "sha256": "fe00f3f424157b766404ab07369e4bdb7703fcff5f00e574b1ca8137b2ac2541"
+    },
+    {
+      "path": "apps/web/src/lib/i18n/en.ts",
+      "sha256": "0e3842000a60683a24fe9549dd1a39c50373b540a20cd56c62f297471751554c"
+    },
+    {
+      "path": "apps/web/src/lib/auth/otp.ts",
+      "sha256": "f76e48f650e931356050c563c19c3af8655c15dd0cd8e37c2ea5f5b1754a5337"
+    },
+    {
+      "path": "apps/web/src/lib/auth/email.ts",
+      "sha256": "eca567a1115c141e009393f6d88d4c92de48e5e46bf2f40ff5db5821f9367ae8"
+    },
+    {
+      "path": "apps/web/src/lib/auth/auth.test.ts",
+      "sha256": "875c0380b3b65fb4f94fb6e38f17474002c099593dea9d8614b96ab88e3c7fda"
+    },
+    {
+      "path": "apps/web/src/lib/auth/handler.ts",
+      "sha256": "795fc904346a15c0579b07e9abe4ad8aaffcfedb44c4819f7f5cc78309115e11"
+    },
+    {
+      "path": "apps/web/src/lib/auth/rate-limit.ts",
+      "sha256": "4f8a4d980e680f1dc4c40b547e3aa0c73493deb17bb73371d1bb2d2f232adcc6"
+    },
+    {
+      "path": "apps/web/src/lib/auth/database.ts",
+      "sha256": "e448f2ef35376c54f385634fda1c40dc78729fd6b0423b5ed722fc41dac4d409"
+    },
+    {
+      "path": "apps/web/src/lib/auth/crypto.ts",
+      "sha256": "acbfcb9752ebdbcc3a4387d32da968d0192dcded20dd464a69c396fa529abae8"
+    },
+    {
+      "path": "apps/web/src/lib/auth/session.ts",
+      "sha256": "89df6f868734dea2cdefd7063c9e428b113746ae29257b17d8d91ea1d9e92d82"
+    },
+    {
+      "path": "apps/web/src/app/api/health/route.ts",
+      "sha256": "35f46841916f129521d6c3a61d9fd2b6ceedac5a8147de035f8e8a40ea26f170"
+    },
+    {
+      "path": "apps/web/src/app/api/auth/[action]/route.ts",
+      "sha256": "3c7b7a963096e1f9d7bbf12b1f646faf44f3d7b278570adacf0e715c2fff2699"
+    },
+    {
+      "path": "apps/web/src/app/layout.tsx",
+      "sha256": "2de65240e7c6d2262cc3d719467a214b38342b91f834288337bd66ee141575e5"
+    },
+    {
+      "path": "apps/web/src/app/page.tsx",
+      "sha256": "486e2f7c23105e3d1f38180fe33e47a9dc5f0f1148081ce57c7caac3454558b2"
+    },
+    {
+      "path": "apps/web/src/components/ui/select.tsx",
+      "sha256": "99303d8636458b0f98c6233dd03bfc9fda6c55bd1b2373af128f9081c957eaec"
+    },
+    {
+      "path": "apps/web/src/components/ui/input.tsx",
+      "sha256": "3ed7eb71b0e32a53162f276cf04784ad37b1a167f7cf9cf47d0e7bfb13aaadce"
+    },
+    {
+      "path": "apps/web/src/components/ui/button.tsx",
+      "sha256": "feb12d351be0366f00cf28d8a5f236728dceec57a99efdaf7ac28c00d1e80ca1"
+    },
+    {
+      "path": "apps/web/src/components/ui/alert.tsx",
+      "sha256": "7db196625e18a6ffb962960a158f3a2b081532616d94169366e2804b3f3be7ec"
+    },
+    {
+      "path": "apps/web/src/components/ui/input-otp.tsx",
+      "sha256": "cf1506112e35ae6de0df9811bd6e75461d72d6fbfb1cbaa1d176b398e4590b88"
+    },
+    {
+      "path": "apps/web/src/components/ui/card.tsx",
+      "sha256": "5ed168f97ce3261db73f1de40c9d735632bbc421dc5ea272c04f671775a2fdfc"
+    },
+    {
+      "path": "apps/web/src/components/ui/label.tsx",
+      "sha256": "fb0d9dc6daa8f9ca6604b1839acd546a2eaafc7cce930bc830e6ceb1a3cb1c55"
+    },
+    {
+      "path": "apps/web/src/app/login/page.tsx",
+      "sha256": "289087dc24e09e98a36d3f44ab88c53ace46f76b25c0c6296289afc4c9877d3d"
+    },
+    {
+      "path": "apps/web/src/app/login/login.tsx",
+      "sha256": "3e21231e46f8441930d35697b06ec097c7acdb8bf153c712811cf2acc3de15b6"
+    },
+    {
+      "path": "apps/web/src/app/tokens.css",
+      "sha256": "1126a9aa771ab1a25e33e63495bca52aa1750c06eb896b22108e0b907cad3559"
+    },
+    {
+      "path": "apps/web/src/app/globals.css",
+      "sha256": "e41a5dd94017baf659e8ba9c123d9f20b139c327431c6003d08e6409cade7a39"
+    },
+    {
+      "path": "apps/web/.open-next/worker.js",
+      "sha256": "c406d26d42dfcd5bca77d368c8f353e7a21764c08de32bbc3c861350a77bada0"
+    },
+    {
+      "path": "apps/web/wrangler.jsonc",
+      "sha256": "201ca8be2c76836f620779687909546154b430ae0ae7ac02ba09835098573204"
+    },
+    {
+      "path": "apps/web/migrations/0002_auth.sql",
+      "sha256": "13503ba3206dc84b3032f4886d69588be762849101d3b471c3fa790504a19bd2"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "a29c8d7903730a1b134086a6b16a79bb8d676461031232e18095ae0d180b115d"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "cbdc1a5eb241c085a952c82b1f87670fc5d26f00124726ecbb8b30bde56a4d6c"
+    }
+  ],
+  "browserEvidence": "browser/diagnostic-result.json",
+  "runtimeStopped": true,
+  "runtimeStopExitCode": 0,
+  "appearanceEvidence": "browser/appearance-result.json",
+  "fontApplied": "Inter, Inter Fallback, system-ui, sans-serif"
+}

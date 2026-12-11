@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "stage": "selection_history_inventory",
+  "scope": "Saved attempt-N-response.json wrappers under the selection root only; not an account-wide usage invoice. Identifier-less groups are evidence observations, not proven unique billable requests. No API calls or accepted artifact edits.",
+  "rootPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection",
+  "acceptedAuditPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/costs/selection-usage-audit.json",
+  "acceptedAuditSha256": "74a962993643258a47f8df9e4433984c47a771fd158f784de7fbfb48626fe767",
+  "savedFileCount": 184,
+  "responseObservationCount": 152,
+  "identifiedResponseCount": 150,
+  "unidentifiedResponseObservations": 2,
+  "duplicateEvidenceFileCount": 32,
+  "acceptedResponseObservationCount": 146,
+  "additionalResponseObservationCount": 6,
+  "knownPromptTokens": 414095,
+  "knownCompletionTokens": 71180,
+  "additionalKnownPromptTokens": 11860,
+  "additionalKnownCompletionTokens": 3401,
+  "unknownTokenResponseObservations": 2,
+  "unknownBilledResponseObservations": 133,
+  "reportedZeroCostResponses": 19,
+  "evidencePath": "prototype/outputs/costs/selection-history-inventory.json",
+  "evidenceSha256": "70e588711ce9b14896ddbc72e0f655779d4ac2fbd1c9c7fec0933a09a3aed85a",
+  "additionalObservations": [
+    {
+      "key": "provider-id:chatcmpl-40dc4ef8-939e-4033-b51c-1c7fbfca8696",
+      "providerRequestId": "chatcmpl-40dc4ef8-939e-4033-b51c-1c7fbfca8696",
+      "provider": "groq",
+      "inputIds": [
+        "ADDED-06"
+      ],
+      "httpStatus": 200,
+      "promptTokens": 1896,
+      "completionTokens": 543,
+      "reportedBilledUSD": null,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-96767e89deb4870f74ff9bbb604b774ad5e39ee59ee88f72f211936f916f78e7/requests/ADDED-06-selection-4f31ad99c6363570fdf0fdcec12088485ecfd12002fb6658048ed1f7aec2d680/attempt-1-response.json"
+    },
+    {
+      "key": "provider-id:chatcmpl-b6cdd4ff-2908-42b4-8a9f-031bb78efcea",
+      "providerRequestId": "chatcmpl-b6cdd4ff-2908-42b4-8a9f-031bb78efcea",
+      "provider": "groq",
+      "inputIds": [
+        "ADDED-06"
+      ],
+      "httpStatus": 200,
+      "promptTokens": 1955,
+      "completionTokens": 444,
+      "reportedBilledUSD": null,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-96767e89deb4870f74ff9bbb604b774ad5e39ee59ee88f72f211936f916f78e7/requests/ADDED-06-selection-4f31ad99c6363570fdf0fdcec12088485ecfd12002fb6658048ed1f7aec2d680/attempt-2-response.json"
+    },
+    {
+      "key": "provider-id:gen-1792348161-21ZhJRWS5KuZjBcyaUdK",
+      "providerRequestId": "gen-1792348161-21ZhJRWS5KuZjBcyaUdK",
+      "provider": "openrouter",
+      "inputIds": [
+        "LOCAL-08"
+      ],
+      "httpStatus": 200,
+      "promptTokens": 2339,
+      "completionTokens": 2048,
+      "reportedBilledUSD": 0,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-08-sectioned-c759b57407f333041f0652559584c0371e37832986e5085a8d15f60e3c7f416a/requests/LOCAL-08-selection-d31d2316d1fd472500b0019c422c7639743ed34be51442e772ff50abe1232321/attempt-1-response.json"
+    },
+    {
+      "key": "provider-id:gen-1792348236-bneR38EHcZ3gGArzkgag",
+      "providerRequestId": "gen-1792348236-bneR38EHcZ3gGArzkgag",
+      "provider": "openrouter",
+      "inputIds": [
+        "LOCAL-08"
+      ],
+      "httpStatus": 200,
+      "promptTokens": 2803,
+      "completionTokens": 181,
+      "reportedBilledUSD": 0,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-08-sectioned-c759b57407f333041f0652559584c0371e37832986e5085a8d15f60e3c7f416a/requests/LOCAL-08-selection-c28f34ebd47332bfae3a318360c2773a1569a9f8b7fb1327f11c38cf43760f88/attempt-1-response.json"
+    },
+    {
+      "key": "provider-id:gen-1792348277-jeFD6Zmk4loIUwgwFw4m",
+      "providerRequestId": "gen-1792348277-jeFD6Zmk4loIUwgwFw4m",
+      "provider": "openrouter",
+      "inputIds": [
+        "LOCAL-08"
+      ],
+      "httpStatus": 200,
+      "promptTokens": 2867,
+      "completionTokens": 185,
+      "reportedBilledUSD": 0,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-08-sectioned-c759b57407f333041f0652559584c0371e37832986e5085a8d15f60e3c7f416a/requests/LOCAL-08-selection-c28f34ebd47332bfae3a318360c2773a1569a9f8b7fb1327f11c38cf43760f88/attempt-2-response.json"
+    },
+    {
+      "key": "unidentified-wrapper:d66da3ac57a735034ccab0044c3e165214bd43d793949f5222cf7f83864d9310",
+      "providerRequestId": null,
+      "provider": "groq",
+      "inputIds": [
+        "ADDED-06"
+      ],
+      "httpStatus": 429,
+      "promptTokens": null,
+      "completionTokens": null,
+      "reportedBilledUSD": null,
+      "canonicalPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-4fcb30e2484cf99f362c0f9dda6fe7123db1bc393fba297ff5f3d1d6d3b58eab/requests/ADDED-06-selection-41826a568f3c5967fe10c245ba3e3843e9a1d7599d094b3b7625d9d8d53cd4ee/attempt-1-response.json"
+    }
+  ]
+}

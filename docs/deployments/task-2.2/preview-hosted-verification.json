@@ -1,0 +1,29 @@
+{
+  "verifiedAt": "2026-12-08T01:08:35.997692+00:00",
+  "environment": "preview",
+  "tlsCertificateValidation": "Python default verified HTTPS",
+  "passed": false,
+  "requests": [
+    {
+      "method": "GET",
+      "status": 403,
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:08:36 GMT",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Length": "17",
+        "Connection": "close",
+        "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+        "Referrer-Policy": "same-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OdXGbLLSUiEGSUjsizxncuCk1eLjXvR%2FQcEI4yztnQcFhK5hAVPxREp328Jm8rEyuTuM8p4HRnJdz78tyVmynJ5QfMHEfKFyLrSH6OYzITagGzJRNHkV%2Bp3spg%2Bwnl9IU946Da8k0lM460SkauYokwqVN3W3hiTAnrsaNYiYMlA%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Server": "cloudflare",
+        "CF-RAY": "a667e13d0e4e73f2-JNB",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "body": "error code: 1010\n",
+      "finalUrl": "https://clipverti-web-preview.sandiledlmn.workers.dev/api/health"
+    }
+  ]
+}

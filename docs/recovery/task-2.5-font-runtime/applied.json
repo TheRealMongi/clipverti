@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "status": "approved_checks_build_and_diagnostic_complete",
+  "refs": [
+    {
+      "target": "apps/web/src/app/layout.tsx",
+      "sourceSha256": "ae7d55e71499d0dd647f9afd4b5fb37e6d5e1ffee931d1f84aec4f06bb4e5d0f",
+      "snapshot": "layout.tsx.snapshot",
+      "snapshotSha256": "2de65240e7c6d2262cc3d719467a214b38342b91f834288337bd66ee141575e5"
+    }
+  ],
+  "verification": "docs/task-2.5/ui-local-verification.json"
+}

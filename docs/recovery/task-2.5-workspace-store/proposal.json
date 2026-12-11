@@ -1,0 +1,9 @@
+{
+  "status": "prepared_not_applied",
+  "sourceSha256": "536b2a8ffa08e7fdff60544fc29e812b5e6c66f7f7978b5ea869d19a9ed6410a",
+  "snapshotSha256": "cbdc1a5eb241c085a952c82b1f87670fc5d26f00124726ecbb8b30bde56a4d6c",
+  "failedSession": 65132,
+  "failedExitCode": 1,
+  "partialFile": "apps/web/components.json",
+  "expectedStore": "/media/dlaminimongi/Storage/devs/clipverti/.cache/pnpm-store/v11"
+}

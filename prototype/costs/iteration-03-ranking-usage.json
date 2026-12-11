@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "stage": "ranked_measured_selection_verified",
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/ranking-scope/ranked-selection.json",
+    "sha256": "13842fa99ccd661c32bbd38e37ab9003955d40af357cb1599543f4058ef50f7e"
+  },
+  "manifest": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/ranking-scope/manifest.json",
+    "sha256": "0b57dd465cc04b923263e5094a37395518a50ec732c7c2e887ad7eb218632887"
+  },
+  "frozenBlindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/frozen-picks/HELDOUT-02-blind-7ece278dbcaf0ba50af821cf5161a800dfb8cf8300b30f0d37d3df4bb6c1542c.json",
+    "sha256": "814f3160edefd233b4b2070e0650785ed28853b1ce65144be591bc9419c21c86"
+  },
+  "pool": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/ranking-scope/fixed-measured-pool.json",
+    "sha256": "9e08b938d867851193405ac68acf88586f0d6f1ca971df58ef1cfcece499c1ae"
+  },
+  "providerResult": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/ranking-scope/provider-0b57dd465cc04b923263e5094a37395518a50ec732c7c2e887ad7eb218632887/requests/HELDOUT-02-selection-e6f28e63d706af074d477b00a6b4724c6de8c550518b0733d8f5d53dc30c91d0/result.json",
+    "sha256": "5979705f9eabfc8f6afe55858cee84aeb76d012119ebb73d653ebf569f95f6f4",
+    "executorOrdinal": 1,
+    "kind": "ranking"
+  },
+  "providerAttempt": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/ranking-scope/provider-0b57dd465cc04b923263e5094a37395518a50ec732c7c2e887ad7eb218632887/requests/HELDOUT-02-selection-e6f28e63d706af074d477b00a6b4724c6de8c550518b0733d8f5d53dc30c91d0/attempt-1-response.json",
+    "sha256": "ddb9c13723e6fc0cae7c3866ee4813a0615e3877ad04e830fcfb9c9755adb863"
+  },
+  "httpStatus": 200,
+  "providerAttempts": 1,
+  "rankedCount": 10,
+  "allSelectionsExactMeasuredMembers": true,
+  "measuredFrameSchedulesPreserved": true,
+  "allNativeCutsRespectTimedWords": true,
+  "offlineSavedResponseReuseVerified": true,
+  "additionalVerificationSubmissions": 0,
+  "inputTokens": 3412,
+  "outputTokens": 750,
+  "providerElapsedSeconds": 2.959693021,
+  "referenceUSD": 0.00165846,
+  "reservedReferenceUSD": 0.04470784,
+  "actualBilledUSD": null,
+  "freeTierOnly": true,
+  "paidUsageAuthorized": false,
+  "editorialKeepRate": null,
+  "evaluationCohort": "post_hoc_development",
+  "gateChanged": false
+}

@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "path": "docs/task-2.10/browser/themes.cjs",
+      "originalSha256": "25f5c4cc69b11d7237d590f9435684f579f5959e3cda3e6ac323486d92d96cfb",
+      "snapshot": "docs/recovery/task-2.10-gallery-readiness/themes.cjs",
+      "replacementSha256": "13a17c23f2b6e3f8c830d386464de3eeee02d3587675ae33e7e6bbfbf4b3679b"
+    },
+    {
+      "path": "docs/task-2.10/browser/themes-remaining.cjs",
+      "originalSha256": "96348ae773db07427f91e6468bad6bfee3c53fce8df46199294be06984cb721c",
+      "snapshot": "docs/recovery/task-2.10-gallery-readiness/themes-remaining.cjs",
+      "replacementSha256": "42c3f8f3edb9aa30456a3a8edfa719a9d7433865894f9f0dd807b496f5dd6007"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

@@ -1,0 +1,64 @@
+# Private prototype inputs and generated evaluation artifacts.
+/prototype/media/
+/prototype/outputs/
+
+# Local prototype credentials, dependencies, and model cache.
+.env.prototype
+prototype/.venv/
+prototype/node_modules/
+prototype/.model-cache/
+prototype/.wheel-cache/
+
+# Python compiled bytecode.
+__pycache__/
+*.pyc
+
+# Application workspace dependencies, build products and local secrets.
+node_modules/
+.cache/
+.pnpm-store/
+.next/
+.open-next/
+.wrangler/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+!.env.*.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Local agent/browser/cloud credentials and runtime state.
+/.aws/
+/.codex/
+/.agents/
+/.playwright-mcp/
+/.playwright-cli/
+
+# Generated evaluation corpora stay local; preserve implementation scripts.
+/prototype/eval/iteration-*/**
+!/prototype/eval/iteration-*/**/
+!/prototype/eval/iteration-*/**/*.ts
+!/prototype/eval/iteration-*/**/*.py
+/prototype/eval/recovery/**
+!/prototype/eval/recovery/**/
+!/prototype/eval/recovery/**/*.ts
+!/prototype/eval/recovery/**/*.py
+/prototype/eval/drafts/
+
+# Source media and rendered audio/video are not source-control artifacts.
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.rm
+*.wav
+*.ogg
+*.mp3
+*.m4a
+*.flac
+*.aac

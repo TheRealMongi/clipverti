@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "stage": "local_analysis_iteration_cost_evidence",
+  "inputId": "HELDOUT-02",
+  "verification": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/heldout-analysis/HELDOUT-02/recovery/verification.json",
+    "sha256": "6c7d2ea44972e5a8f740188d353d45d622463a0137145f2a147d162f21b89097"
+  },
+  "historicalCompletedWindows": {
+    "sourceSeconds": 2520,
+    "mediaPassSeconds": 1049.1995975070004,
+    "faceInferenceSeconds": 195.6528464880139,
+    "cpuSeconds": 2227.0450850000007
+  },
+  "recoveryTailWindow": {
+    "sourceSeconds": 9.088,
+    "mediaPassSeconds": 3.4322896220000985,
+    "faceInferenceSeconds": 1.1215677610089188,
+    "cpuSeconds": 6.232802000000001
+  },
+  "recoveryWorkerOverheadSeconds": 11.040898982999352,
+  "recoveryWorkerOverheadCPUSeconds": 8.610079999999916,
+  "reportedCombinedMetrics": {
+    "elapsedSeconds": 1063.6727861119998,
+    "mediaPassSeconds": 1052.6318871290005,
+    "faceInferenceSeconds": 196.7744142490228,
+    "cpuSeconds": 2241.8879670000006,
+    "gpuSeconds": 0,
+    "billedUSD": null,
+    "sampleCount": 5056,
+    "samplesWithFaces": 4325
+  },
+  "actualHostedChargeUSD": null,
+  "hostedRequests": 0,
+  "limitations": [
+    "Combined elapsed/CPU includes copied historical media-pass metrics plus recovery worker overhead and tail; it is not short-retry wall time.",
+    "Original startup, failed-tail and parent-process overhead are not fully measured; no full-job cost or hosted-price inference.",
+    "No additional API or hosted job executed."
+  ]
+}

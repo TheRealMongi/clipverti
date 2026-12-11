@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "ADDED-10",
+  "sourceSha256": "c72befcbd25a5cb7d76362e35e0947a038bc0a7d9c593d8d05d20451d784fe2b",
+  "sourceDuration": 2321.07,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-06T21:44:56.011Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 21,
+      "end": 65,
+      "reason": "Introduction to the lesson and where to go for extra help."
+    },
+    {
+      "rank": 2,
+      "start": 65,
+      "end": 139,
+      "reason": "Professor Auroux begins with the basic properties of a vector: direction and magnitude."
+    },
+    {
+      "rank": 3,
+      "start": 140,
+      "end": 210,
+      "reason": "How we denote vectors."
+    },
+    {
+      "rank": 4,
+      "start": 215,
+      "end": 257,
+      "reason": "Denoting the length of vectors (scalar quantities) and their direction."
+    },
+    {
+      "rank": 5,
+      "start": 268,
+      "end": 307,
+      "reason": "More vector notation: vectors do not necessarily have a start point and an end point; we may draw vectors with an origin, but we do not have to."
+    }
+  ]
+}

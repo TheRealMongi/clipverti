@@ -1,0 +1,51 @@
+apps/web/scripts/build-pwa.mjs:26:3 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    24 │ await writeFile(
+    25 │   path.join(app, "src/lib/pwa/palette.json"),
+  > 26 │   JSON.stringify(palette, null, 2) + "\n",
+       │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    27 │ );
+    28 │ const escapeHtml = (value) =>
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    24 24 │   await writeFile(
+    25 25 │     path.join(app, "src/lib/pwa/palette.json"),
+    26    │ - ··JSON.stringify(palette,·null,·2)·+·"\n",
+       26 │ + ··`${JSON.stringify(palette,·null,·2)}\n`,
+    27 27 │   );
+    28 28 │   const escapeHtml = (value) =>
+  
+
+apps/web/src/lib/pwa/worker.test.ts:126:32 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    124 │     await f.app.respond(request("/account", "GET", true));
+    125 │     const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+  > 126 │     expect(keys).not.toContain(origin + "/account");
+        │                                ^^^^^^^^^^^^^^^^^^^
+    127 │     expect(keys).toContain(origin + OFFLINE_URL);
+    128 │   });
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    124 124 │       await f.app.respond(request("/account", "GET", true));
+    125 125 │       const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+    126     │ - ····expect(keys).not.toContain(origin·+·"/account");
+        126 │ + ····expect(keys).not.toContain(`${origin}/account`);
+    127 127 │       expect(keys).toContain(origin + OFFLINE_URL);
+    128 128 │     });
+  
+
+Skipped 2 suggested fixes.
+If you wish to apply the suggested (unsafe) fixes, use the command biome check --write --unsafe
+
+Checked 3 files in 173ms. Fixed 1 file.
+Found 2 infos.

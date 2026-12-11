@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source": "Connected Playwright execution of check-layouts.cjs",
+  "themes": ["light", "dark"],
+  "sizes": [[1440,1000],[1024,900],[1023,900],[768,1024],[390,844],[320,740],[844,390]],
+  "variantCount": 14,
+  "checksPerVariant": ["no horizontal overflow", "one main and draft input", "resolved theme", "loaded brand SVG", "44px desktop / 48px mobile minimum targets", "correct active destination", "mobile actions 8px above tabs", "last content control scrolls clear of actions", "no page errors"],
+  "observedMobileTabHeight": 57,
+  "observedDesktopMinimumTarget": 44,
+  "observedLastControlClearanceMinimum": 31.609375,
+  "screenshots": "shell-{desktop,breakpoint-desktop,breakpoint-mobile,tablet,phone,narrow,landscape}-{light,dark}.png",
+  "physicalDeviceVerification": "Pending Task 2.17"
+}

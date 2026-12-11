@@ -1,0 +1,15 @@
+{
+  "approvedBy": "Owner explicit approval of design and linking flow",
+  "recordedAt": "2026-12-10T13:52:53.879291+00:00",
+  "scope": "Desktop/mobile both themes, Google choice and explicit existing-account linking",
+  "refs": [
+    {
+      "path": "docs/task-2.6/design-proposal.md",
+      "sha256": "19115447aa8ddde1c6ee8c9d2e86317f4ca2fb26451bd7c4ba0e8fbc57903808"
+    },
+    {
+      "path": "docs/task-2.6/login-design.svg",
+      "sha256": "17667b319ce27313eac563b51631d04d2c72e6e275c728588894bcf45cc22c77"
+    }
+  ]
+}

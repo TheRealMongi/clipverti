@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "approved Clipverti preview app account only",
+  "uiConfirmedDeletionIntents": 1,
+  "sessionAfterDeletion": 401,
+  "completionEndpointStatus": 200,
+  "completionState": "complete",
+  "ownerRowsRemoved": true,
+  "confirmationPreservedExactly": true,
+  "ownerObjectsRemoved": 3,
+  "controlObjectPreservedThenCleaned": true,
+  "googleOrCloudflareAccountsDeleted": false,
+  "productionAccountsDeleted": 0,
+  "realMediaUploaded": false
+}

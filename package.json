@@ -1,0 +1,28 @@
+{
+  "name": "clipverti",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24.19.0 <25",
+    "pnpm": ">=12.23.0 <13"
+  },
+  "scripts": {
+    "lint": "biome lint . --error-on-warnings",
+    "format": "biome format . --write",
+    "format:check": "biome format .",
+    "typecheck": "pnpm -r --include-workspace-root run typecheck:package",
+    "typecheck:package": "tsc --noEmit --project tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.4",
+    "vitest": "5.0.4"
+  }
+}

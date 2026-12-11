@@ -1,0 +1,20 @@
+{
+  "existingFilesSnapshotSaved": true,
+  "overwriteExisting": false,
+  "installedCli": "4.24.1",
+  "formRegistry": "https://ui.shadcn.com/r/styles/new-york-v4/form.json",
+  "reason": "Named form entry has no files; explicit official Tailwind4/Radix Form required by task",
+  "extraTransitiveUi": [
+    "toggle"
+  ],
+  "expectedNewDependencies": [
+    "vaul",
+    "react-resizable-panels",
+    "sonner",
+    "next-themes",
+    "embla-carousel-react",
+    "react-hook-form",
+    "@hookform/resolvers"
+  ],
+  "versionPolicy": "workspace saveExact and lockfile; preserve current application dependency versions"
+}

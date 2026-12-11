@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "simulatedPlatformOnly": true,
+  "realOsInstallation": false,
+  "variants": [
+    {
+      "name": "desktop",
+      "theme": "light",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": true,
+      "updateDismissed": true,
+      "installedSignal": true
+    },
+    {
+      "name": "iphone",
+      "theme": "light",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": false,
+      "updateDismissed": true,
+      "installedSignal": true
+    },
+    {
+      "name": "android",
+      "theme": "light",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": true,
+      "updateDismissed": true,
+      "installedSignal": true
+    },
+    {
+      "name": "desktop",
+      "theme": "dark",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": true,
+      "updateDismissed": true,
+      "installedSignal": true
+    },
+    {
+      "name": "iphone",
+      "theme": "dark",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": false,
+      "updateDismissed": true,
+      "installedSignal": true
+    },
+    {
+      "name": "android",
+      "theme": "dark",
+      "passed": true,
+      "focusTrap": true,
+      "escapeReturn": true,
+      "largeTargets": true,
+      "nativeStates": true,
+      "updateDismissed": true,
+      "installedSignal": true
+    }
+  ]
+}

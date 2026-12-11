@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "stage": "render_history_inventory",
+  "rootPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/rendering",
+  "scope": "Successful local native receipts in this directory only. Fresh receipt observations are counted separately even when video hashes match. Reuse retains original encoding metrics and only its explicit verification time is added. Not a provider invoice, new media integrity/decode check or complete failed-work cost ledger.",
+  "sourceCount": 9,
+  "receiptCount": 177,
+  "indexCount": 47,
+  "encodeObservations": 128,
+  "reuseObservations": 49,
+  "recordedEncodeSeconds": 8017.6579993899795,
+  "recordedEncodeCpuSeconds": 19413.564392,
+  "recordedReuseVerificationSeconds": 385.49833634000015,
+  "independentlyIndexedReceipts": 157,
+  "mediaPresentCount": 177,
+  "recordedBilledUSDFieldMeaning": "Local worker outputs contain 0; these values are not evidence of hosted charges or electricity costs.",
+  "unmeasured": "Failed/interrupted encodes without receipts, ordinary cache-hit verification, source frame planning, compositing outside this store and other unrecorded work remain unmeasured.",
+  "sources": [
+    {
+      "inputId": "ADDED-06",
+      "receiptCount": 17,
+      "encodeObservations": 17,
+      "reuseObservations": 0,
+      "uniqueEncodedMediaHashes": 14,
+      "recordedEncodeSeconds": 1045.514849678002,
+      "recordedEncodeCpuSeconds": 2753.462026,
+      "recordedReuseVerificationSeconds": 0,
+      "independentlyIndexedReceipts": 17
+    },
+    {
+      "inputId": "ADDED-10",
+      "receiptCount": 10,
+      "encodeObservations": 10,
+      "reuseObservations": 0,
+      "uniqueEncodedMediaHashes": 7,
+      "recordedEncodeSeconds": 369.44959839900184,
+      "recordedEncodeCpuSeconds": 883.600606,
+      "recordedReuseVerificationSeconds": 0,
+      "independentlyIndexedReceipts": 10
+    },
+    {
+      "inputId": "LOCAL-04",
+      "receiptCount": 55,
+      "encodeObservations": 35,
+      "reuseObservations": 20,
+      "uniqueEncodedMediaHashes": 15,
+      "recordedEncodeSeconds": 2292.7774847880173,
+      "recordedEncodeCpuSeconds": 5396.178053,
+      "recordedReuseVerificationSeconds": 151.12529419600003,
+      "independentlyIndexedReceipts": 45
+    },
+    {
+      "inputId": "LOCAL-05",
+      "receiptCount": 5,
+      "encodeObservations": 3,
+      "reuseObservations": 2,
+      "uniqueEncodedMediaHashes": 2,
+      "recordedEncodeSeconds": 193.63743378799336,
+      "recordedEncodeCpuSeconds": 451.29972399999997,
+      "recordedReuseVerificationSeconds": 12.081183322999976,
+      "independentlyIndexedReceipts": 4
+    },
+    {
+      "inputId": "LOCAL-07",
+      "receiptCount": 20,
+      "encodeObservations": 12,
+      "reuseObservations": 8,
+      "uniqueEncodedMediaHashes": 8,
+      "recordedEncodeSeconds": 792.2693218839813,
+      "recordedEncodeCpuSeconds": 1895.630508,
+      "recordedReuseVerificationSeconds": 54.71880450399994,
+      "independentlyIndexedReceipts": 16
+    },
+    {
+      "inputId": "LOCAL-08",
+      "receiptCount": 27,
+      "encodeObservations": 18,
+      "reuseObservations": 9,
+      "uniqueEncodedMediaHashes": 9,
+      "recordedEncodeSeconds": 1228.4209537240095,
+      "recordedEncodeCpuSeconds": 2976.594545,
+      "recordedReuseVerificationSeconds": 92.33560791400004,
+      "independentlyIndexedReceipts": 27
+    },
+    {
+      "inputId": "LOCAL-09",
+      "receiptCount": 28,
+      "encodeObservations": 18,
+      "reuseObservations": 10,
+      "uniqueEncodedMediaHashes": 13,
+      "recordedEncodeSeconds": 1118.4557409939953,
+      "recordedEncodeCpuSeconds": 2713.967317,
+      "recordedReuseVerificationSeconds": 75.23744640300016,
+      "independentlyIndexedReceipts": 23
+    },
+    {
+      "inputId": "LOCAL-10",
+      "receiptCount": 8,
+      "encodeObservations": 8,
+      "reuseObservations": 0,
+      "uniqueEncodedMediaHashes": 7,
+      "recordedEncodeSeconds": 561.6962733429973,
+      "recordedEncodeCpuSeconds": 1260.9572269999999,
+      "recordedReuseVerificationSeconds": 0,
+      "independentlyIndexedReceipts": 8
+    },
+    {
+      "inputId": "LOCAL-11",
+      "receiptCount": 7,
+      "encodeObservations": 7,
+      "reuseObservations": 0,
+      "uniqueEncodedMediaHashes": 7,
+      "recordedEncodeSeconds": 415.4363427919816,
+      "recordedEncodeCpuSeconds": 1081.8743860000002,
+      "recordedReuseVerificationSeconds": 0,
+      "independentlyIndexedReceipts": 7
+    }
+  ],
+  "evidencePath": "prototype/outputs/costs/render-history-inventory.json",
+  "evidenceSha256": "8670d4db6178ba315a7efbf5dda450e036fc857a52ad86a0a4c3994954f9aa00",
+  "uniqueEncodedMediaHashes": 82,
+  "separateEncodesWithRepeatedOutputHashes": 46
+}

@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-10T13:31:14.931393+00:00",
+  "origin": "https://app.clipverti.com",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/health",
+      "apiNoStore": true
+    },
+    {
+      "name": "login",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/login",
+      "apiNoStore": null
+    },
+    {
+      "name": "root redirects to login",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/login",
+      "apiNoStore": null
+    },
+    {
+      "name": "unauthenticated session",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/session",
+      "apiNoStore": true
+    },
+    {
+      "name": "random cookie rejected against live D1",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/session",
+      "apiNoStore": true
+    },
+    {
+      "name": "method rejection",
+      "status": 405,
+      "expected": 405,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/verify",
+      "apiNoStore": true
+    },
+    {
+      "name": "missing origin rejection",
+      "status": 403,
+      "expected": 403,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/request",
+      "apiNoStore": true
+    },
+    {
+      "name": "foreign origin rejection",
+      "status": 403,
+      "expected": 403,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/request",
+      "apiNoStore": true
+    },
+    {
+      "name": "invalid email rejection",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/request",
+      "apiNoStore": true
+    },
+    {
+      "name": "unknown challenge rejected against live D1",
+      "status": 400,
+      "expected": 400,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/verify",
+      "apiNoStore": true
+    },
+    {
+      "name": "unauthenticated logout safe",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "finalUrl": "https://app.clipverti.com/api/auth/logout",
+      "apiNoStore": true
+    }
+  ],
+  "emailsSent": 0,
+  "automaticRetries": 0,
+  "tlsValidation": "default verified HTTPS",
+  "passed": true
+}

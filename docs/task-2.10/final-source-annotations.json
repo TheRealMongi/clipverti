@@ -1,0 +1,24 @@
+{
+  "commentOnlyHeaders": [
+    "apps/web/src/components/ui/scroll-area.tsx",
+    "apps/web/src/components/ui/table.tsx",
+    "apps/web/src/components/ui/sonner.tsx",
+    "apps/web/src/components/ui/resizable.tsx",
+    "apps/web/src/components/ui/skeleton.tsx",
+    "apps/web/src/components/ui/toggle-group.tsx",
+    "apps/web/src/components/ui/form.tsx",
+    "apps/web/src/components/ui/progress.tsx",
+    "apps/web/src/components/ui/dropdown-menu.tsx",
+    "apps/web/src/components/ui/separator.tsx",
+    "apps/web/src/components/ui/radio-group.tsx",
+    "apps/web/src/components/ui/avatar.tsx",
+    "apps/web/src/components/ui/toggle.tsx",
+    "apps/web/src/components/ui/tooltip.tsx"
+  ],
+  "tokenEquivalentStyleAnnotations": [
+    "Slider bg-white becomes bg-primary-foreground (both themes #fff)",
+    "Tooltip arrow radius2px becomes --radius-tooltip-arrow0.125rem"
+  ],
+  "runtimeLogicChanged": false,
+  "note": "Final registry provenance/type/style annotations; no change to tested controls or app integration."
+}

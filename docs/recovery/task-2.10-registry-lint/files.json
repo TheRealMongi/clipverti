@@ -1,0 +1,114 @@
+{
+  "files": [
+    {
+      "path": "apps/web/src/components/ui/scroll-area.tsx",
+      "originalSha256": "ffa874c327363b4316371c4f2949406e32e927defa84a7eed91a7ec4daa5c0cb",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/scroll-area.tsx",
+      "replacementSha256": "4f80a59fff4226de61b412f10deb7d4b28bb28aea6879be22a8c6ea052cb2051"
+    },
+    {
+      "path": "apps/web/src/components/ui/slider.tsx",
+      "originalSha256": "95fc6c878eba90f6ba714a9a50aa463850ae264237c3073d1d7afed073abd9b2",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/slider.tsx",
+      "replacementSha256": "1d8f9491d18870f7edec95e5be5dce6a4ad42724ddb191f6f17ee8a8edfbe626"
+    },
+    {
+      "path": "apps/web/src/components/ui/table.tsx",
+      "originalSha256": "77239066498ff81075f50b076cf1256ea2683cbe1847b2af2fb851b206c10f61",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/table.tsx",
+      "replacementSha256": "b7fd87e9a8e62d834d9c465581fb37970f6e5e3738bdd2c570c4482d6c028630"
+    },
+    {
+      "path": "apps/web/src/components/ui/switch.tsx",
+      "originalSha256": "3cacdbeb3abb3efa673ecd2a05b81014b2e784d952222dab2cb3e40ec732d3cb",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/switch.tsx",
+      "replacementSha256": "e138457ac6419bb7a33c7fd6a80c774cc33ce06b1e99d29787b4306dee10a4da"
+    },
+    {
+      "path": "apps/web/src/components/ui/dialog.tsx",
+      "originalSha256": "2a0741e79291be241943d1d3a5ee3dde53eb4a7e93b7a1e569c34110fd1af0fd",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/dialog.tsx",
+      "replacementSha256": "1139e4e3948872d78cbc4505a2d6d7c80d923249e8b0b7d972e2e5a3daac0a50"
+    },
+    {
+      "path": "apps/web/src/components/ui/toggle-group.tsx",
+      "originalSha256": "a1274b3e65d318ae19f810fa25c0c47fbdb643c1ef3e7e01a515d780f19347ab",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/toggle-group.tsx",
+      "replacementSha256": "0e2f7b9fb6a8bfa6edc663d000fe31979d438e8fab51e745b5c56ee5e10abd57"
+    },
+    {
+      "path": "apps/web/src/components/ui/progress.tsx",
+      "originalSha256": "54a407f497e714f769e804ef6a0f2d40783d6953eefd759cc0a7743803d7cf08",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/progress.tsx",
+      "replacementSha256": "2a98565d4db0a57e64e84b8460f926f24569e29b5e5cd9a4e466c64daccf195e"
+    },
+    {
+      "path": "apps/web/src/components/ui/drawer.tsx",
+      "originalSha256": "0a7936d44a6ebfa68d59e147f64597571f7adf8f6da307da60dcbc789cd63436",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/drawer.tsx",
+      "replacementSha256": "fb62b2cbfb23a8a5fa06c7c714ddbdfe83b8479cf2990506d0aeef8fd2e06e17"
+    },
+    {
+      "path": "apps/web/src/components/ui/badge.tsx",
+      "originalSha256": "5407136a15bb72f73864621ca8e82b00f80cd36bb66a9ff813949873f1f588ce",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/badge.tsx",
+      "replacementSha256": "9e228dbc320d3bd9c8347bd9c9d631d90fd9fe46ae3cafb6391b0e059e71676a"
+    },
+    {
+      "path": "apps/web/src/components/ui/dropdown-menu.tsx",
+      "originalSha256": "10edcc24981da5c465e4a152aea37bb14c64bc79f845bcc9264afa8e7c4fcc4d",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/dropdown-menu.tsx",
+      "replacementSha256": "41dc24d6e6dc03388518ca42bf9334296837719adf2c169964d78c7d16fca760"
+    },
+    {
+      "path": "apps/web/src/components/ui/carousel.tsx",
+      "originalSha256": "818d038720e7bcee868b30a63834a8b352ed1f2bc32a401678a9843fe3e73712",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/carousel.tsx",
+      "replacementSha256": "e58a409b07ec8a5ef251bc0f006d396bd01377d85de11b6b5718258c3649f4d0"
+    },
+    {
+      "path": "apps/web/src/components/ui/checkbox.tsx",
+      "originalSha256": "f0776a353454d05419084c420f7dda113c14036d2319bc00c76aa475b7edf185",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/checkbox.tsx",
+      "replacementSha256": "23e0bf7084fed1f3df526583f58338b608bfda14b38b14ccd421074cb88df07d"
+    },
+    {
+      "path": "apps/web/src/components/ui/separator.tsx",
+      "originalSha256": "703d48f0e86396fc467ac8ec4635b7b8b0443e8bcbae47c4dcf07a2a35e993c9",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/separator.tsx",
+      "replacementSha256": "52ac2714dd1e5c3c2b02572595af047c1d0ae6179352f1586b54ed1d1dbd7ec0"
+    },
+    {
+      "path": "apps/web/src/components/ui/radio-group.tsx",
+      "originalSha256": "9507e82e23f52a1b7c3129bc30c58e9ac006e9760d5c1aff35e49e01b1d43b77",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/radio-group.tsx",
+      "replacementSha256": "cc738203362b7811163060a900035b6fff69b4f9ffe9d7766306a83e081eb4a4"
+    },
+    {
+      "path": "apps/web/src/components/ui/avatar.tsx",
+      "originalSha256": "93dbd741a397d6daeedd9ee8226afb8abb8cc06d68759e88f526ef2808009759",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/avatar.tsx",
+      "replacementSha256": "d3fd5d5ed257cca5f0bfe887a30cd66c934c59f220a1f5621e3292835ac98bfe"
+    },
+    {
+      "path": "apps/web/src/components/ui/sheet.tsx",
+      "originalSha256": "197a5a387e9c12ffcff9ab6289c09bcb0ba7ce6a2b73c015e827d9e0214976a6",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/sheet.tsx",
+      "replacementSha256": "400e7fb38a9172c472cd243e7a3cc3e5b46a6a04192deecd0301675aba349eb0"
+    },
+    {
+      "path": "apps/web/src/components/ui/toggle.tsx",
+      "originalSha256": "289617b19a9b1dc646a464df280d15deaf6362939a9620c07c89bc7aa9d2490c",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/toggle.tsx",
+      "replacementSha256": "753cddee2cb1b10ba50b3f5d8d990bc8d0a01b4456bad7be0820d1824ddd1924"
+    },
+    {
+      "path": "apps/web/src/components/ui/tooltip.tsx",
+      "originalSha256": "8d7d766aed14cabdb7cf9a38e069c8d4e4487b36a702251f8ed5d5ec8f92231b",
+      "snapshot": "docs/recovery/task-2.10-registry-lint/snapshots/tooltip.tsx",
+      "replacementSha256": "06ffe3eab54d2069a69860ba8e740ddcc54e905f374e66b66e1aff0d0c2d0c03"
+    }
+  ],
+  "applied": true,
+  "ownerApproved": true
+}

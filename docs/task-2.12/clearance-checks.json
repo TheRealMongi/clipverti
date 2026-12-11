@@ -1,0 +1,336 @@
+{
+  "passed": true,
+  "physicalKeyboardOrNotchClaim": false,
+  "variants": [
+    {
+      "name": "phone",
+      "theme": "light",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 390,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 760,
+          "right": 390,
+          "bottom": 844,
+          "height": 84
+        },
+        "tab": {
+          "x": 12,
+          "y": 767,
+          "right": 100.5,
+          "bottom": 824,
+          "height": 57
+        },
+        "actions": {
+          "x": 16,
+          "y": 620,
+          "right": 374,
+          "bottom": 752,
+          "height": 132
+        },
+        "heading": {
+          "x": 16,
+          "y": 108,
+          "right": 374,
+          "bottom": 190.390625,
+          "height": 82.390625
+        },
+        "scrollWidth": 390,
+        "width": 390,
+        "height": 844
+      },
+      "end": {
+        "last": 588.390625,
+        "actions": 620
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    },
+    {
+      "name": "narrow",
+      "theme": "light",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 320,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 656,
+          "right": 320,
+          "bottom": 740,
+          "height": 84
+        },
+        "tab": {
+          "x": 12,
+          "y": 663,
+          "right": 83,
+          "bottom": 720,
+          "height": 57
+        },
+        "actions": {
+          "x": 16,
+          "y": 444,
+          "right": 304,
+          "bottom": 648,
+          "height": 204
+        },
+        "heading": {
+          "x": 16,
+          "y": 108,
+          "right": 304,
+          "bottom": 190.390625,
+          "height": 82.390625
+        },
+        "scrollWidth": 320,
+        "width": 320,
+        "height": 740
+      },
+      "end": {
+        "last": 412.390625,
+        "actions": 444
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    },
+    {
+      "name": "landscape",
+      "theme": "light",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 844,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 306,
+          "right": 844,
+          "bottom": 390,
+          "height": 84
+        },
+        "tab": {
+          "x": 44,
+          "y": 313,
+          "right": 230,
+          "bottom": 370,
+          "height": 57
+        },
+        "actions": {
+          "x": 44,
+          "y": 202,
+          "right": 800,
+          "bottom": 298,
+          "height": 96
+        },
+        "heading": {
+          "x": 44,
+          "y": 108,
+          "right": 800,
+          "bottom": 169.390625,
+          "height": 61.390625
+        },
+        "scrollWidth": 844,
+        "width": 844,
+        "height": 390
+      },
+      "end": {
+        "last": 170.390625,
+        "actions": 202
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    },
+    {
+      "name": "phone",
+      "theme": "dark",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 390,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 760,
+          "right": 390,
+          "bottom": 844,
+          "height": 84
+        },
+        "tab": {
+          "x": 12,
+          "y": 767,
+          "right": 100.5,
+          "bottom": 824,
+          "height": 57
+        },
+        "actions": {
+          "x": 16,
+          "y": 620,
+          "right": 374,
+          "bottom": 752,
+          "height": 132
+        },
+        "heading": {
+          "x": 16,
+          "y": 108,
+          "right": 374,
+          "bottom": 190.390625,
+          "height": 82.390625
+        },
+        "scrollWidth": 390,
+        "width": 390,
+        "height": 844
+      },
+      "end": {
+        "last": 588.390625,
+        "actions": 620
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    },
+    {
+      "name": "narrow",
+      "theme": "dark",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 320,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 656,
+          "right": 320,
+          "bottom": 740,
+          "height": 84
+        },
+        "tab": {
+          "x": 12,
+          "y": 663,
+          "right": 83,
+          "bottom": 720,
+          "height": 57
+        },
+        "actions": {
+          "x": 16,
+          "y": 444,
+          "right": 304,
+          "bottom": 648,
+          "height": 204
+        },
+        "heading": {
+          "x": 16,
+          "y": 108,
+          "right": 304,
+          "bottom": 190.390625,
+          "height": 82.390625
+        },
+        "scrollWidth": 320,
+        "width": 320,
+        "height": 740
+      },
+      "end": {
+        "last": 412.390625,
+        "actions": 444
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    },
+    {
+      "name": "landscape",
+      "theme": "dark",
+      "passed": true,
+      "safe": {
+        "header": {
+          "x": 0,
+          "y": 24,
+          "right": 844,
+          "bottom": 80,
+          "height": 56
+        },
+        "tabs": {
+          "x": 0,
+          "y": 306,
+          "right": 844,
+          "bottom": 390,
+          "height": 84
+        },
+        "tab": {
+          "x": 44,
+          "y": 313,
+          "right": 230,
+          "bottom": 370,
+          "height": 57
+        },
+        "actions": {
+          "x": 44,
+          "y": 202,
+          "right": 800,
+          "bottom": 298,
+          "height": 96
+        },
+        "heading": {
+          "x": 44,
+          "y": 108,
+          "right": 800,
+          "bottom": 169.390625,
+          "height": 61.390625
+        },
+        "scrollWidth": 844,
+        "width": 844,
+        "height": 390
+      },
+      "end": {
+        "last": 170.390625,
+        "actions": 202
+      },
+      "tallActions": true,
+      "keyboardSimulation": true,
+      "blurRestore": true,
+      "zoomIgnored": true,
+      "optionalActions": true,
+      "destinations": 3
+    }
+  ]
+}

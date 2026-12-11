@@ -1,0 +1,22 @@
+{
+  "failedCheck": "Focus escaped Drawer example",
+  "viewport": 1440,
+  "theme": "light",
+  "focusedElement": {
+    "tag": "BUTTON",
+    "text": "Open sheet"
+  },
+  "drawerState": "open",
+  "drawerFocusInside": false,
+  "drawerControls": [
+    "drawer-field",
+    "Close drawer"
+  ],
+  "installedVaulVersion": "1.1.2",
+  "installedVaulAutoFocusDefault": false,
+  "sourceInspection": "apps/web/node_modules/vaul/dist/index.mjs Root autoFocus=false and Content prevents onOpenAutoFocus when false",
+  "testsPassed": 135,
+  "lintFormatTypesPassed": true,
+  "browserVariantsCompleted": 0,
+  "standardDialogAndAlertDialogFocusChecksPassedBeforeFailure": true
+}

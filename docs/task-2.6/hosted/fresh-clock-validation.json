@@ -1,0 +1,30 @@
+{
+  "workspaceChecksPassed": true,
+  "testsPassed": 87,
+  "delayedExchangeRegressionPassed": true,
+  "realSignedTokenClockRegressionPassed": true,
+  "fixedClaimNameDiagnosticTestsPassed": true,
+  "securityChecksRelaxed": false,
+  "allowedPreviewRetries": 1,
+  "previewRetriesUsed": 1,
+  "productionChanged": false,
+  "buildPassed": true,
+  "temporaryClaimColumnAdded": true,
+  "previewVersionId": "07edd0c8-7384-4814-851b-f9ea5041d04d",
+  "startupMs": 349,
+  "previewRetryReserved": true,
+  "livePreviewPassed": true,
+  "sessionStatus": 200,
+  "linkedStatus": true,
+  "sessionAfterLogout": 401,
+  "googleStatusAfterLogout": 401,
+  "successfulStages": [
+    "state",
+    "verifier",
+    "token_exchange",
+    "token_schema",
+    "identity_verification",
+    "identity_persistence",
+    "session_confirmation"
+  ]
+}

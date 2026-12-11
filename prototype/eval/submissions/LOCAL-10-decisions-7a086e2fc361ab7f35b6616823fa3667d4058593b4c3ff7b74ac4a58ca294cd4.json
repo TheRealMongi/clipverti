@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-10",
+  "reviewer": "owner",
+  "blindPicksSha256": "e4378e2337b9448d3e3b6a58d436137c00decc36b85747a41119de0429c6109a",
+  "selectionSha256": "1e97fe07bdaab438e1c9576b6995732c9feb666a2c99e83e66b1a349b406eca2",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-05T22:12:42.175Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 03:11. Here we see Zwo’s reason and motivation for writing: “I write for real people.”"
+    },
+    {
+      "rank": 2,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised 11:18–12:20 version. The host talks about the deep-seated loneliness found in a city that is seemingly buzzing with life."
+    },
+    {
+      "rank": 3,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised version beginning at 14:00. Mandisa talks about auditioning for a lesser part, but her audition was so good that Zwo asked her to play the lead."
+    },
+    {
+      "rank": 4,
+      "keep": false,
+      "reason": "Doesn't present a coherent thought and digresses a bit from the subject of the discussion."
+    },
+    {
+      "rank": 5,
+      "keep": false,
+      "reason": "Not cleanly cut, and there are no clear cut points for me to even offer guidance."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 28:00. Zwo discusses how he and his Director of Photography use lighting and framing as part of their storytelling and to engage the audience instead of spoon-feeding them, which could be seen as patronising the audience."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 29:20. The host notes how the audience is introduced to the storytelling style of the film from the very first scene."
+    },
+    {
+      "rank": 8,
+      "keep": true,
+      "reason": "Keep, but it would have been great to see a vertical single shot of the speaker instead of the wide two-shot on a blurred background."
+    },
+    {
+      "rank": 9,
+      "keep": false,
+      "reason": "Remove the original; keep only the extended version ending at 10:02. Zwo talks about drawing from his personal lived experiences when writing his characters and stories."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Remove the original; keep only the revised version beginning at 28:45. From the very first shot and scene, audiences are not spoon-fed, and it is plot twist after plot twist from then on."
+    }
+  ]
+}

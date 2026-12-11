@@ -1,0 +1,56 @@
+{
+  "status": "domain_only_migration_verified_complete",
+  "scope": "domain_registration_and_apex_dns_only",
+  "domain": "clipverti.com",
+  "sourceAccountId": "d56cccf2b181b6c1d811625edee7f83f",
+  "sourceZoneId": "d764ee8204501051b093a9789d2eb368",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationZonePlan": "Free",
+  "dnsRecordsToPreserve": [
+    {
+      "type": "TXT",
+      "name": "clipverti.com",
+      "content": "\"google-site-verification=B8Cp6pK5tj87TzPzYMhXKfkgh5ZFFx6ZT182aKAM-yo\"",
+      "ttl": 3600,
+      "proxied": false
+    }
+  ],
+  "excludedManagedHost": "vertistudio.clipverti.com",
+  "sourceResourcesToLeaveUntouched": [
+    "verti-studio",
+    "verti-studio-releases",
+    "PUBLISH_TOKEN"
+  ],
+  "dnssecStatusObserved": "disabled",
+  "sourceRegistrationStatusObserved": "Pending Account Move Out",
+  "sourceExpirationObserved": "2027-10-13",
+  "sourceMoveRequestSubmitted": true,
+  "destinationPrepared": true,
+  "destinationBrowserAccess": "verified_as_sandiledlmn",
+  "noNewPaidPlanAuthorized": true,
+  "noDeleteAuthorized": true,
+  "destinationZoneStatusObserved": "Your domain is now protected by Cloudflare",
+  "destinationAssignedNameservers": [
+    "cora.ns.cloudflare.com",
+    "kanye.ns.cloudflare.com"
+  ],
+  "destinationDnsRecordCountObserved": 1,
+  "destinationTxtTtlSecondsObserved": 3600,
+  "destinationTxtVerifiedAgainstSource": true,
+  "sourceStillActiveVerified": true,
+  "sourceBrowserSignInRequired": false,
+  "sourceBrowserVerifiedAs": "oligasibanda@gmail.com",
+  "destinationIdEnteredTwice": true,
+  "sourceAcknowledgementsChecked": true,
+  "destinationAcceptanceCompleted": true,
+  "destinationBrowserSignInRequired": false,
+  "destinationBrowserVerifiedAs": "sandiledlmn@gmail.com",
+  "destinationIncomingMoveObserved": true,
+  "destinationRegistrationStatusObserved": "Active",
+  "destinationRegistrationExpiryObserved": "2027-10-13",
+  "destinationZoneId": "6f996bb3f5775d1390e28abbd18b73c7",
+  "registryNameserversVerified": true,
+  "destinationAuthoritativeTxtVerified": true,
+  "recursiveDnsPropagationComplete": true
+}

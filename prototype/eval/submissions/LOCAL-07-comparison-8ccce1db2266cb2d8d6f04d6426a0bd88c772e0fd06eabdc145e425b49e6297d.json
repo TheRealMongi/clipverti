@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-11-02T20:35:03.914Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-07-blind-b21266e075efbd0382c4fba9779e2d0a2680d9add7cff23007e6e5be5bfd07bf.json",
+    "sha256": "db0b87d528e4223f9b607737923de4bcc72ec45565b2d3f121dc200aec6463c1"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-07-sectioned-b7de3b6f773f4be276e7705f6fab070d83df2a2a7ab7c1acd57892af1fad710f/result.json",
+    "sha256": "2690d8200f7be50170594ee53d75c4d56d6c25f3e174895817fc9e5262e96379"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-07-decisions-58411c64ec8fb8ce7424b1391c3c24ff47b92dd636a6f43e56819dbfe0aa95f4.json",
+    "sha256": "d7e7f838b1c0874da8458cf9e09310f09dc4b1c5ae9512b22ce23cc7d329cc67"
+  },
+  "assessmentScope": "Four finished original renders and six source passages; source-content approval does not resolve technical boundary flags.",
+  "technicalStatus": {
+    "renderedOriginalClips": 4,
+    "renderedKeepCount": 3,
+    "renderedRemoveCount": 1,
+    "unresolvedBoundaryProposals": 6,
+    "completeRenderedSource": false
+  },
+  "requestedOwnerAmendments": [
+    {
+      "rank": 6,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Keep, but cut at 11:34.",
+      "requestedSourceRanges": [
+        {
+          "start": 666.224,
+          "end": 694
+        }
+      ],
+      "nominalDurationSeconds": 27.776,
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-02T20:14:20.154778+00:00"
+    },
+    {
+      "rank": 7,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It's her filmmaking origin story, and I like it. Keep only the trimmed version ending at 12:56.",
+      "requestedSourceRanges": [
+        {
+          "start": 708.461,
+          "end": 776
+        }
+      ],
+      "nominalDurationSeconds": 67.539,
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-02T20:19:19.503540+00:00"
+    },
+    {
+      "rank": 8,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It shows that she really was called to be a filmmaker, leaving a nine-year finance career to start from scratch and climb the ladder in the creative space.",
+      "requestedSourceRanges": [
+        {
+          "start": 891.447,
+          "end": 981
+        }
+      ],
+      "nominalDurationSeconds": 89.553,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-02T20:28:38.124225+00:00"
+    },
+    {
+      "rank": 10,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It is the full reasoning behind the relationship between African mythology and the concept of Ubuntu.",
+      "requestedSourceRanges": [
+        {
+          "start": 1893,
+          "end": 1967
+        }
+      ],
+      "nominalDurationSeconds": 74,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-02T20:35:03.914Z"
+    }
+  ],
+  "improvementNotes": [
+    {
+      "rank": 3,
+      "suggestion": "Consider extending to include the full story about working with the animals.",
+      "originalVersionAccepted": true,
+      "requestedEnd": null,
+      "status": "suggestion_no_edit_applied"
+    }
+  ],
+  "result": {
+    "inputId": "LOCAL-07",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 4,
+    "candidates": 10,
+    "keepRate": 0.4,
+    "meetsProposedKeepTarget": false,
+    "independentTopFiveMatched": 1,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": [
+      {
+        "appRank": 3,
+        "editorRank": 5
+      }
+    ]
+  },
+  "taskComplete": false
+}

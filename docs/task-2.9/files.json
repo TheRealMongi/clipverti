@@ -1,0 +1,27 @@
+{
+  "files": [
+    "apps/web/src/app/globals.css",
+    "apps/web/src/app/tokens.css",
+    "docs/browser-tool-preference.md",
+    "docs/task-2.9/1440-dark.png",
+    "docs/task-2.9/1440-light.png",
+    "docs/task-2.9/390-dark.png",
+    "docs/task-2.9/390-light.png",
+    "docs/task-2.9/browser-check.py",
+    "docs/task-2.9/browser-checks.json",
+    "docs/task-2.9/compiled.css",
+    "docs/task-2.9/completion-review.md",
+    "docs/task-2.9/contrast-checks.json",
+    "docs/task-2.9/css-build-check.json",
+    "docs/task-2.9/files.json",
+    "docs/task-2.9/font-build-check.json",
+    "docs/task-2.9/playwright-check.cjs",
+    "docs/task-2.9/token-preview.html",
+    "docs/task-2.9/verification.json",
+    "docs/task-2.9/verify-tokens.py",
+    "docs/task-2.9/visual-direction-approval.json",
+    "prototype/eval/working-plan.md",
+    "tasks/living_log.md"
+  ],
+  "privateDiagnosticsExcluded": true
+}

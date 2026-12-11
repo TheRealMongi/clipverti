@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-08",
+  "reviewer": "owner",
+  "blindPicksSha256": "580b3fd28d2ff9b5a3f363cd5a836bbeb0d95a24666414b1262555bbf8f3753d",
+  "selectionSha256": "de9ce9e55b6cd89b819b8c349fe96a53dc333651079c5381f6bb87f03fdc81e7",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-04T23:02:47.989Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": false,
+      "reason": "The content is good but it cuts abruptly, so remove, reluctantly."
+    },
+    {
+      "rank": 2,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 3,
+      "keep": true,
+      "reason": "Cleanly cut and succinct."
+    },
+    {
+      "rank": 4,
+      "keep": false,
+      "reason": "It's cleanly cut, but I don't find value in just an introduction alone, especially one this unremarkable."
+    },
+    {
+      "rank": 5,
+      "keep": true,
+      "reason": "Loved the many shot changes; this would have to be optional in the full app."
+    },
+    {
+      "rank": 6,
+      "keep": true,
+      "reason": "Cut for content and cut well."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "I want to say keep, but it cuts just a few milliseconds too soon, so remove."
+    },
+    {
+      "rank": 8,
+      "keep": true,
+      "reason": "I loved it because it describes in more and somewhat complete detail the concept of an adult colouring book."
+    },
+    {
+      "rank": 9,
+      "keep": false,
+      "reason": "Great content subject, but an abrupt cut, so remove."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "She sounds like she was cut before she could finish her point."
+    }
+  ]
+}

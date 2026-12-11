@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "source": "modal billing report --start 2026-11-22 --end 2026-11-23 --resolution h --json",
+  "scope": "Reported usage cost; no per-call split or credit allocation supplied",
+  "rows": [
+    {"Object ID":"ap-5Pn0ANGO5lk9ggrvXDdrxn","Description":"clipverti-cost-render-trial","Environment":"main","Interval Start":"2026-11-22T20:00:00","Cost":"0.00512384"},
+    {"Object ID":"ap-hBizaJwtiLqxaV4B9cOusw","Description":"clipverti-cost-render-trial","Environment":"main","Interval Start":"2026-11-22T20:00:00","Cost":"0.00682896"}
+  ],
+  "totalReportedUSD": "0.01195280",
+  "approvedCeilingUSD": "1.00"
+}

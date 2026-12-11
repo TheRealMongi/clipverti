@@ -1,0 +1,28 @@
+{
+  "inputId": "ADDED-06",
+  "planPath": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-96767e89deb4870f74ff9bbb604b774ad5e39ee59ee88f72f211936f916f78e7/plan.json",
+  "transcriptSha256": "d8cb967e4dad9f243fd283d6000b62e1985138e94bdc8350c9363887bd42720b",
+  "oldWindow": {
+    "start": 0,
+    "end": 300
+  },
+  "proposedWindow": {
+    "start": 0,
+    "end": 300.083
+  },
+  "endExtensionSeconds": 0.08300000000002683,
+  "reason": "The supplied transcript includes full intersecting words; its final included word crosses the nominal window end. Proposals repeatedly used that full-word endpoint.",
+  "submitted": true,
+  "approved": true,
+  "policy": "Explicit new section-window revision; retain both failed original responses. Submit a new checksum-bound request and allow only its ordinary bounded correction. Do not clamp candidates, reuse a response under another request hash, or relax duration/source/cut checks.",
+  "preparationVerified": true,
+  "preparedIndexPath": "prototype/outputs/selection/corpus-7fb90f4c07ab1b0e362671cbd5921c88359d90fe0c346d7b604166faec090aa8.json",
+  "liveRequestSubmitted": true,
+  "regressionTestsPassed": true,
+  "approvedAt": "2026-10-18T19:00:55.313Z",
+  "approvalText": "Approve the revised trial",
+  "firstTrialValidated": true,
+  "firstTrialAttempts": 1,
+  "firstTrialHttpStatus": 200,
+  "firstTrialResultPath": "prototype/outputs/selection/ADDED-06-sectioned-4fcb30e2484cf99f362c0f9dda6fe7123db1bc393fba297ff5f3d1d6d3b58eab/requests/ADDED-06-selection-b77d7d9ec63b2f22e36e8cd56939e0b1b57e5c297aae3be6e70cca6f4749b5a5/result.json"
+}

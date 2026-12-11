@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "path": "/login",
+      "saved": "dark",
+      "device": "light",
+      "dark": true,
+      "passed": true,
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 696,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 696,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "saved": "light",
+      "device": "dark",
+      "dark": false,
+      "passed": true,
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 180,
+          "dark": false,
+          "bodyBackground": "rgb(242, 242, 247)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 180,
+          "dark": false,
+          "bodyBackground": "rgb(242, 242, 247)"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "saved": null,
+      "device": "dark",
+      "dark": true,
+      "passed": true,
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 176,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 176,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/account",
+      "saved": "dark",
+      "device": "light",
+      "dark": true,
+      "passed": true,
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 180,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 180,
+          "dark": true,
+          "bodyBackground": "rgb(0, 0, 0)"
+        }
+      ]
+    }
+  ],
+  "localScriptDelayMs": 600,
+  "scope": "Native local Worker first paint; no account mutation/login/email/upload/provider request",
+  "buildSession": 98740
+}

@@ -1,0 +1,15 @@
+{
+  "attempts": 1,
+  "events": [
+    {"stage":"state","category":"ok"},
+    {"stage":"verifier","category":"ok"},
+    {"stage":"token_exchange","category":"ok"},
+    {"stage":"token_schema","category":"ok"},
+    {"stage":"identity_verification","category":"claims"},
+    {"stage":"callback","category":"failed"}
+  ],
+  "rawSensitiveDataSaved": false,
+  "syntheticClockReproduction": {"oldClockRejectedClaim":"iat","freshClockAccepted":true,"externalRequests":0},
+  "liveFailedClaimNameKnown": false,
+  "productionChanged": false
+}

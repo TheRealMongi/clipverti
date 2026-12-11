@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-11",
+  "reviewer": "owner",
+  "blindPicksSha256": "869a68c98f5f319cca5d1345dae35f013caf4eab4b7e24f5a91f48a9e4932033",
+  "selectionSha256": "5353b563a5aca03767175710d9f143c6fc78a27d432bc3eb60a379ab234ec76a",
+  "variant": "raw_model",
+  "submittedAt": "2026-11-06T17:57:57.980Z",
+  "decisions": [
+    {
+      "rank": 1,
+      "keep": false,
+      "reason": "Cut perfectly, but some shots have a weird visual/colour effect that makes the clip undesirable; reluctantly Remove."
+    },
+    {
+      "rank": 2,
+      "keep": false,
+      "reason": "The clip doesn't contain a complete idea to stand alone."
+    },
+    {
+      "rank": 3,
+      "keep": true,
+      "reason": "Although it does not begin at the very beginning of the vote, it begins with a vote count and ends with the player with the most votes being announced and called up for banishment."
+    },
+    {
+      "rank": 4,
+      "keep": false,
+      "reason": "The chocolate conversation has little substance or entertainment value, is brief, and is diluted when a new player enters and starts naming suspected traitors."
+    },
+    {
+      "rank": 5,
+      "keep": true,
+      "reason": "Cleanly cut and succinct. Describes and explains the mission from beginning to end."
+    },
+    {
+      "rank": 6,
+      "keep": false,
+      "reason": "Keep only the extended version starting at 22:30 when the spirit call rings, showing the entire task through Bash going down the lavatory to retrieve the amethyst bracelet; remove the original."
+    },
+    {
+      "rank": 7,
+      "keep": false,
+      "reason": "Needs entirely new timecodes to accurately capture the secret spicy homebrew hidden under the floorboards task in its entirety."
+    },
+    {
+      "rank": 8,
+      "keep": false,
+      "reason": "Begin at 30:40 to show the task from the beginning. Hannah hesitates to go for the shield, which Kenny then grabs; this becomes a major issue later. Keep the new version and remove the original."
+    },
+    {
+      "rank": 9,
+      "keep": false,
+      "reason": "Keep only the extended 57:36–59:05 version, including the traitors' brief discussion after Claudia explains how the face-to-face murder will work; remove the original."
+    },
+    {
+      "rank": 10,
+      "keep": false,
+      "reason": "Keep the colour-corrected version rather than the original with the confirmed colour defect."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "origin": "https://clipverti-web-preview.sandiledlmn.workers.dev",
+  "recipient": "therealmongi@gmail.com",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "login",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "unauthenticated session",
+      "status": 401,
+      "expected": 401,
+      "passed": true
+    },
+    {
+      "name": "method rejection",
+      "status": 405,
+      "expected": 405,
+      "passed": true
+    },
+    {
+      "name": "foreign origin rejection",
+      "status": 403,
+      "expected": 403,
+      "passed": true
+    },
+    {
+      "name": "missing origin rejection",
+      "status": 403,
+      "expected": 403,
+      "passed": true
+    },
+    {
+      "name": "invalid email rejection",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "authorised email request",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "immediate email cooldown",
+      "status": 429,
+      "expected": 429,
+      "passed": true
+    },
+    {
+      "name": "final authorised fresh code request",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "wrong code rejection",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "real code verification",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "session identity",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "cookie isolation",
+      "status": 401,
+      "expected": 401,
+      "passed": true
+    },
+    {
+      "name": "replay rejection",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "logout",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "revoked session rejection",
+      "status": 401,
+      "expected": 401,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 1",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 2",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 3",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 4",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 5",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 6",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 7",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 8",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 9",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 10",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 11",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 12",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 13",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 14",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 15",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 16",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 17",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 18",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 19",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 20",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 21",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 22",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 23",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 24",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 25",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 26",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "invalid challenge 27",
+      "status": 400,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "network verify rate limit",
+      "status": 429,
+      "expected": 429,
+      "passed": true
+    }
+  ],
+  "maxPotentialEmails": 2,
+  "emailRequestsAttempted": 3,
+  "emailsAcceptedByApp": 2,
+  "automaticRetries": 0,
+  "tlsValidation": "default verified HTTPS",
+  "updatedAt": "2026-12-10T13:28:37.429661+00:00",
+  "awaitingCode": false,
+  "renewalReserved": true,
+  "maxRealEmails": 2,
+  "realEmailSlotsReserved": 2,
+  "accountingNote": "One earlier request was confirmed HTTP429 before send; renewal uses the second and final real-email slot.",
+  "cookieFlagsVerified": true,
+  "finished": true,
+  "passed": true
+}

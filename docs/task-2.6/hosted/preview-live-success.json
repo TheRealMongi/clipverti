@@ -1,0 +1,20 @@
+{
+  "environment": "preview",
+  "correction": "fresh verification clock after token exchange",
+  "versionId": "07edd0c8-7384-4814-851b-f9ea5041d04d",
+  "newRetryAllowance": 1,
+  "newRetriesUsed": 1,
+  "signedIn": true,
+  "expectedOwnerMatched": true,
+  "sessionStatus": 200,
+  "googleStatus": 200,
+  "linked": true,
+  "sessionCookieHiddenFromScript": true,
+  "logoutVerified": true,
+  "sessionAfterLogout": 401,
+  "googleStatusAfterLogout": 401,
+  "entryRestored": true,
+  "successfulStages": ["state","verifier","token_exchange","token_schema","identity_verification","identity_persistence","session_confirmation"],
+  "extraEmailsSent": 0,
+  "rawOAuthDataSaved": false
+}

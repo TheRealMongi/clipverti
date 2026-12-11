@@ -1,0 +1,15 @@
+{
+  "approvedBy": "Owner explicit approval of login design",
+  "recordedAt": "2026-12-08T20:36:10.682676+00:00",
+  "scope": "Desktop and mobile entry/code states, both themes, option B",
+  "refs": [
+    {
+      "path": "docs/task-2.5/design-proposal.md",
+      "sha256": "f20e3eb7481c6c3ddd595d7a9454408c9c2f85316e70eaa76053f9f9d67fb8a3"
+    },
+    {
+      "path": "docs/task-2.5/login-design.svg",
+      "sha256": "94862a52ceeda8cea4a0f5bdc671af5a7e12b6591ad84e56fa9878d0acc946ad"
+    }
+  ]
+}

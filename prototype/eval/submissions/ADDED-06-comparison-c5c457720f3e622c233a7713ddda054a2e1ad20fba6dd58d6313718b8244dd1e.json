@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-11-05T19:34:08.114Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/ADDED-06-blind-1441b825cd1ed8fe75d770107d913ce84784436655604e6aff4ffe8f6dcdebb5.json",
+    "sha256": "6308a331e97385ae04a8acfe018a5660f5a3d7dcf2cd9f04d095c5bcfa1a881c"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/ADDED-06-sectioned-4fcb30e2484cf99f362c0f9dda6fe7123db1bc393fba297ff5f3d1d6d3b58eab/result.json",
+    "sha256": "eca9dee645fda54f7a27a7bf3fa9dcb6ad9c6208e6ea814ef0e04167a8415467"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/ADDED-06-decisions-d7f119a70fd1239b55957003d54389cb675bcceaadaa6a1793324126530a9ab6.json",
+    "sha256": "008bc5c48db1c47ff05d281a94dcd777b42f87c7537f69efa1a9d0f64cf21d43"
+  },
+  "assessmentScope": "Three finished original renders and seven source passages; source-passage judgements do not resolve technical boundary flags.",
+  "technicalStatus": {
+    "renderedOriginalClips": 3,
+    "renderedKeepCount": 3,
+    "renderedRemoveCount": 0,
+    "unresolvedBoundaryProposals": 7,
+    "excludedUntimedTailFrames": 1,
+    "completeRenderedSource": false
+  },
+  "requestedOwnerAmendments": [
+    {
+      "rank": 4,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It's Harold's official reception at Mrs Mitchell's boarding house and shows her eagerness to be of service.",
+      "requestedSourceRanges": [
+        {
+          "start": 803,
+          "end": 853.405
+        }
+      ],
+      "nominalDurationSeconds": 50.405,
+      "boundaryInterpretation": "Owner specified exact new start 13:23; original exact model end 853.405 seconds retained, previously displayed rounded as 14:13.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T16:02:58.305387+00:00"
+    },
+    {
+      "rank": 5,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "This is the first sign of Harold's peculiarity, or that something is not quite right with him.",
+      "requestedSourceRanges": [
+        {
+          "start": 878,
+          "end": 948
+        }
+      ],
+      "nominalDurationSeconds": 70,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T16:19:28.783915+00:00"
+    },
+    {
+      "rank": 7,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Mrs Mitchell walks in on Willie and Barney discussing how to manipulate her.",
+      "requestedSourceRanges": [
+        {
+          "start": 1087.836,
+          "end": 1165
+        }
+      ],
+      "nominalDurationSeconds": 77.164,
+      "boundaryInterpretation": "Owner specified exact new end 19:25; original exact start 1087.836 seconds retained, previously displayed rounded as 18:08.",
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T16:38:41.786228+00:00"
+    },
+    {
+      "rank": 8,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "It's Mike's sudden disappearance and Harold offering to go find him.",
+      "requestedSourceRanges": [
+        {
+          "start": 1253,
+          "end": 1293
+        }
+      ],
+      "nominalDurationSeconds": 40,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T16:51:05.577546+00:00"
+    },
+    {
+      "rank": 9,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Mike asks Harold whether he was the man Mike saw at the train station putting a bundle on the train.",
+      "requestedSourceRanges": [
+        {
+          "start": 1578,
+          "end": 1610
+        }
+      ],
+      "nominalDurationSeconds": 32,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T19:15:38.608999+00:00"
+    },
+    {
+      "rank": 10,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "McFee breaks the story of a dead woman’s body discovered on a train; Ruth is shaken for her son Mike’s sake, and Harold offers to help talk to Mike.",
+      "requestedSourceRanges": [
+        {
+          "start": 1913,
+          "end": 2001
+        }
+      ],
+      "nominalDurationSeconds": 88,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-11-05T19:34:08.114Z"
+    }
+  ],
+  "descriptionCorrections": [
+    {
+      "rank": 9,
+      "correction": "Mike asks Harold whether he was the man Mike saw at the train station putting a bundle on the train.",
+      "receivedAt": "2026-11-05T19:15:38.608999+00:00"
+    }
+  ],
+  "result": {
+    "inputId": "ADDED-06",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 3,
+    "candidates": 10,
+    "keepRate": 0.3,
+    "meetsProposedKeepTarget": false,
+    "independentTopFiveMatched": 0,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": []
+  },
+  "taskComplete": false
+}

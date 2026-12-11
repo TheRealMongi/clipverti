@@ -1,0 +1,49 @@
+{
+  "verifiedAt": "2026-12-08T01:15:03.358824+00:00",
+  "environment": "production",
+  "userAgent": "Clipverti-Deployment-Check/0.1 (+https://clipverti.com)",
+  "tlsCertificateValidation": "Python default verified HTTPS",
+  "passed": true,
+  "requests": [
+    {
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:15:03 GMT",
+        "Content-Type": "application/json",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Server-Timing": "cfEdge;dur=111,cfOrigin;dur=0,cfWorker;dur=66",
+        "Cache-Control": "no-store",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vfTQwt4nDouAwJhjaToTSFOhKKaUr9U4fD%2BDuTF%2BfthNQ7PIhccZ%2FYFoSQQppQk%2FY9iy2OYOw4tWhgFAquKAlZDm8VJXU0vx5cVltJNCrmc9MItxQEs0awYeMZddGx9h1mfG1w%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Server": "cloudflare",
+        "CF-RAY": "a667eaaf7dca4c65-JNB",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "body": "{\"service\":\"clipverti-web\",\"configuration\":\"valid\"}",
+      "finalUrl": "https://app.clipverti.com/api/health"
+    },
+    {
+      "method": "POST",
+      "status": 405,
+      "headers": {
+        "Date": "Tue, 08 Dec 2026 01:15:03 GMT",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Server-Timing": "cfEdge;dur=123,cfOrigin;dur=0,cfWorker;dur=65",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tGSncXF5gAuHMP8wqTC27WaVZlC%2BCVrzYu3MJYAj%2BzkOyQc76EHS93vhs4vlt6QiI0e6eKZZ1pEBWbx4SeKzf9OFsbv%2FG3ZCPPvKiLYF8uAwMzpL0Nvqz3cK%2BN9nqhA2xM0GWw%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Server": "cloudflare",
+        "CF-RAY": "a667eab0d890fff4-JNB",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "body": "",
+      "finalUrl": "https://app.clipverti.com/api/health"
+    }
+  ],
+  "automaticRetries": 0,
+  "securitySettingsChanged": false
+}

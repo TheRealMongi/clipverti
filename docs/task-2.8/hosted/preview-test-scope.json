@@ -1,0 +1,20 @@
+{
+  "target": "Clipverti preview app account only",
+  "email": "sandiledlmn@gmail.com",
+  "previewUrl": "https://clipverti-web-preview.sandiledlmn.workers.dev",
+  "cloudflareAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "expectedPreviewAccounts": 1,
+  "existingProjects": 0,
+  "existingConfirmations": 0,
+  "existingDeletionJobs": 0,
+  "previewBucketObservedObjects": 0,
+  "previewBucketObservedBytes": 0,
+  "plannedOwnerTextObjects": 3,
+  "plannedSeparateControlObjects": 1,
+  "ownerTextTotalMaxBytes": 1024,
+  "plannedConsentVersion": "task-2.8-synthetic-fixture-v1",
+  "realDeletionApproved": true,
+  "productionDeletionPlanned": false,
+  "localSourceVideosAffected": false,
+  "approvedBy": "Owner explicitly approved the proposed Clipverti preview-account destructive fixture"
+}

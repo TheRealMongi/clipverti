@@ -1,0 +1,53 @@
+{
+  "task": "2.10",
+  "revision": 2,
+  "date": "2026-12-11",
+  "ownerApprovalPending": false,
+  "supersedes": "Design version1 preserved under docs/task-2.10/design-v1",
+  "reason": "Owner requested reconsideration using both stitch reference folders",
+  "refs": [
+    {
+      "path": "docs/task-2.10/design-proposal.md",
+      "sha256": "761245a497a3b9a7eeff58689ea5aa5caa5a1bdf680e0f362c7b6201891dc6da"
+    },
+    {
+      "path": "docs/task-2.10/design-preview.html",
+      "sha256": "a8a5440ab0548321af3ed000b798596e3a5e73fb380164cb8a41aacda446b252"
+    },
+    {
+      "path": "docs/task-2.10/design-desktop-light.png",
+      "sha256": "b4e313a96969b84eabcbfd0ac07ca3bfbf73ceefc16ce90198206329d084e5ef"
+    },
+    {
+      "path": "docs/task-2.10/design-desktop-dark.png",
+      "sha256": "937550b043309209413101c517d522d44660fe79c032da995c6a7b5c0bb0e0fe"
+    },
+    {
+      "path": "docs/task-2.10/design-mobile-light.png",
+      "sha256": "a3038f44b97485b906c6911dfb025c661f59491826cf985a3de656a10493f116"
+    },
+    {
+      "path": "docs/task-2.10/design-mobile-dark.png",
+      "sha256": "ae6c4ecaed588cf327e70dc38b4979ce4e63ce671f44101a7af358c3c021439a"
+    },
+    {
+      "path": "docs/task-2.10/design-menu-desktop-light.png",
+      "sha256": "c5b74d671c20b6213462dea70bb048e90485bed5c19f11cc438836bfe8c212db"
+    },
+    {
+      "path": "docs/task-2.10/design-menu-desktop-dark.png",
+      "sha256": "4b8b087959d01e9d4a532599dab99b0e4a703872feb9439ccb8cd9ce70ec4fb7"
+    },
+    {
+      "path": "docs/task-2.10/design-menu-mobile-light.png",
+      "sha256": "809d75558a9727eb1136945da0e51091e6e6c658f996e84f6e0314c31b56ce21"
+    },
+    {
+      "path": "docs/task-2.10/design-menu-mobile-dark.png",
+      "sha256": "626c48f9a6979d1eed2b7099a9f34be2467b36796002550c196b5615a792c56a"
+    }
+  ],
+  "ownerApproved": true,
+  "approvalDate": "2026-12-11",
+  "approvalText": "approved"
+}

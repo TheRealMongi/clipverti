@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputId": "LOCAL-08",
+  "sourceSha256": "2e7dfd9e9a7e3352751041562d2e65bdcb55105c359ffdd57955bc7ee396c98f",
+  "sourceDuration": 2524.659229,
+  "reviewer": "owner",
+  "sawAppPicksBeforeSubmission": false,
+  "submittedAt": "2026-11-04T22:34:44.879Z",
+  "picks": [
+    {
+      "rank": 1,
+      "start": 551,
+      "end": 640,
+      "reason": "Jackie talks about things that stop creatives from starting their projects, such as judging yourself too harshly, and encourages artists to just start amidst internal and external judgement."
+    },
+    {
+      "rank": 2,
+      "start": 352,
+      "end": 386,
+      "reason": "To make good films, you have to make some bad ones so you know what to do and what not to do, and you are always prepared."
+    },
+    {
+      "rank": 3,
+      "start": 820,
+      "end": 844,
+      "reason": "Jackie talks about pride in her language and being easily identifiable all over the world by how she speaks, which is the basis for her TV show."
+    },
+    {
+      "rank": 4,
+      "start": 298,
+      "end": 331,
+      "reason": "Her first job as a producer and using it as her launch pad."
+    },
+    {
+      "rank": 5,
+      "start": 253,
+      "end": 298,
+      "reason": "Jackie talks about her formal entry into the industry through school."
+    }
+  ]
+}

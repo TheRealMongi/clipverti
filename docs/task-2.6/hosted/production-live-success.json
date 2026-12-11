@@ -1,0 +1,17 @@
+{
+  "environment": "production",
+  "versionId": "44cedf55-cc93-41b6-a967-1aa0caae1ede",
+  "liveSignInAttempts": 1,
+  "signedIn": true,
+  "expectedOwnerMatched": true,
+  "sessionStatus": 200,
+  "googleStatus": 200,
+  "linked": true,
+  "sessionCookieHiddenFromScript": true,
+  "logoutVerified": true,
+  "sessionAfterLogout": 401,
+  "googleStatusAfterLogout": 401,
+  "entryRestored": true,
+  "extraEmailsSent": 0,
+  "rawOAuthDataSaved": false
+}

@@ -1,0 +1,17 @@
+{
+  "inputTokens": 91398,
+  "outputTokens": 13996,
+  "summedProviderRequestSeconds": 55.22915766500009,
+  "publishedRateReferenceUSD": 0.0400985,
+  "billedUSD": null,
+  "submittedAttempts": 22,
+  "reservedNanodollars": 983572480,
+  "schemaVersion": 1,
+  "inputId": "HELDOUT-03",
+  "stage": "stopped_sentence_selection_trial",
+  "freeTierOnly": true,
+  "gpuSeconds": null,
+  "localNativeScanSeconds": null,
+  "status": "incomplete_ranking_capacity_guard",
+  "limits": "Provider usage only; native scan duration not measured. Unknown billing is not zero; preserve cumulative attempts/reference reservations for any recovery."
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "stage": "local_review_render_cost_evidence",
+  "verification": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/iteration-03/heldout-02/render-verification.json",
+    "sha256": "eff8a54344a6bde0344a0f3a9591651b9f8484542550f102ca79445786306832"
+  },
+  "clipCount": 10,
+  "sourceSeconds": 447.155,
+  "renderElapsedSeconds": 629.0121159689998,
+  "renderCPUSeconds": 1799.263091,
+  "reframeMetrics": {
+    "elapsedSeconds": 0.05155966799975431,
+    "cpuSeconds": 0.05014423700000001,
+    "gpuSeconds": 0,
+    "billedUSD": 0
+  },
+  "sourceCopyReceipt": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/working-sources/HELDOUT-02-d040113ec9e6181c406553e73914477784e1306e4e3c561193d73691d4b1491d-receipt.json",
+    "sha256": "ed138990c83e155dd473e10c8a29cfeb84e40aa5ccc71d341a3cb32788cd6a52"
+  },
+  "providerRequests": 0,
+  "hostedGPUSeconds": 0,
+  "actualHostedChargeUSD": null,
+  "limitations": [
+    "Render metrics include existing encoder/output verification children; source hash checks before renderClip are outside each worker metric.",
+    "Separate source-copy receipt records staging time. Local measurements do not establish hosted full-job cost or pricing margin."
+  ]
+}

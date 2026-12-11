@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"result\": [\n    {\n      \"id\": \"841f5acf88b9ad0b29572d4147ff98fc9e779d24\",\n      \"zone_id\": \"d764ee8204501051b093a9789d2eb368\",\n      \"zone_name\": \"clipverti.com\",\n      \"hostname\": \"vertistudio.clipverti.com\",\n      \"service\": \"verti-studio\",\n      \"environment\": \"production\",\n      \"cert_id\": \"4cf31e7c-a4b0-42f3-b453-f7042509b722\",\n      \"previews_enabled\": false,\n      \"enabled\": true\n    }\n  ],\n  \"success\": true,\n  \"errors\": null,\n  \"messages\": null,\n  \"result_info\": {\n    \"page\": 1,\n    \"per_page\": 1,\n    \"count\": 1,\n    \"total_count\": 1\n  }\n}"
+    }
+  ]
+}

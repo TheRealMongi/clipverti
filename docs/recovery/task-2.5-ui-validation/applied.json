@@ -1,0 +1,26 @@
+{
+  "approved": true,
+  "status": "checks_and_build_passed",
+  "refs": [
+    {
+      "target": "biome.json",
+      "sourceSha256": "08c17324be056aa818f66524cd4bfa46370b7da1c211b7e319264fc9b242818d",
+      "snapshot": "docs/recovery/task-2.5-ui-validation/biome.json.snapshot",
+      "snapshotSha256": "c1f497f39332c9c0e44ea5c0b3f6d2bff86838f13ab79313a23e53e09f10b911"
+    },
+    {
+      "target": "apps/web/src/app/globals.css",
+      "sourceSha256": "93b52fac538f852f6980668b2a5e02cb205a0ec1ffb673452a0386819e89c649",
+      "snapshot": "docs/recovery/task-2.5-ui-validation/globals.css.snapshot",
+      "snapshotSha256": "f1eb9df70f59a47be0965037cae320ed1809dab79db4bcf6e3750d8fa1fbd0a9"
+    },
+    {
+      "target": "apps/web/src/components/ui/input-otp.tsx",
+      "sourceSha256": "36d90cd27fec84e52d50ac4a816e3e9652a114e26835849d0a19f61fb005a27d",
+      "snapshot": "docs/recovery/task-2.5-ui-validation/input-otp.tsx.snapshot",
+      "snapshotSha256": "cf1506112e35ae6de0df9811bd6e75461d72d6fbfb1cbaa1d176b398e4590b88"
+    }
+  ],
+  "checksSession": 61600,
+  "buildSession": 57844
+}

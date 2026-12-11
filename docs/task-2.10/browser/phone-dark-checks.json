@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 390,
+      "theme": "dark",
+      "allRequiredPrimitivesRendered": true,
+      "customControlsPassed": true,
+      "modalFocusEscapeReturnPassed": 4,
+      "themeMenuPassed": true,
+      "startupScriptBeforeReactPassed": true
+    }
+  ],
+  "errors": [],
+  "networkScope": "Local gallery only; no account/provider/upload APIs"
+}

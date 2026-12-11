@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "tokenizer": {
+    "repository": "openai/gpt-oss-120b",
+    "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+    "url": "https://huggingface.co/openai/gpt-oss-120b/resolve/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/tokenizer.json",
+    "path": ".model-cache/selection/tokenizer.json",
+    "sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+    "license": "Apache-2.0",
+    "licensePath": "licenses/gpt-oss-LICENSE.txt",
+    "runtime": "tokenizers==0.22.2"
+  },
+  "observedAccountLimits": {
+    "tokensPerMinute": 8000,
+    "tokensPerDay": 200000,
+    "requestsPerMinute": 30,
+    "requestsPerDay": 1000,
+    "observedOn": "2026-10-18"
+  },
+  "sizing": {
+    "sectionInputTokenLimit": 4800,
+    "chatOverheadReserve": 512,
+    "maxCompletionTokens": 2048,
+    "maximumReservedTokens": 7800,
+    "sectionOverlapSeconds": 90,
+    "maximumSectionSeconds": 300
+  }
+}

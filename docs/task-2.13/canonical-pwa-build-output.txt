@@ -1,0 +1,9 @@
+$ node scripts/build-pwa.mjs
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 3 modules transformed.
+rendering chunks...
+public/sw.js  2.62 kB
+
+✓ built in 3.34s
+Public offline shell and service worker built: f81ee8f6f1c8195c

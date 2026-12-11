@@ -1,0 +1,29 @@
+{
+  "files": [
+    "docs/task-2.11/account-menu-desktop-dark.png",
+    "docs/task-2.11/account-menu-desktop-light.png",
+    "docs/task-2.11/account-mobile-dark.png",
+    "docs/task-2.11/account-mobile-light.png",
+    "docs/task-2.11/clipverti-mark.svg",
+    "docs/task-2.11/clipverti-wordmark-dark.svg",
+    "docs/task-2.11/clipverti-wordmark-light.svg",
+    "docs/task-2.11/design-proposal.md",
+    "docs/task-2.11/design-render-checks.json",
+    "docs/task-2.11/design-review-status.json",
+    "docs/task-2.11/files.json",
+    "docs/task-2.11/identity-board.png",
+    "docs/task-2.11/identity-preview.html",
+    "docs/task-2.11/render-design.cjs",
+    "docs/task-2.11/review-summary.md",
+    "docs/task-2.11/safe-area-checks.json",
+    "docs/task-2.11/shell-desktop-dark.png",
+    "docs/task-2.11/shell-desktop-light.png",
+    "docs/task-2.11/shell-mobile-dark.png",
+    "docs/task-2.11/shell-mobile-light.png",
+    "docs/task-2.11/shell-preview.html",
+    "prototype/eval/working-plan.md",
+    "tasks/living_log.md",
+    "tasks/tasks-0001-prd-clipverti.md"
+  ],
+  "applicationCodeChanged": false
+}

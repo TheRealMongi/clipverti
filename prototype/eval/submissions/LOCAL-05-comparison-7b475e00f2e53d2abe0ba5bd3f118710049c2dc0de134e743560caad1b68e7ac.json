@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "stage": "editor_comparison",
+  "recordedAt": "2026-10-18T20:50:14.935Z",
+  "blindPicks": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-05-blind-756703f67a237abe8b42973abc01e068834cfcd578c0c0c4174aaa105aa82131.json",
+    "sha256": "531ae54874b1481101761248f2b7846ca84b2acff01a3c9bba94f0ca9f0b408b"
+  },
+  "selection": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/outputs/selection/LOCAL-05-sectioned-c50a6d1db0ec417fdb3d36036e34b5657fbef9df262cdb47b577eb5e1130de49/result.json",
+    "sha256": "cc6384674f6d1accfc25cf19ffbb60b087a9d6bab2bfc3506e44f9f2a3659bf0"
+  },
+  "review": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/prototype/eval/submissions/LOCAL-05-decisions-d314d524f9f7b37e55032f3bc323f1c8fbb606c38a4a492aef0eaae0c75e5fea.json",
+    "sha256": "a1b2fa97f07cf39bf0bbb6d67c25a6bee2e702b05033f69ad9179a88494a705c"
+  },
+  "assessmentScope": "One finished clip (rank 9), nine original source passages; content selection judgements are not approval of unresolved renders.",
+  "technicalStatus": {
+    "renderedOriginalClips": 1,
+    "unresolvedBoundaryProposals": 9,
+    "completeRenderedSource": false
+  },
+  "requestedOwnerAmendments": [
+    {
+      "rank": 1,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Keep the moment, but maybe extend it to 04:55 and remove the detour from 04:12 to 04:34.",
+      "requestedSourceRanges": [
+        {
+          "start": 182.43,
+          "end": 252
+        },
+        {
+          "start": 274,
+          "end": 295
+        }
+      ],
+      "nominalDurationSeconds": 90.57,
+      "durationStatus": "over_90_second_limit_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-10-18T19:43:17.381241+00:00"
+    },
+    {
+      "rank": 10,
+      "momentWorthKeeping": true,
+      "originalProposalKeepDecision": false,
+      "requestedVariant": "owner_amended",
+      "reason": "Urges agency and a sense of urgency, and advises collaboration between Nigeria and South Africa.",
+      "requestedSourceRanges": [
+        {
+          "start": 1498.099,
+          "end": 1573
+        }
+      ],
+      "nominalDurationSeconds": 74.901,
+      "durationStatus": "within_20_to_90_seconds_before_safe_boundary_adjustment",
+      "status": "edit_requested_not_rendered",
+      "receivedAt": "2026-10-18T20:48:46.581087+00:00"
+    }
+  ],
+  "result": {
+    "inputId": "LOCAL-05",
+    "reviewer": "owner",
+    "variant": "raw_model",
+    "kept": 6,
+    "candidates": 10,
+    "keepRate": 0.6,
+    "meetsProposedKeepTarget": true,
+    "independentTopFiveMatched": 2,
+    "temporalMatchRule": "maximum one-to-one interval IoU >= 0.5; secondary metric, not keep rate",
+    "matches": [
+      {
+        "appRank": 4,
+        "editorRank": 1
+      },
+      {
+        "appRank": 8,
+        "editorRank": 4
+      }
+    ]
+  },
+  "taskComplete": false
+}

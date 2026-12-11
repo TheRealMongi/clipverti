@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+        background-color: #F2F2F7;
+        color: #1C1C1E;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+      main > :first-child {
+        margin-top: 0 !important;
+      }
+      main > :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    /* Native Apple iOS/macOS Switch Styling (Light HIG) */
+    .apple-switch {
+      position: relative;
+      width: 51px;
+      height: 31px;
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: #E5E5EA;
+      border-radius: 9999px;
+      outline: none;
+      cursor: pointer;
+      transition: background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .apple-switch::after {
+      content: '';
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 27px;
+      height: 27px;
+      background-color: #FFFFFF;
+      border-radius: 9999px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15), 0 1px 1px rgba(0, 0, 0, 0.06);
+      transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .apple-switch:checked {
+      background-color: #34C759;
+    }
+    .apple-switch:checked::after {
+      transform: translateX(20px);
+    }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "apple-blue": "#007AFF",
+            "apple-blue-hover": "#0062CC",
+            "apple-green": "#34C759",
+            "apple-orange": "#FF9500",
+            "apple-indigo": "#5856D6",
+            "apple-pink": "#FF2D55",
+            "apple-red": "#FF3B30",
+            "apple-gray": "#8E8E93",
+            "apple-gray-2": "#AEAEB2",
+            "apple-gray-3": "#C7C7CC",
+            "apple-gray-4": "#D1D1D6",
+            "apple-gray-5": "#E5E5EA",
+            "apple-gray-6": "#F2F2F7",
+            "apple-bg": "#F2F2F7",
+            "apple-card": "#FFFFFF",
+            "apple-card-solid": "#FFFFFF",
+            "apple-elevated": "#FFFFFF"
+          },
+          letterSpacing: {
+            tighter: "-0.035em",
+            tight: "-0.02em"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#F2F2F7] text-[#1C1C1E] min-h-screen selection:bg-apple-blue/20 selection:text-apple-blue pb-32" style='font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, "Helvetica Neue", system-ui, sans-serif; font-feature-settings: "cv02", "cv03", "cv04", "cv11"; -webkit-font-smoothing: antialiased;'>
+<!-- macOS Glass Top Navigation Bar (Light Mode) -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-2xl border-b border-black/[0.08] shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
+<div class="h-14 max-w-7xl mx-auto px-6 flex items-center justify-between">
+<div class="flex items-center gap-7">
+<!-- Brand / SF Identity -->
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-[7px] bg-white border border-black/10 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[17px] text-apple-blue font-semibold">play_arrow</span>
+</div>
+<span class="text-[17px] font-semibold tracking-[-0.02em] text-[#1C1C1E]">Vertical<span class="text-[#8E8E93] font-normal">Studio</span></span>
+</div>
+<!-- macOS Segmented Nav Items -->
+<nav class="hidden md:flex items-center p-0.5 rounded-lg bg-black/[0.05] border border-black/[0.06]">
+<a class="px-3 py-1 rounded-[6px] bg-white text-[#1C1C1E] text-[13px] font-semibold tracking-tight shadow-sm transition-all" href="#">New Project</a>
+<a class="px-3 py-1 rounded-[6px] text-[#636366] hover:text-[#1C1C1E] text-[13px] font-medium tracking-tight transition-all" href="#">Recent Clips</a>
+<a class="px-3 py-1 rounded-[6px] text-[#636366] hover:text-[#1C1C1E] text-[13px] font-medium tracking-tight transition-all" href="#">Presets</a>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<!-- SF Pro Monospace Credit Capsule -->
+<div class="flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-black/[0.08] text-[12px] shadow-sm">
+<span class="w-2 h-2 rounded-full bg-apple-green shadow-[0_0_6px_rgba(52,199,89,0.7)]"></span>
+<span class="font-semibold text-[#1C1C1E] tracking-tight tabular-nums font-mono">120 credits</span>
+<span class="text-[#8E8E93] text-[11px]">(1 min / cr)</span>
+</div>
+<!-- Apple System Blue Button -->
+<a class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-apple-blue hover:bg-apple-blue-hover text-white text-[13px] font-medium tracking-tight transition-colors shadow-sm active:scale-[0.98]" href="#">
+          Buy Credits
+        </a>
+<!-- User Profile Avatar -->
+<div class="pl-1">
+<img alt="Profile" class="w-7 h-7 rounded-full object-cover border border-black/10 shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPRTxEPPweQf5V-IfNaUkXmmN5JXSGfQMS-ekIjGcUu_ZDpjJ7oRMWgbRuh_hNBAuDWFkU9n5CllQtGUC4daPY-H2om8fd77Xvaz-fEnWJHrSshRc5QlncSFMrCsi5pbw5OrMJltg4eyaV0wcAqz_J6-5JrtruMdspckhtj0-Z99vn98P_3Os1itMUdTYUMxvG1ezFYQ61nontYSuYwpTSjd0ZiWlQmIlJhfAG4pTez8cD1mjk0_GiEw"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full pt-20">
+<div class="max-w-6xl mx-auto px-6 flex flex-col gap-10">
+<!-- HERO SECTION / Apple Large Title & Subtitle -->
+<section class="flex flex-col items-center text-center gap-3 pt-6">
+<!-- HIG Pill Tag -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-apple-blue/[0.08] border border-apple-blue/15 text-[12px] text-[#3C3C43] font-medium">
+<span class="text-apple-orange font-semibold">⚡ Pay-As-You-Go</span>
+<span class="w-1 h-1 rounded-full bg-black/20"></span>
+<span class="">No Monthly Subscriptions</span>
+<span class="w-1 h-1 rounded-full bg-black/20"></span>
+<span class="text-apple-blue font-semibold">1 MIN = 1 CREDIT</span>
+</div>
+<!-- Hero Title: SF Pro Heavy Typography -->
+<h1 class="text-4xl sm:text-5xl lg:text-[54px] font-bold text-[#1C1C1E] tracking-[-0.035em] leading-[1.08] max-w-3xl mt-1" style='letter-spacing: -0.035em; font-feature-settings: "cv02", "cv03", "cv04", "cv11"; font-weight: 700;'>
+          Turn 1 Long Video into <span class="text-apple-blue">Viral Vertical Clips</span> in Minutes
+        </h1>
+<p class="text-[16px] sm:text-[17px] text-[#636366] max-w-2xl font-normal leading-relaxed tracking-tight">
+          Zero manual editing. Autonomous active-speaker reframing, intelligent engagement hook detection, and platform safe-zone formatting ready for immediate export.
+        </p>
+<!-- Apple-style Segmented Progress Tracker (HIG Segmented Control) -->
+<div class="w-full max-w-xl mt-4 p-1 rounded-xl bg-black/[0.06] border border-black/[0.04] flex items-center justify-between text-[13px]">
+<!-- Step 1 Active -->
+<div class="flex-1 flex items-center justify-center gap-2 py-1.5 px-3 rounded-[9px] bg-white border border-black/[0.06] text-[#1C1C1E] font-medium shadow-[0_2px_6px_rgba(0,0,0,0.06)]">
+<span class="w-4 h-4 rounded-full bg-apple-blue text-white text-[10px] flex items-center justify-center font-bold">1</span>
+<span class="">Upload Video</span>
+<span class="w-1.5 h-1.5 rounded-full bg-apple-green ml-0.5"></span>
+</div>
+<!-- Step 2 -->
+<div class="flex-1 flex items-center justify-center gap-2 py-1.5 px-3 rounded-[9px] text-[#8E8E93] hover:text-[#1C1C1E] transition-colors font-medium">
+<span class="w-4 h-4 rounded-full bg-black/10 text-[#636366] text-[10px] flex items-center justify-center">2</span>
+<span class="">Pick Platforms</span>
+</div>
+<!-- Step 3 -->
+<div class="flex-1 flex items-center justify-center gap-2 py-1.5 px-3 rounded-[9px] text-[#8E8E93] font-medium">
+<span class="w-4 h-4 rounded-full bg-black/10 text-[#636366] text-[10px] flex items-center justify-center">3</span>
+<span class="">Review &amp; Download</span>
+</div>
+</div>
+</section>
+<!-- PRIMARY UPLOAD DROPZONE: macOS Finder / iCloud Drive Container -->
+<section class="w-full">
+<div class="relative group rounded-3xl p-10 bg-white border border-dashed border-[#C7C7CC] hover:border-apple-blue flex flex-col items-center text-center transition-all duration-200 shadow-[0_4px_20px_rgba(0,0,0,0.04),0_1px_3px_rgba(0,0,0,0.02)]" id="dropzone-root">
+<!-- Refined iCloud Symbol -->
+<div class="w-16 h-16 rounded-2xl bg-apple-blue/10 border border-apple-blue/15 flex items-center justify-center text-apple-blue mb-4 shadow-sm">
+<span class="material-symbols-outlined text-[36px]">cloud_upload</span>
+</div>
+<h2 class="text-[22px] sm:text-[24px] font-semibold text-[#1C1C1E] tracking-tight" style='letter-spacing: -0.025em; font-feature-settings: "cv02", "cv03", "cv04", "cv11"; font-weight: 600;'>Drop your master recording here</h2>
+<p class="text-[14px] text-[#636366] mt-1 mb-6 tracking-tight">
+            MP4, MOV up to <span class="text-[#1C1C1E] font-medium">5 GB</span> · Max <span class="text-[#1C1C1E] font-medium">90 mins</span> source · Direct chunked cloud transfer
+          </p>
+<input accept="video/mp4,video/quicktime,video/mov" class="hidden" id="video-file-input" type="file"/>
+<button class="px-6 py-2.5 rounded-full bg-apple-blue hover:bg-apple-blue-hover text-white text-[14px] font-semibold tracking-tight inline-flex items-center gap-2 transition-transform active:scale-[0.98] shadow-sm" onclick="document.getElementById('video-file-input').click()">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span class="">Choose Video from Files</span>
+</button>
+<!-- System Telemetry Tags -->
+<div class="flex flex-wrap items-center justify-center gap-2 mt-7">
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F2F2F7] border border-[#E5E5EA] text-[#3C3C43] text-[12px]">
+<span class="material-symbols-outlined text-apple-orange text-[14px]">bolt</span>
+<span class="">Chunked Resume Ready</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F2F2F7] border border-[#E5E5EA] text-[#3C3C43] text-[12px]">
+<span class="material-symbols-outlined text-apple-blue text-[14px]">graphic_eq</span>
+<span class="">AI Audio Normalizer v2.4</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F2F2F7] border border-[#E5E5EA] text-[#3C3C43] text-[12px]">
+<span class="material-symbols-outlined text-apple-green text-[14px]">lock</span>
+<span class="">End-to-End Encrypted Storage</span>
+</div>
+</div>
+<!-- Grouped Inset Row: SRT Attachment -->
+<div class="w-full max-w-xl mt-7 p-3.5 rounded-2xl bg-[#F2F2F7] border border-[#E5E5EA] flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-white border border-[#E5E5EA] flex items-center justify-center text-apple-blue shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[19px]">subtitles</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[13px] font-semibold text-[#1C1C1E] tracking-tight">Have an .SRT caption file?</span>
+<span class="text-[12px] text-[#636366] leading-tight">Skip automatic speech-to-text billing and snap custom timestamps immediately</span>
+</div>
+</div>
+<label class="shrink-0 px-3.5 py-1.5 rounded-full bg-white hover:bg-[#F5F5F7] text-[#1C1C1E] text-[12px] font-medium cursor-pointer transition-colors border border-[#E5E5EA] shadow-sm">
+<span class="">Attach .SRT</span>
+<input accept=".srt" class="hidden" type="file"/>
+</label>
+</div>
+<!-- Copyright / Rights Confirmation HIG Checkbox -->
+<div class="mt-4 flex items-center gap-2.5 bg-[#F2F2F7] px-4 py-2 rounded-full border border-[#E5E5EA]">
+<input checked="" class="w-4 h-4 rounded text-apple-blue bg-white border-[#C7C7CC] focus:ring-apple-blue focus:ring-offset-0 cursor-pointer" id="rights-toggle" type="checkbox"/>
+<label class="text-[12px] text-[#3C3C43] select-none cursor-pointer flex items-center gap-2" for="rights-toggle">
+<span class="">I confirm that I own this video or have full commercial permission to clip it.</span>
+<span class="text-[10px] text-[#1C1C1E] bg-white border border-[#E5E5EA] px-2 py-0.5 rounded-full font-semibold uppercase tracking-wider shadow-sm">Mandatory</span>
+</label>
+</div>
+</div>
+</section>
+<!-- PLATFORM PRESETS MATRIX (Apple Inset Grouped Grid) -->
+<section class="flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-1">
+<div>
+<div class="flex items-center gap-1.5 text-apple-blue text-[12px] font-semibold uppercase tracking-wider mb-0.5">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span class="">Intelligent Formatting Matrix</span>
+</div>
+<h3 class="text-[20px] font-semibold text-[#1C1C1E] tracking-tight" style='letter-spacing: -0.02em; font-feature-settings: "cv02", "cv03", "cv04", "cv11"; font-weight: 600;'>Target Platform Safe Zones &amp; Caption Styles</h3>
+</div>
+<span class="text-[12px] text-[#8E8E93]">Multi-select active: Output tailored 9:16 safe envelopes with zero UI overlap</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+<!-- Card 1: TikTok -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#1C1C1E]">
+<span class="material-symbols-outlined text-[20px]">music_video</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">TikTok</h4>
+<span class="text-[11px] text-[#8E8E93]">30-60s · High Retention Velocity</span>
+</div>
+</div>
+<!-- Native Apple Switch -->
+<input aria-label="Toggle TikTok" checked="" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">Dynamic bouncing word captions, hook speed booster, safe-zone clearance above like/comment sidebar.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#34C759]/10 text-[#248A3D] font-medium border border-[#34C759]/20">Auto Safe Zones Active</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">9:16 Vertical</span>
+</div>
+</div>
+<!-- Card 2: Instagram Reels -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#1C1C1E]">
+<span class="material-symbols-outlined text-[20px]">camera</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">Instagram Reels</h4>
+<span class="text-[11px] text-[#8E8E93]">Clean Aesthetics · 45-90s</span>
+</div>
+</div>
+<input aria-label="Toggle Instagram Reels" checked="" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">Elevated bottom padding avoids audio title, profile handle, and right sidebar iconography cutoffs.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#34C759]/10 text-[#248A3D] font-medium border border-[#34C759]/20">Auto Safe Zones Active</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">9:16 Vertical</span>
+</div>
+</div>
+<!-- Card 3: YouTube Shorts -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#1C1C1E]">
+<span class="material-symbols-outlined text-[20px]">smart_display</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">YouTube Shorts</h4>
+<span class="text-[11px] text-[#8E8E93]">Max 60s · Retention Hook Focus</span>
+</div>
+</div>
+<input aria-label="Toggle YouTube Shorts" checked="" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">Bold headline titles positioned above algorithmic scrub bars and subscriber CTA badges.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#34C759]/10 text-[#248A3D] font-medium border border-[#34C759]/20">Auto Safe Zones Active</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">9:16 Vertical</span>
+</div>
+</div>
+<!-- Card 4: Facebook Reels -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#1C1C1E]">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">Facebook Reels</h4>
+<span class="text-[11px] text-[#8E8E93]">Auto Reframe Focus · Viral Reach</span>
+</div>
+</div>
+<input aria-label="Toggle Facebook Reels" checked="" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">High-contrast speaker centring with clear top margin to clear the native mobile Facebook header bar.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#34C759]/10 text-[#248A3D] font-medium border border-[#34C759]/20">Auto Safe Zones Active</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">9:16 Vertical</span>
+</div>
+</div>
+<!-- Card 5: X / Twitter -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#636366]">
+<span class="material-symbols-outlined text-[20px]">tag</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">X / Twitter</h4>
+<span class="text-[11px] text-[#8E8E93]">High Bitrate · Fast Readability</span>
+</div>
+</div>
+<input aria-label="Toggle X / Twitter" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">Optimized for silent autoplay with crisp, high-visibility kinetic text overlays on feed cards.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#F2F2F7] text-[#8E8E93] font-medium border border-[#E5E5EA]">Preset Available</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">9:16 / 1:1</span>
+</div>
+</div>
+<!-- Card 6: LinkedIn -->
+<div class="relative p-4 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3.5">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-center text-[#636366]">
+<span class="material-symbols-outlined text-[20px]">work</span>
+</div>
+<div>
+<h4 class="text-[15px] font-semibold text-[#1C1C1E] tracking-tight">LinkedIn</h4>
+<span class="text-[11px] text-[#8E8E93]">Executive Clarity · Clean Bar Layout</span>
+</div>
+</div>
+<input aria-label="Toggle LinkedIn" class="apple-switch" type="checkbox"/>
+</div>
+<p class="text-[13px] text-[#636366] leading-normal">Professional clean banner frame with sentence-by-sentence subtitle styling for work feeds.</p>
+<div class="flex items-center justify-between pt-2 border-t border-[#F2F2F7] text-[11px]">
+<span class="px-2 py-0.5 rounded-full bg-[#F2F2F7] text-[#8E8E93] font-medium border border-[#E5E5EA]">Preset Available</span>
+<span class="text-[#8E8E93] uppercase tracking-wider font-mono">4:5 / 9:16</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FEATURE HIGHLIGHTS: 3 Refined Apple Cards -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+<div class="p-5 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3">
+<div>
+<div class="w-9 h-9 rounded-xl bg-apple-blue/10 border border-apple-blue/15 flex items-center justify-center text-apple-blue mb-3">
+<span class="material-symbols-outlined text-[20px]">face</span>
+</div>
+<h4 class="text-[16px] font-semibold text-[#1C1C1E] tracking-tight">AI Active Speaker Reframe</h4>
+<p class="text-[13px] text-[#636366] mt-1 leading-normal">Smooth face &amp; torso tracking with instantaneous multi-person split screens. Keeps the speaker dead-center across rapid camera switching.</p>
+</div>
+<div class="pt-2 flex items-center gap-1.5 text-apple-blue text-[13px] font-medium">
+<span class="">Dual-speaker mode ready</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3">
+<div>
+<div class="w-9 h-9 rounded-xl bg-apple-pink/10 border border-apple-pink/15 flex items-center justify-center text-apple-pink mb-3">
+<span class="material-symbols-outlined text-[20px]">magic_button</span>
+</div>
+<h4 class="text-[16px] font-semibold text-[#1C1C1E] tracking-tight">Word-Highlight Captions</h4>
+<p class="text-[13px] text-[#636366] mt-1 leading-normal">Ultra-accurate kinetic captions in MrBeast and Alex Hormozi styles. Click directly on any word in the preview stage to edit typos in real time.</p>
+</div>
+<div class="pt-2 flex items-center gap-1.5 text-apple-blue text-[13px] font-medium">
+<span class="">99.2% transcription accuracy</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+<div class="p-5 rounded-2xl bg-white border border-[#E5E5EA] shadow-[0_2px_10px_rgba(0,0,0,0.04),0_1px_2px_rgba(0,0,0,0.02)] flex flex-col justify-between gap-3">
+<div>
+<div class="w-9 h-9 rounded-xl bg-apple-orange/10 border border-apple-orange/15 flex items-center justify-center text-apple-orange mb-3">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</div>
+<h4 class="text-[16px] font-semibold text-[#1C1C1E] tracking-tight">True Pay-As-You-Go</h4>
+<p class="text-[13px] text-[#636366] mt-1 leading-normal">Zero recurring fees or expired credits. 1 credit = 1 minute of long-form source footage. Process a 45-minute podcast only when you need it.</p>
+</div>
+<div class="pt-2 flex items-center gap-1.5 text-apple-blue text-[13px] font-medium">
+<span class="">Credits never expire</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+</section>
+<!-- SYSTEM TELEMETRY FOOTNOTE -->
+<div class="flex flex-wrap items-center justify-center gap-6 text-[#8E8E93] text-[12px] pb-4">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-apple-green text-[16px]">check_circle</span>
+<span class="">Resumable direct upload engine</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-apple-blue text-[16px]">security_update_good</span>
+<span class="">Automatic network retry protection</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-apple-orange text-[16px]">speed</span>
+<span class="">GPU-accelerated rendering cluster</span>
+</div>
+</div>
+</div>
+</main>
+<!-- DOCKED BOTTOM ACTION BAR (macOS Floating Glass Pill) -->
+<div class="fixed bottom-6 left-0 right-0 z-40 px-4 pointer-events-none">
+<div class="max-w-4xl mx-auto p-3 sm:px-5 sm:py-3 rounded-2xl bg-white/85 backdrop-blur-2xl border border-black/10 shadow-[0_10px_30px_rgba(0,0,0,0.08),0_2px_8px_rgba(0,0,0,0.04)] flex flex-col sm:flex-row items-center justify-between gap-3 pointer-events-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-apple-blue/10 border border-apple-blue/15 flex items-center justify-center text-apple-blue shrink-0">
+<span class="material-symbols-outlined text-[22px]">auto_videocam</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="text-[14px] font-semibold text-[#1C1C1E] tracking-tight">Ready to Clip</span>
+<span class="px-2 py-0.5 rounded-full bg-apple-blue/10 text-apple-blue border border-apple-blue/20 text-[11px] font-medium">4 Platforms Selected</span>
+</div>
+<span class="text-[12px] text-[#636366]">Estimated export: 6-10 viral clips with ranked virality metrics</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 w-full sm:w-auto justify-end">
+<button class="px-4 py-2 rounded-xl bg-[#F2F2F7] hover:bg-[#E5E5EA] text-[#1C1C1E] text-[13px] font-medium flex items-center gap-1.5 transition-colors border border-[#E5E5EA]" id="advanced-settings-btn">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span class="">Advanced Settings</span>
+</button>
+<button class="flex-1 sm:flex-none px-5 py-2 rounded-xl bg-apple-blue hover:bg-apple-blue-hover text-white text-[13px] font-semibold flex items-center justify-center gap-2 transition-all active:scale-[0.98] shadow-sm">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span class="">Generate Viral Clips</span>
+<span class="text-[11px] bg-white/20 text-white px-2 py-0.5 rounded-full border border-white/25 font-mono">45 Credits</span>
+</button>
+</div>
+</div>
+</div>
+<!-- ADVANCED SETTINGS MODAL (macOS Sheet / Inspector Window) -->
+<div class="fixed inset-0 z-50 bg-black/30 backdrop-blur-md hidden flex items-center justify-center p-4" id="settings-drawer">
+<div class="w-full max-w-lg bg-white rounded-2xl p-6 border border-black/10 shadow-[0_20px_50px_rgba(0,0,0,0.15)] flex flex-col gap-5 relative">
+<div class="flex items-center justify-between pb-2 border-b border-[#F2F2F7]">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-lg bg-apple-blue/10 border border-apple-blue/15 flex items-center justify-center text-apple-blue">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</div>
+<h3 class="text-[16px] font-semibold text-[#1C1C1E] tracking-tight">Advanced Generation Controls</h3>
+</div>
+<button class="w-7 h-7 rounded-full bg-[#F2F2F7] hover:bg-[#E5E5EA] flex items-center justify-center text-[#636366] hover:text-[#1C1C1E] transition-colors" id="close-settings-btn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Controls -->
+<div class="flex flex-col gap-4 text-[13px]">
+<!-- Clip Target Length -->
+<div class="flex flex-col gap-1.5 p-3 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA]">
+<div class="flex justify-between text-[#1C1C1E] font-medium">
+<span class="">Preferred Clip Duration</span>
+<span class="text-apple-blue font-semibold" id="duration-val">30 - 60 sec</span>
+</div>
+<input class="w-full accent-apple-blue cursor-pointer" max="90" min="15" type="range" value="45"/>
+<div class="flex justify-between text-[11px] text-[#8E8E93]">
+<span class="">15s (Snappy)</span>
+<span class="">60s (Balanced)</span>
+<span class="">90s (Long-form)</span>
+</div>
+</div>
+<!-- AI Virality Sensitivity -->
+<div class="flex flex-col gap-1.5 p-3 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA]">
+<div class="flex justify-between text-[#1C1C1E] font-medium">
+<span class="">Hook Detection Sensitivity</span>
+<span class="text-apple-orange font-semibold">Top 10% Hooks Only</span>
+</div>
+<input class="w-full accent-apple-blue cursor-pointer" max="5" min="1" type="range" value="4"/>
+<div class="flex justify-between text-[11px] text-[#8E8E93]">
+<span class="">More Clips</span>
+<span class="">Highest Virality Scores</span>
+</div>
+</div>
+<!-- Speaker Isolation -->
+<div class="p-3.5 rounded-xl bg-[#F2F2F7] border border-[#E5E5EA] flex items-center justify-between">
+<div class="flex flex-col pr-4">
+<span class="text-[#1C1C1E] font-medium">Multi-Speaker Split Grid</span>
+<span class="text-[11px] text-[#636366]">Stack guest and host vertically in 9:16 when both converse</span>
+</div>
+<input aria-label="Toggle Multi-Speaker Split Grid" checked="" class="apple-switch" type="checkbox"/>
+</div>
+</div>
+<div class="flex justify-end gap-2 pt-2 border-t border-[#F2F2F7]">
+<button class="px-4 py-1.5 rounded-lg bg-[#F2F2F7] hover:bg-[#E5E5EA] text-[#1C1C1E] text-[13px] font-medium transition-colors border border-[#E5E5EA]" id="cancel-settings-btn">
+          Cancel
+        </button>
+<button class="px-4 py-1.5 rounded-lg bg-apple-blue hover:bg-apple-blue-hover text-white text-[13px] font-semibold transition-colors shadow-sm" id="save-settings-btn">
+          Save Preferences
+        </button>
+</div>
+</div>
+</div>
+<!-- macOS Footnote Bar -->
+<footer class="w-full border-t border-[#E5E5EA] py-5 mt-16 bg-[#F2F2F7]">
+<div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[#8E8E93] text-[12px]">
+<span class="">© 2025 Vertical Studio. All rights reserved. High-velocity vertical video intelligence.</span>
+<div class="flex items-center gap-4">
+<span class="text-[#636366]">macOS Web Engine</span>
+<span class="text-apple-green font-medium flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-apple-green"></span>
+          System Operational
+        </span>
+</div>
+</div>
+</footer>
+<script>
+    const settingsBtn = document.getElementById('advanced-settings-btn');
+    const closeSettingsBtn = document.getElementById('close-settings-btn');
+    const cancelSettingsBtn = document.getElementById('cancel-settings-btn');
+    const saveSettingsBtn = document.getElementById('save-settings-btn');
+    const settingsDrawer = document.getElementById('settings-drawer');
+
+    function toggleModal() {
+      if (settingsDrawer) settingsDrawer.classList.toggle('hidden');
+    }
+
+    if (settingsBtn) settingsBtn.addEventListener('click', toggleModal);
+    if (closeSettingsBtn) closeSettingsBtn.addEventListener('click', toggleModal);
+    if (cancelSettingsBtn) cancelSettingsBtn.addEventListener('click', toggleModal);
+    if (saveSettingsBtn) saveSettingsBtn.addEventListener('click', toggleModal);
+
+    // Dropzone highlight simulator for macOS Finder feel
+    const dropzone = document.getElementById('dropzone-root');
+    if (dropzone) {
+      ['dragenter', 'dragover'].forEach(eventName => {
+        dropzone.addEventListener(eventName, (e) => {
+          e.preventDefault();
+          dropzone.classList.add('border-apple-blue', 'bg-blue-50/40');
+        }, false);
+      });
+      ['dragleave', 'drop'].forEach(eventName => {
+        dropzone.addEventListener(eventName, (e) => {
+          e.preventDefault();
+          dropzone.classList.remove('border-apple-blue', 'bg-blue-50/40');
+        }, false);
+      });
+    }
+  </script>
+</body></html>

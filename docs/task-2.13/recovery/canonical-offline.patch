@@ -1,0 +1,56 @@
+--- apps/web/src/lib/pwa/worker.ts
++++ apps/web/src/lib/pwa/worker.ts
+@@ -1,6 +1,6 @@
+ // Only controlled public assets enter this cache. Authenticated documents never do.
+ export const CACHE_PREFIX = "clipverti-static-v";
+-export const OFFLINE_URL = "/offline.html";
++export const OFFLINE_URL = "/offline";
+ export const SHELL_ASSETS = [
+   OFFLINE_URL,
+   "/brand/clipverti-mark.svg",
+--- apps/web/scripts/build-pwa.mjs
++++ apps/web/scripts/build-pwa.mjs
+@@ -46,7 +46,7 @@
+ );
+ await writeFile(
+   path.join(app, "public/_headers"),
+-  "/sw.js\n  Cache-Control: no-cache, max-age=0, must-revalidate\n  Service-Worker-Allowed: /\n/offline.html\n  Cache-Control: public, max-age=0, must-revalidate\n",
++  "/sw.js\n  Cache-Control: no-cache, max-age=0, must-revalidate\n  Service-Worker-Allowed: /\n/offline\n  Cache-Control: public, max-age=0, must-revalidate\n",
+ );
+ async function sources(dir) {
+   const files = [];
+--- apps/web/src/lib/pwa/worker.test.ts
++++ apps/web/src/lib/pwa/worker.test.ts
+@@ -56,7 +56,7 @@
+           : "public asset",
+         {
+           headers: {
+-            "content-type": req.url.endsWith(".html")
++            "content-type": new URL(req.url).pathname === OFFLINE_URL
+               ? "text/html"
+               : req.url.endsWith(".svg")
+                 ? "image/svg+xml"
+@@ -76,6 +76,12 @@
+   };
+ }
+ describe("public offline cache boundaries", () => {
++  it("rejects redirects during shell installation instead of caching a redirected page", async () => {
++    const f = fixture();
++    f.network.mockResolvedValue(Response.redirect(`${origin}/login`, 307));
++    await expect(f.app.install()).rejects.toThrow("Public offline shell unavailable");
++    expect(f.buckets.get(f.app.cacheName)?.has(`${origin}${OFFLINE_URL}`)).toBe(false);
++  });
+   it.each([
+     "/api/account",
+     "/api/auth/google/callback?code=secret",
+--- docs/task-2.13/recovery/static-worker-server.mjs
++++ docs/task-2.13/recovery/static-worker-server.mjs
+@@ -17,6 +17,8 @@
+   if(url.pathname==='/_next/static/pwa-public-probe.js'){send('application/javascript','const carriedCredentials='+Boolean(req.headers.cookie||req.headers.authorization)+';','public,max-age=3600');return;}
+   if(url.pathname==='/_next/static/pwa-private-probe.js'){send('application/javascript',"const privateFixture='never cache';",'private,no-store');return;}
+   if(url.pathname==='/_pwa-test-update.js'){send('application/javascript',(await readFile(path.join(publicRoot,'sw.js'),'utf8'))+'\n// isolated lifecycle fixture\n');return;}
++  if(url.pathname==='/offline.html'){res.statusCode=307;res.setHeader('Location','/offline');res.end();return;}
++  if(url.pathname==='/offline'){send('text/html',await readFile(path.join(publicRoot,'offline.html')),'public,max-age=0,must-revalidate');return;}
+   const file=path.resolve(publicRoot,'.'+decodeURIComponent(url.pathname));
+   if(!file.startsWith(publicRoot)||!types[path.extname(file)]){res.statusCode=404;res.end();return;}
+   if(url.pathname==='/sw.js')res.setHeader('Service-Worker-Allowed','/');

@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-12-08T00:01:31.404486+00:00",
+  "domain": "clipverti.com",
+  "destinationEmail": "sandiledlmn@gmail.com",
+  "destinationAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "destinationZoneId": "6f996bb3f5775d1390e28abbd18b73c7",
+  "ownerApproval": "yes to accepting exact incoming domain move and renewal responsibility/30-day lock",
+  "acceptedOnce": true,
+  "actionCenterConfirmation": "clipverti.com move accepted",
+  "registrationRow": "clipverti.com / Active / Oct 13, 2027 / Manage",
+  "registrationUrl": "https://dash.cloudflare.com/7f5b0b8b0b9a6b6ff21ca2ef97a34476/domains/registrations/clipverti.com",
+  "zoneOverviewStatus": "Waiting for your registrar to propagate your new nameservers",
+  "nameserverCheckRequested": true,
+  "registryNameservers": [
+    "cora.ns.cloudflare.com",
+    "kanye.ns.cloudflare.com"
+  ],
+  "localRecursiveNameserversStillCached": [
+    "frida.ns.cloudflare.com",
+    "nikon.ns.cloudflare.com"
+  ],
+  "authoritativeTxtVerified": true,
+  "dnsEvidence": {
+    "path": "/media/dlaminimongi/Storage/devs/clipverti/docs/migrations/clipverti-account/dns-after-acceptance.json",
+    "sha256": "dc010b20f28a203993bbc6045115ec8c03805994faa5c6dfced8927a2a27a906"
+  },
+  "zonePlan": "Free",
+  "additionalPurchaseMade": false,
+  "sourceWorkerOrBucketDeletedByAgent": false,
+  "existingWorkerAndR2NotMigrated": true,
+  "task2_2Complete": false,
+  "remaining": [
+    "Cloudflare zone activation and recursive-cache propagation",
+    "Task 2.2 local app build recovery remains prepared and unapplied; later app deployment/HTTPS checks remain separate"
+  ]
+}

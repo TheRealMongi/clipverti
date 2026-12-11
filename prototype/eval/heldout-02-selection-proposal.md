@@ -1,0 +1,53 @@
+# HELDOUT-02 independent selection trial
+
+Status: **approved free-tier trial ended with insufficient candidates; independently verified**. Task 1.5/1.9 iteration under PRD Req 19, 20 and 52. No UI work or numbered task completion is claimed.
+
+[Terminal outcome and proposed offline recovery](heldout-02-selection-outcome.md): all 45 proposals retained, eighteen pass sentence/word preflight, seven pass native frames. Eleven native exclusions have zero-width protected endpoints without a matching source frame. Session 65517 exited 0 with `insufficient_candidates`; no ranking, render or Keep score was produced. Seventeen provider attempts remain saved; no allowance exhaustion or provider-error replay occurred. Original result SHA-256 is `ede6d9829a2c516b9dda9ada64b3fe8441aa955c10b939ff4cf7abb19bfe7b40`. Earlier live checkpoints below are historical. Do not restart this completed trial automatically or substitute a seven-survivor score for the frozen ten-clip protocol.
+
+## Owner approval and free-tier execution
+
+Owner approved “then I approve the trial” after clarification that the existing free tier can be used without upgrading or authorising paid usage. This is **free-tier-only authority**. The $1.50 value remains a conservative reference reservation ceiling, not permission to incur paid charges, upgrade, add a payment method or purchase credits. The original proposed scope above/below is retained as preparation history; this clarification governs execution.
+
+Restored the existing authorised Google sign-in via Chrome DevTools after the normal browser host was unavailable. Observed `Free`, `$0`, `Current Plan` for the existing Dlamini Mongi organisation. Selected its existing `clipverti` project and privately confirmed the configured key matches the masked key named `clipverti-prototype-20261018`. No full key was displayed, credential created, plan upgraded or billing setting changed. Saved observation, exact manifest-bound detached approval and separate free-only authority context under `selection-scope/`.
+
+Launched trial in session `62351`, with source checksum verification before inference, existing quota/saved-response guards, at most 32 provider attempts and local native-frame validation. No completion or provider response is claimed at this launch checkpoint. Inspect actual session and saved intent/response/budget evidence before any recovery; a local pacing deferral is not an uncertain provider submission. No fallback is enabled. Editor choices remain excluded from all prompts.
+
+Session 62351 completed section 1 and exited 0 on a local pacing deferral before section 2. Continued the same exact trial in session **65517**, reusing section 1, with bounded waits at the existing local no-additional-submission pacing guard. Source identity was checked again before inference. Section 2's first HTTP 200 response violated the 20–90-second candidate rule; the existing single correction attempt succeeded and both responses remain saved. Thus **two of fifteen generation sections are complete, with three provider submissions reserved**, and the active process is waiting on local pacing before section 3. A pacing event's `providerSubmitted:false` refers to the deferral itself, not any earlier saved attempt in that logical request. Observe session 65517 before any continuation; do not rerun an uncertain provider submission. No final ranking, native candidate pool, render or editorial score exists yet.
+
+### Generation completed; native-frame validation live
+
+All fifteen generation sections are now validated and saved. Sections 2 and 11 used the single built-in correction; seventeen provider attempts/responses are retained, with $0.76003328 conservative reference reservation and actual billing still null. This reference is not paid-spend authority; the observed free account and no-upgrade policy remain in force.
+
+[Complete generation/preflight audit](iteration-03/heldout-02/selection-scope/generation-preflight-7c94a7ce714d81720df167ec15d1a0547fe9e5b39dbe6abcc68a6269232ef67e.json) independently binds all fifteen result files, all 45 original proposals, 18 sentence/word-preflight survivors and 27 exclusions. An earlier six-section partial audit remains separate; neither is an editorial score.
+
+Existing session **65517** is checking native source-frame boundaries for all eighteen survivors locally. The session was confirmed live, and the worker's ffprobe child was observed using CPU. No final native result, ranking, render, Keep score or gate change is claimed at this checkpoint. Inspect the same session and any saved trial result before further action. Do not start a duplicate trial or interpret a lock/file alone as liveness.
+
+Generation-only usage was reconciled independently in [generation-usage-audit.json](iteration-03/heldout-02/selection-scope/generation-usage-audit.json): all seventeen response/attempt hashes match the generation results and reservation rows, including both rejected first responses. Totals: 68,918 input tokens, 10,803 output tokens, 57.537240 seconds summed provider-request time. Published-rate arithmetic is $0.03041307; actual account billing remains null, and the confirmed free-tier-only policy remains unchanged. This is not final trial cost: ranking and local frame-check work are pending, and pacing/source checks are not provider-request time.
+
+The same native ffprobe process was observed with rising CPU time (6:28 to 12:20 CPU time between checks), and a subsequent source-file offset read showed approximately 58% of bytes consumed. This is a rough sequential-read indicator, not exact completed-frame coverage. The scan remains live; no completed native artifact or final trial outcome is claimed from that observation.
+
+## Concrete action
+
+Send fifteen overlapping transcript sections and compact shot/silence/face-count summaries to Groq `openai/gpt-oss-120b`, requesting three 20–90-second moments per section. Apply existing context-preserving sentence/word snapping and local native-frame checks, retain every rejected proposal, then rank surviving full passages into ten moments. Ranking requests depend on the actual saved candidate pool and retain full passages. The five frozen independent editor choices, reasons and ranking are never supplied to the model. No audio or video upload is included.
+
+Proposed limit: **32 total provider attempts and US$1.50 API usage**, stopping at whichever limit comes first. The one malformed-response correction counts as another attempt/reservation. Saved responses are reused; unknown submissions, HTTP failures and exhausted limits stop without automatic replay or fallback. Local pacing deferrals are not provider-confirmed quota-reset times. No credit purchase, provider switch, additional transcription, hosted analysis or render is authorised by this proposal.
+
+The current official [model documentation](https://console.groq.com/docs/model/openai/gpt-oss-120b), checked 2026-12-03, lists $0.33 per million input tokens and $0.71 per million output tokens, with a 131,072-token context window. The generic pricing URL redirected to the homepage. The conservative guard reserves the entire context plus 2,048 output tokens per attempt: $0.04470784, or $1.43065088 across 32 attempts. This is a reference-tariff allowance, not a bill or account-level spend control. Actual account billing remains unknown. Under those rates the old $0.75 allowance supports only sixteen worst-case reservations, leaving little capacity after fifteen generation sections; the earlier lecture allowance is not reused.
+
+## Exact scope and verification
+
+[Provider manifest](iteration-03/heldout-02/selection-scope/manifest.json) SHA-256: `82e60d7aae306c312ab706beedae5205d0bf913b258ddcea8a4130a8addec2c5`.
+
+[Preparation](iteration-03/heldout-02/selection-scope/preparation.json) SHA-256: `eb8ef7e2d396ef0dd71d9e718eac786d1feec7efc2b58cdc8ca298530e69b2bd`. It binds the actual verified transcript/analysis, original source declaration, permission context, frozen review protocol, independent picks, native source manifest, current tariff and exact implementations. Full word coverage: 5,335; fifteen sections with at least ninety-second overlap; largest body: 4,790 locally counted input tokens, below 4,800. Complete word edges and row-index coverage were checked. All fifteen actual executor request files match the planned canonical body hashes.
+
+Strict TypeScript and 38 relevant tests in five files pass. Tests cover the provider adapter, full orchestration, native adapter, sentence representation and durable budget. Two new cases verify the current tariff and exact higher-ceiling authority, reject stale approval, and confirm older lower manifest ceilings still apply. The ceiling-policy maximum in the provider schema and shared pilot ledger now permits $1.50, while each immutable manifest and detached owner approval still enforce its own limit. No approval was created and no inference was submitted. Exact original guard bytes are archived under `selection-scope/archives/`; older manifests are historical evidence, not authority to execute changed implementations.
+
+[Verification receipt](iteration-03/heldout-02/selection-scope/verification.json) independently checks scope/artifact hashes and confirms only fifteen offline `request.json` files exist, with no provider submission intent, budget reservation or approval.
+
+## Review and reporting
+
+The [frozen protocol](iteration-03/heldout-02/selection-scope/review-protocol.json) retains all generation and cut/frame/overlap exclusions. If fewer than ten candidates survive, record an incomplete trial; do not report a passing Keep rate over a smaller survivor set. Review all ten unchanged final rendered originals before scoring; owner timing amendments are separate. Keep target remains 60%; independent top-five interval matching is a secondary metric. No preview or suggestion has been generated yet.
+
+This single independent source cannot alone establish a global go decision. Original 33/90 results, the separate post-hoc 9/10 development set and prior costs remain unchanged. The current gate remains iterate.
+
+Before execution, verify the exact manifest-bound detached owner approval, unchanged source/transcript/analysis/protocol/blind-pick identities and native source mapping. Compose the existing `runSentencePipeline`, `createSentenceProviderAdapter` and `createVerifiedNativeAdapter` with no implicit provider transport, a 32-call orchestration limit and the exact approved request adapter. Persist final results and provider/native evidence separately; stop for error recovery on uncertain or invalid outcomes.
