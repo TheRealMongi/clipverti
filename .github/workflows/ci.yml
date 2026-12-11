@@ -1,0 +1,86 @@
+name: Checks and preview
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, types and tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: checks-${{ github.event_name }}-${{ github.ref }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24.19.0
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          run_install: false
+          cache: false
+      - name: Install locked dependencies without lifecycle scripts
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Lint, format, strict types and tests
+        run: pnpm check
+      - name: Audit catalog placement
+        run: pnpm --dir apps/web run audit:copy
+      - name: Audit semantic contrast
+        run: pnpm --dir apps/web run audit:accessibility
+
+  preview:
+    name: Deploy preview from main
+    needs: checks
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: preview
+      url: https://clipverti-web-preview.sandiledlmn.workers.dev
+    concurrency:
+      group: clipverti-preview-deployment
+      cancel-in-progress: false
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24.19.0
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          run_install: false
+          cache: false
+      - name: Install locked dependencies without lifecycle scripts
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Build Worker without deployment credentials
+        env:
+          NODE_OPTIONS: --max-old-space-size=1536
+        run: pnpm --dir apps/web run build:worker
+      - name: Deploy to existing preview Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 7f5b0b8b0b9a6b6ff21ca2ef97a34476
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo 'Configure CLOUDFLARE_API_TOKEN in the main-only preview environment.' >&2
+            exit 1
+          fi
+          pnpm --dir apps/web run deploy:preview
+      - name: Verify preview using unauthenticated GETs
+        run: python3 docs/deployments/task-2.15/verify-hosted.py preview
+      - name: Link verified preview
+        run: echo 'Verified preview — https://clipverti-web-preview.sandiledlmn.workers.dev' >> "$GITHUB_STEP_SUMMARY"

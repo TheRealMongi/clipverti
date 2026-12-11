@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "yamlParsed": true,
+  "pinnedActionUses": 6,
+  "secretStepNames": [
+    "Deploy to existing preview Worker"
+  ],
+  "pushAndPullRequestChecks": true,
+  "mainOnlyPreviewAfterChecks": true,
+  "noProductionJob": true,
+  "hostedRunVerified": false,
+  "previewEnvironmentConfigured": false
+}

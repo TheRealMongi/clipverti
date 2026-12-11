@@ -1,0 +1,21 @@
+{
+  "verifiedOn": "2026-12-11",
+  "sources": "Official GitHub release API tag objects and action.yml at immutable commits",
+  "actions": [
+    {
+      "repository": "actions/checkout",
+      "version": "v7.0.1",
+      "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    {
+      "repository": "actions/setup-node",
+      "version": "v7.2.0",
+      "commit": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+    },
+    {
+      "repository": "pnpm/action-setup",
+      "version": "v6.1.1",
+      "commit": "73e46992e05b19abd31f2f3c20e0e7370d762115"
+    }
+  ]
+}

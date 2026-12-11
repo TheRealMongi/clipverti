@@ -1,0 +1,34 @@
+{
+  "created": false,
+  "tokenSecretCaptured": false,
+  "reviewedPayload": {
+    "name": "Clipverti GitHub preview deploy",
+    "policies": [
+      {
+        "effect": "allow",
+        "permission_groups": [
+          {
+            "id": "7e79ec33834341f28dd431ab73884400"
+          }
+        ],
+        "resources": {
+          "com.cloudflare.api.account.7f5b0b8b0b9a6b6ff21ca2ef97a34476": {
+            "com.cloudflare.edge.worker.script.87411e51eb8b420fbc90f100b5461875": "*"
+          }
+        }
+      }
+    ],
+    "condition": {},
+    "not_before": null,
+    "expires_on": "2027-03-11T21:59:59Z"
+  },
+  "permissionName": "Individual Workers Editor",
+  "workerName": "clipverti-web-preview",
+  "destination": "GitHub TheRealMongi/clipverti environment preview secret CLOUDFLARE_API_TOKEN",
+  "githubEnvironmentId": 30421215106,
+  "githubAllowedBranches": [
+    "main"
+  ],
+  "githubAllowedTags": [],
+  "requiresActionTimeApproval": true
+}
