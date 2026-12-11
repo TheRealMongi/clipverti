@@ -462,3 +462,6 @@ Approvedsnapshotpollingpassednativeactivation/control/canonicaldelivery/offlinep
 
 ### 2026-12-11 — owner completed Task2.13; initial Git commit/push requested
 Task2.13checkedcompletewithownerapproval. Before2.14,ownerrequestedinit/commit/pushtoTheRealMongi/clipvertiviaSSH. Gitmaininitialized/remoteempty; credentialsandruntimefolders+rawmedia/generatedcorporaignoredlocallynotdeleted. ~13MiBsource/docs/approveddesigns/artifactsready; stagedpublicationcredentialscanonlydeliberatetestfixtures. Noappcode/newtests/deploy/OSinstall/externalprovider/paidchange. Preservefullgoal/Task1ITERATE/Tasks4–6gate. Completecommit/pushverificationbeforenexttask.
+
+### 2026-12-11 — initial Git commit done; target write access required
+Initializedmain/originSSH,created84eed6ainitialsourcecommit(1049files/~13MiB). Privatecredentials/runtime/mediacorporakeptlocalignored;scanonlydeliberatetestfixtures. Pushattemptdenied: existingSSH+gh identityMongiLearnsToCodehasnowriteonTheRealMongi/clipverti. ConnectedappkwaNodoli-webalsopushfalse. Remoteempty/nopublishedbranch. Needownerconnectcorrectwriteidentity/configureSSH/grantMongiLearnsToCodewrite; thenpushwithoutforceandverifyremotematchesHEAD. docs/source-control/initial-publication.md recordsconcretependingwork. Task2.13approvedcomplete; donotstart2.14beforepushunlessownersteers. Fulloriginalgoal/ITERATE/Tasks4–6gateunchanged.
