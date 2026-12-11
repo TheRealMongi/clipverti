@@ -1,0 +1,14 @@
+{
+  "blocked": [
+    {
+      "method": "POST",
+      "origin": "https://app.clipverti.com",
+      "path": "/cdn-cgi/rum",
+      "resourceType": "xhr",
+      "navigation": false
+    }
+  ],
+  "errors": [],
+  "formsSubmitted": 0,
+  "scope": "One dark phone diagnostic, no request bodies/cookies/query strings captured; no non-GET allowed and no app code/configuration change."
+}

@@ -1,0 +1,29 @@
+{
+  "base": "https://app.clipverti.com",
+  "passed": true,
+  "results": [
+    {
+      "width": 390,
+      "theme": "dark",
+      "passed": true,
+      "focusReturned": true,
+      "lang": "en",
+      "overflow": false,
+      "manifest": "/manifest.webmanifest",
+      "emailLabel": "Email address"
+    }
+  ],
+  "errors": [],
+  "blockedAnalytics": [
+    {
+      "method": "POST",
+      "origin": "https://app.clipverti.com",
+      "path": "/cdn-cgi/rum",
+      "resourceType": "xhr",
+      "navigation": false
+    }
+  ],
+  "unexpectedBlockedRequests": [],
+  "allNonGetRequestsBlocked": true,
+  "scope": "Isolated unauthenticated hosted smoke check; no form submission/account mutation/OS installation."
+}

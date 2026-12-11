@@ -1,0 +1,11 @@
+# Exact blocked-analytics classification — awaiting approval
+
+The authorized diagnostic ran once. It captured one POST, origin`https://app.clipverti.com`, exact pathname`/cdn-cgi/rum`, resourceType`xhr`, navigation`false`. It was aborted, with zero runtime errors and zero form submissions. `production-request-diagnostic-result.json` preserves metadata only; no cookies, bodies, query strings or credentials were captured.
+
+Cloudflare's official [data collection docs](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) identify this same-origin path as the performance beacon endpoint for proxied sites. Its [endpoint reference](https://developers.cloudflare.com/fundamentals/reference/cdn-cgi-endpoint/) says `/cdn-cgi/` is Cloudflare-managed. Consulted2026-12-11. This supports classification of the observed request as analytics, not an app account mutation. The original four URLs were not recorded; do not claim they were individually proven identical or rewrite the failed receipt.
+
+Prepared exact diff`request-classification.proposed.diff`, full runner`check-production-browser-classification.proposed.cjs` and SHA256`request-classification-proposal.json`. No correction applied or retry run.
+
+With approval, apply only the browser fixture change: distinguish the exact observed analytics combination (POST, same origin, `/cdn-cgi/rum`, xhr, non-navigation) from unknown non-GET attempts. Record each category separately and abort every non-GET in both categories. Unknown non-GETs still fail the check. No permissive prefix match, external-origin exception, query/body logging or actual app requests. Application, Cloudflare configuration and telemetry settings remain unchanged.
+
+Run only one390px dark production smoke case with that corrected guard, preserving all appearance/label/layout checks. Reuse the four already-passing production rendering cases and nine GET probes; no broad matrix, redeploy or account action. If unknown requests or other assertions fail, retain result and stop. If it passes, close rollout verification with explicit evidence scope, update records and resume Task2.16. This does not claim all historical requests were retrospectively classified. Owner approval required by dev-prompt Error Recovery; original objective/ITERATE/gates unchanged.

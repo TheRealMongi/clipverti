@@ -26,5 +26,6 @@
   "deployed": true,
   "committedOrPushed": true,
   "rolloutEvidence": "../deployments/task-2.15/",
-  "productionBrowserGuardPending": true
+  "productionBrowserGuardPending": false,
+  "rolloutVerified": true
 }

@@ -1,0 +1,13 @@
+{
+  "target": "docs/deployments/task-2.15/check-production-browser.cjs",
+  "originalSHA256": "51e5112fcfb3c06a26afc27f8be764dd939ff0a9c40d65b2a3902ccf8ef44e36",
+  "proposedSHA256": "58b86ccb9dd0b19634994035530c21a1c20dec8d61e8abed4f9671914cfc6c30",
+  "applied": false,
+  "applicationChanges": false,
+  "scope": {
+    "width": 390,
+    "theme": "dark",
+    "attempts": 1
+  },
+  "allNonGetRequestsStillBlocked": true
+}
