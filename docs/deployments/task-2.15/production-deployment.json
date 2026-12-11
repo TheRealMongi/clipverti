@@ -1,0 +1,13 @@
+{
+  "environment": "production",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "worker": "clipverti-web-production",
+  "versionId": "d9ed0866-dfab-4f36-bb24-0b3072a4b473",
+  "implementationCommit": "01144859a2570ec7efd827461a0651f15a9e094b",
+  "workerRevision": "692c8c7892d60fdc",
+  "serviceWorkerSHA256": "34ea9368063600d0263814a02f22aa5d4b6b5cf4c18d072226a5bb711869c846",
+  "sameValidatedBuild": true,
+  "migrationApplied": false,
+  "secretsReplaced": false,
+  "deployExit": 0
+}

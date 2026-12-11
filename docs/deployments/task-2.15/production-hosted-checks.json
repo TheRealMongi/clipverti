@@ -1,0 +1,80 @@
+{
+  "environment": "production",
+  "baseUrl": "https://app.clipverti.com",
+  "passed": true,
+  "requests": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/api/health",
+      "bytes": 51,
+      "sha256": "d7e652ed7f1ba8748d1a39323a81ff056993a194ab9d05164e427e643332ba24",
+      "passed": true
+    },
+    {
+      "path": "/login",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/login",
+      "bytes": 16262,
+      "sha256": "d8729397fba984c9f81b9d3b694b07db311cee9a300e2e0a2dda587bb8799039",
+      "passed": true
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/manifest.webmanifest",
+      "bytes": 443,
+      "sha256": "fc6e109a766def76c7d0aa1bf52fb56255fe338bc5be7540f09ae4178ef26f71",
+      "passed": true
+    },
+    {
+      "path": "/offline",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/offline",
+      "bytes": 6136,
+      "sha256": "ab500f63047ea919aa91030493e1b349d0448de6a435b9d32d2f688982af1be4",
+      "passed": true
+    },
+    {
+      "path": "/sw.js",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/sw.js",
+      "bytes": 2620,
+      "sha256": "34ea9368063600d0263814a02f22aa5d4b6b5cf4c18d072226a5bb711869c846",
+      "passed": true
+    },
+    {
+      "path": "/icons/icon-192.png",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/icons/icon-192.png",
+      "bytes": 4150,
+      "sha256": "7c2934d679daf88eb45a96fe6b6c9f3cd93dcc4c7555caa55efd6de1937fba26",
+      "passed": true
+    },
+    {
+      "path": "/icons/icon-512.png",
+      "status": 200,
+      "finalUrl": "https://app.clipverti.com/icons/icon-512.png",
+      "bytes": 12191,
+      "sha256": "fe340bdc577834dff94651a0eea42d89562c6772402886421f998c633623f76d",
+      "passed": true
+    },
+    {
+      "path": "/api/auth/session",
+      "status": 401,
+      "finalUrl": "https://app.clipverti.com/api/auth/session",
+      "bytes": 13,
+      "sha256": "2e7fe66d0f26a4cc5aaad5f34dba496c7988c175f79b24dcfa414a1dba289c0a",
+      "passed": true
+    },
+    {
+      "path": "/api/account",
+      "status": 401,
+      "finalUrl": "https://app.clipverti.com/api/account",
+      "bytes": 39,
+      "sha256": "196957612d2b0ebd5863ede9cb5c4806c4541c78dc6ab3aeccdfbcbcbcaa50ac",
+      "passed": true
+    }
+  ],
+  "method": "GET only, verified TLS, descriptive user agent, isolated unauthenticated requests"
+}

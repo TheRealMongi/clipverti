@@ -22,7 +22,15 @@
   "ownedServersStopped": true,
   "isolatedContextsClosed": true,
   "realAccountOrEmailActions": false,
-  "deployed": false,
-  "committedOrPushed": false,
-  "limits": ["Current surfaces and representative compositions only", "Computed backgrounds/alpha, not imagery/pixel proof", "Physical devices Task2.17 pending", "Actual screen-reader and full WCAG certification not claimed", "Future screens need their own baseline checks"]
+  "deployed": true,
+  "committedOrPushed": true,
+  "limits": [
+    "Current surfaces and representative compositions only",
+    "Computed backgrounds/alpha, not imagery/pixel proof",
+    "Physical devices Task2.17 pending",
+    "Actual screen-reader and full WCAG certification not claimed",
+    "Future screens need their own baseline checks"
+  ],
+  "rolloutEvidence": "../deployments/task-2.15/",
+  "productionBrowserGuardPending": true
 }

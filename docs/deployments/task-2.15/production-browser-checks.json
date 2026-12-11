@@ -1,0 +1,49 @@
+{
+  "base": "https://app.clipverti.com",
+  "passed": false,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "passed": true,
+      "focusReturned": true,
+      "lang": "en",
+      "overflow": false,
+      "manifest": "/manifest.webmanifest",
+      "emailLabel": "Email address"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "passed": true,
+      "focusReturned": true,
+      "lang": "en",
+      "overflow": false,
+      "manifest": "/manifest.webmanifest",
+      "emailLabel": "Email address"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "passed": true,
+      "focusReturned": true,
+      "lang": "en",
+      "overflow": false,
+      "manifest": "/manifest.webmanifest",
+      "emailLabel": "Email address"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "passed": true,
+      "focusReturned": true,
+      "lang": "en",
+      "overflow": false,
+      "manifest": "/manifest.webmanifest",
+      "emailLabel": "Email address"
+    }
+  ],
+  "errors": [],
+  "mutations": 4,
+  "scope": "Isolated unauthenticated hosted smoke check; no form submission/account mutation/OS installation."
+}

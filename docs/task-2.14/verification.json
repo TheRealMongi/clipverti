@@ -15,9 +15,16 @@
     "finalBrowser": "final-browser-checks.json",
     "healthError": "health-error-check.json"
   },
-  "limits": ["English only", "Focused AST guard plus manual review, not dataflow proof", "Framework error/404 replacements deferred to Task2.18", "Local verification only"],
+  "limits": [
+    "English only",
+    "Focused AST guard plus manual review, not dataflow proof",
+    "Framework error/404 replacements deferred to Task2.18",
+    "Local verification only"
+  ],
   "ownedServersStopped": true,
   "isolatedContextsClosed": true,
-  "deployed": false,
-  "committedOrPushed": false
+  "deployed": true,
+  "committedOrPushed": true,
+  "rolloutEvidence": "../deployments/task-2.15/",
+  "productionBrowserGuardPending": true
 }

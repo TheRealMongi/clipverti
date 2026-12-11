@@ -1,0 +1,11 @@
+# Single hosted request diagnostic — pending approval
+
+Owner-approved Task2.15 marked complete; reviewed Task2.14–2.15 implementation committed/pushed as0114485. Existing validated artifact deployed preview-first, then production. Preview Worker version06b80a55-887e-44fa-80f0-0a87844c765f; productiond9ed0866-dfab-4f36-bb24-0b3072a4b473. No source rebuild, migration or secret replacement.
+
+Both environments pass all nine GET probes: health/login/manifest/offline/exact service-worker bytes/two icons/session401/account401. Preview's four responsive browser cases pass completely. Production's four rendering/menu/focus/label predicates pass with no runtime errors; its overall browser guard failed because it counted four non-GET attempts (one per case). The route handler aborted each attempt. It did not capture URLs or resource types, so the cause is unproven. No form submitted, account deleted, sign-in attempted or OS installation accepted. Do not report complete production-browser verification or whitelist an unknown endpoint.
+
+Per dev-prompt Error Recovery, stop further rollout/testing and ask owner input. No automatic rollback or second deployment: current production is healthy in the completed checks, and no app defect has been established. Keep original results unmodified.
+
+Prepared `production-request-diagnostic.proposed.cjs`: run once in an isolated390px dark context on production login, repeat only the safe appearance-menu operation and allow3seconds for page-generated requests. Record only method, origin, pathname, resource type and navigation flag for intercepted non-GETs; continue aborting all of them. Do not record query strings, bodies, cookies or credentials, and do not submit forms. Close context in finally. No app/config/dependency/cloud mutation, secret change or broad matrix rerun.
+
+Exit: identify whether the attempts are app mutations, security/bootstrap requests or telemetry; then propose the narrowest justified classification/test change or app fix for approval. Do not classify an endpoint based solely on its name, relax the block or rerun without evidence. Task2.16 remains next after rollout verification; full original goal and Task1ITERATE/Tasks4–6gate remain.
