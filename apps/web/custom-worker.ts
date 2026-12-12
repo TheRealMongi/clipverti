@@ -6,6 +6,10 @@ import {
   accountDeletionService,
 } from "./src/lib/account/deletion";
 import { deletionEnabled } from "./src/lib/account/handler";
+import {
+  sweepProjectUploads,
+  type ProjectWorkEnvironment,
+} from "./src/lib/projects/work";
 
 interface WorkerContext {
   waitUntil(promise: Promise<unknown>): void;
@@ -25,5 +29,6 @@ export default {
   },
   async scheduled(_event: unknown, env: WorkerEnvironment) {
     if (deletionEnabled(env)) await accountDeletionService(env).sweep();
+    await sweepProjectUploads(env as unknown as ProjectWorkEnvironment);
   },
 };

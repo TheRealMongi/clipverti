@@ -1,0 +1,18 @@
+{
+  "applied": false,
+  "files": [
+    {
+      "file": "apps/web/src/components/uploads/PlatformPicker.tsx",
+      "sha256Before": "4a408b3e11ceb48461ccdaca4c650b434bddda834b89f3c7e0f13247eff2592b",
+      "sha256After": "12e6e4ec65ac96eaca0421a75f3c974a71156833459694526b9f3d19f3dcd2b1"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "c72f037dfdef8a294991d67d17819eebdbe8239123af9f225e193f775311a2d3",
+      "sha256After": "fd3b70c60d45ae497e3ade3daf7561a4a59f0eaac71d271176c605b90871cbc4"
+    }
+  ],
+  "observed": "pnpm check22352 exits1 at lint:one noDescendingSpecificity warning for .platform-range-fields > div against an unrelated PWA drawer div selector. Types/tests not reached.",
+  "change": "Give the two Advanced length-input containers explicit platform-range-field classes and use that class in CSS; same styles, layout, controls and request behavior.",
+  "next": "Apply this exact correction, format affected files and resume validation."
+}

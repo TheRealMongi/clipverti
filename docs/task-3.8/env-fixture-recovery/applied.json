@@ -1,0 +1,9 @@
+{
+  "applied": true,
+  "file": "apps/web/src/lib/projects/selection.test.ts",
+  "sha256Before": "37c2915259e531d3ee09b4c80a84d639408417ad6e549452afc11efefc5f8f1d",
+  "sha256After": "08fee55a3f131670c06df6b072221fa5eb7c4962003b97e2ab148684215351e1",
+  "observed": "TS2353 at selection.test.ts327:the fresh inline environment object includes PROJECTS_ENABLED outside the narrow ProjectsEnvironment parameter type. Lint/format and shared/service types pass; tests not reached.",
+  "change": "Name the identical feature-disabled fixture in a local variable before passing it. Structural typing retains its real environment fields without an excess-property literal error. Same values, assertion and production code.",
+  "next": "Apply exact test-only correction, format the file and resume local validation."
+}

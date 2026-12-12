@@ -7,7 +7,10 @@
     "typecheck:package": "tsc --noEmit --project tsconfig.json"
   },
   "exports": {
-    "./media-probe": "./src/media-probe.ts"
+    "./media-probe": "./src/media-probe.ts",
+    "./presets/platforms": "./src/presets/platforms.ts",
+    "./presets/selection": "./src/presets/selection.ts",
+    "./credits": "./src/credits.ts"
   },
   "dependencies": {
     "zod": "4.1.12"

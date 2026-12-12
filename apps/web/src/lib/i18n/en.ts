@@ -2,6 +2,140 @@ export const EN_LANGUAGE = "en";
 export const EN_LOCALE = "en-US";
 
 export const en = {
+  quoteLoading: "Checking cost and balance…",
+  quoteUnavailable:
+    "We could not check the cost and your balance. Please try again.",
+  quoteRate: "Please wait before checking your balance again.",
+  quoteRefresh: "Refresh",
+  quoteRetry: "Try again",
+  quoteRegion: "Processing cost and balance",
+  quoteNoCharge: "No credits charged.",
+  quoteCovered: "Your balance covers this video.",
+  quotePolicy:
+    "Billed by the second, rounded up to the next second. One credit is one source minute.",
+  quoteFullSource: "Based on the full source video.",
+  quoteShort: "More credits needed.",
+  quoteRequired: (amount: string) => `${amount} needed`,
+  quoteBalance: (amount: string) => `Your balance: ${amount}`,
+  quoteMissing: (amount: string) => `You need ${amount} more.`,
+  platformPickerTitle: "Choose your platforms",
+  platformPickerSubtitle: "Your video is ready. Choose where to share it.",
+  platformPickerLegend: "Where will you share?",
+  platformPickerHint:
+    "Choose the platforms you use. We’ll handle the settings.",
+  platformChooseOne: "Choose at least one platform to continue.",
+  platformChoicesSaved: "Choices saved. Clip processing has not started.",
+  platformChoicesSaving: "Saving your choices…",
+  platformChoicesLoading: "Loading your choices…",
+  platformSettingsUnavailable:
+    "We could not load your choices. Check your connection and try again.",
+  platformSettingsSaveFailed:
+    "We could not confirm that your choices were saved. Reload the saved choices before editing again.",
+  platformSettingsConflict:
+    "These choices changed on another device. Reload the saved choices before editing again.",
+  platformSettingsInvalid:
+    "Check the platforms and use whole numbers within the shown limits.",
+  platformReloadChoices: "Reload saved choices",
+  platformVideoNotReady: "Finish the video check before choosing platforms.",
+  platformBackToVideo: "Back to video",
+  platformChooseAction: "Choose platforms",
+  platformAdvanced: "Advanced",
+  platformAdvancedHint: "Automatic settings work without changes.",
+  platformCustom: "Choose clip length and number",
+  platformAutomaticHint: "Leave this off to use automatic settings.",
+  platformMinimum: "Shortest clip (seconds)",
+  platformMaximum: "Longest clip (seconds)",
+  platformRequestedCount: "Requested number of clips",
+  platformCountHint:
+    "The final number depends on suitable moments in your video.",
+  platformDone: "Done",
+  platformAdvancedInvalid:
+    "Use whole seconds within the shown range, with the shortest no longer than the longest. Keep the requested count within the shown limits.",
+  platformPresetChanged:
+    "The platform recommendations have changed. Review them before saving your choices.",
+  platformAutomaticSummary: "Automatic settings",
+  platformCustomSummary: "Custom settings",
+  platformTikTokMark: "T",
+  platformInstagramMark: "IG",
+  platformFacebookMark: "f",
+  platformYouTubeMark: "YT",
+  platformXMark: "X",
+  platformLinkedInMark: "in",
+  platformRecommendation: (min: string, max: string, ratio: string) =>
+    `Recommended: ${min}–${max} seconds · ${ratio}`,
+  platformRangeHint: (min: string, max: string) =>
+    `Choose between ${min} and ${max} seconds.`,
+  platformCountLimits: (min: string, max: string) =>
+    `Request ${min}–${max} clips.`,
+  platformTikTok: "TikTok",
+  platformInstagramReels: "Instagram Reels",
+  platformFacebook: "Facebook",
+  platformYouTubeShorts: "YouTube Shorts",
+  platformX: "X",
+  platformLinkedIn: "LinkedIn",
+  projectUnavailable:
+    "Projects are unavailable right now. Please try again shortly.",
+  projectSaving: "Saving your project…",
+  projectUntitled: "Untitled video",
+  projectRate: "Please wait before checking your projects again.",
+  projectSessionLoading: "Checking your sign-in…",
+  projectSessionFailed: "We could not check your sign-in. Please try again.",
+  projectLoading: "Opening your project…",
+  projectMissing: "Project not found",
+  projectLoadFailed: "Could not open this project",
+  projectMissingHint:
+    "This project may no longer be available. Open Projects to see your saved videos.",
+  projectLoadFailedHint: "Check your connection and try again.",
+  projectLoadingHint: "Getting the latest saved status.",
+  projectSavedSubtitle: "Your original video and its latest saved status.",
+  projectWaitingHint:
+    "Your project is saved and waiting for its video check. You can leave and return from Projects. Checks start in turn; waiting may take several minutes.",
+  projectCheckingHint:
+    "Checking your original video. You can leave and return from Projects.",
+  projectCheckingLabel: "Checking your video",
+  projectCheckedHint:
+    "Your video passed its upload check. Clip processing has not started.",
+  projectRejected: "Video not accepted",
+  projectContactSupport: "Contact support",
+  projectUnconfirmedHint:
+    "We could not confirm the video check. Contact support before trying again so work is not repeated.",
+  projectOriginal: "Original video",
+  projectAnotherUpload: "Upload another video",
+  projectBack: "Back to projects",
+  projectDetails: "Video details",
+  projectSavedDate: "Saved",
+  projectSourceSize: "File size",
+  projectDurationLabel: "Duration",
+  projectOtherDevice:
+    "Sign in on another device to see this same saved project.",
+  projectWaiting: "Waiting to check",
+  projectChecked: "Video checked",
+  projectUnconfirmed: "Check not confirmed",
+  projectSaveAction: "Save project",
+  projectSaveFailed:
+    "We could not confirm your project was saved. Try Save project again; your uploaded parts are kept.",
+  projectContinue: "Continue to your workspace",
+  projectListTitle: "Your projects",
+  projectListSubtitle: "Your original videos and their saved status.",
+  projectNew: "New video",
+  projectSearch: "Search projects",
+  projectListLoading: "Loading your projects…",
+  projectListFailed:
+    "We could not load your projects. Check your connection and try again.",
+  projectListEmpty: "Your videos start here",
+  projectListEmptyHint: "Upload a video to save your first project.",
+  projectNoMatches: "No matching projects",
+  projectNoMatchesHint: "Try a different search or clear the search field.",
+  projectOpen: "Open project",
+  projectLoadMore: "Load more projects",
+  projectMoreFailed: "We could not load more projects. Try again.",
+  projectUploadTitle: "Choose your video",
+  projectUploadSubtitle:
+    "Upload an MP4 or MOV video up to 5 GB and 90 minutes.",
+  projectSeconds: (value: string) =>
+    `${value} ${value === "1" ? "second" : "seconds"}`,
+  projectMinutes: (value: string) =>
+    `${value} ${value === "1" ? "minute" : "minutes"}`,
   accountRetryRequest: "Try again",
   accountSettings: "Account settings",
   accountTitle: "Your account",
@@ -148,7 +282,7 @@ export const en = {
   shellYourAccount: "Your account",
   shellBuyCredits: "Buy credits",
   shellCreditBalance: (credits: number) =>
-    `${new Intl.NumberFormat(EN_LOCALE).format(credits)} ${credits === 1 ? "credit" : "credits"}`,
+    `${new Intl.NumberFormat(EN_LOCALE, { maximumFractionDigits: 4 }).format(credits)} ${credits === 1 ? "credit" : "credits"}`,
   shellLoadingCredits: "Loading credits",
   shellBalanceUnavailable: "Credits balance unavailable",
   shellSignOut: "Sign out",

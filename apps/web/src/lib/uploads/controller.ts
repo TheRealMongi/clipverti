@@ -6,10 +6,14 @@ import {
 } from "./resumable";
 import { type UploadCheckpoint, UploadFailure } from "./resumable-state";
 import { selectedVideo } from "./selection";
+import { z } from "zod";
+import { readProjectJson } from "../projects/client";
 
 export interface UploadView {
   loading: boolean;
   active: boolean;
+  saving: boolean;
+  projectId: string | null;
   removing: boolean;
   error: string;
   records: UploadCheckpoint[];
@@ -21,6 +25,8 @@ export class UploadController {
   private view: UploadView = {
     loading: true,
     active: false,
+    saving: false,
+    projectId: null,
     removing: false,
     error: "",
     records: [],
@@ -34,7 +40,9 @@ export class UploadController {
   private file: File | undefined;
   private fileRequest: string | undefined;
   private readonly abort = new AbortController();
-  constructor(options: ResumableOptions) {
+  constructor(
+    private readonly options: ResumableOptions & { completeProjects?: boolean },
+  ) {
     this.uploader = new ResumableUploader({
       ...options,
       onProgress: (event) => {
@@ -76,6 +84,7 @@ export class UploadController {
     if (
       this.stopped ||
       this.view.active ||
+      this.view.saving ||
       this.view.removing ||
       this.view.loading
     )
@@ -100,8 +109,11 @@ export class UploadController {
       progress: null,
     });
     try {
-      if (requestId) await this.uploader.resume(requestId, chosen.file);
-      else await this.uploader.start(chosen.file);
+      const result = requestId
+        ? await this.uploader.resume(requestId, chosen.file)
+        : await this.uploader.start(chosen.file);
+      if (this.options.completeProjects)
+        await this.saveParts(result.requestId, result.parts);
     } catch (error) {
       this.update({
         error:
@@ -109,7 +121,7 @@ export class UploadController {
             ? ""
             : error instanceof UploadFailure
               ? error.message
-              : t("uploadUnavailable"),
+              : t(this.view.saving ? "projectSaveFailed" : "uploadUnavailable"),
       });
     } finally {
       if (!this.stopped) {
@@ -118,12 +130,71 @@ export class UploadController {
         } catch {
           this.update({ error: t("uploadProgressStorage") });
         }
-        this.update({ active: false });
+        this.update({ active: false, saving: false });
       }
     }
   }
   pause() {
     this.uploader.pause();
+  }
+  private async saveParts(
+    requestId: string,
+    parts: { partNumber: number; etag: string }[],
+  ) {
+    this.update({ active: false, saving: true, error: "" });
+    const response = await fetch("/api/uploads/complete", {
+      method: "POST",
+      credentials: "same-origin",
+      cache: "no-store",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ requestId, parts }),
+      signal: AbortSignal.any([this.abort.signal, AbortSignal.timeout(30000)]),
+    });
+    if (!response.ok)
+      throw new UploadFailure(
+        response.status === 401 || response.status === 403 ? "auth" : "http",
+        response.status,
+      );
+    const saved = z
+      .object({ projectId: z.uuid() })
+      .strict()
+      .parse(await readProjectJson(response));
+    await this.uploader.forget(requestId);
+    this.file = undefined;
+    this.fileRequest = undefined;
+    this.update({
+      projectId: saved.projectId,
+      records: this.view.records.filter((r) => r.requestId !== requestId),
+    });
+  }
+  async save(requestId: string) {
+    if (
+      !this.options.completeProjects ||
+      this.stopped ||
+      this.view.active ||
+      this.view.saving ||
+      this.view.removing
+    )
+      return;
+    const record = this.view.records.find(
+      (r) => r.requestId === requestId && r.state === "parts_uploaded",
+    );
+    if (!record) return;
+    try {
+      await this.saveParts(
+        requestId,
+        record.completed.map(({ partNumber, etag }) => ({ partNumber, etag })),
+      );
+    } catch (error) {
+      this.update({
+        error:
+          error instanceof UploadFailure
+            ? error.message
+            : t("projectSaveFailed"),
+      });
+    } finally {
+      this.update({ saving: false });
+    }
   }
   canResume(id: string) {
     return !!this.file && this.fileRequest === id;
@@ -133,7 +204,13 @@ export class UploadController {
       await this.choose([this.file], id);
   }
   async remove(id: string) {
-    if (this.stopped || this.view.active || this.view.removing) return;
+    if (
+      this.stopped ||
+      this.view.active ||
+      this.view.saving ||
+      this.view.removing
+    )
+      return;
     this.operation++;
     this.update({ removing: true, error: "" });
     try {

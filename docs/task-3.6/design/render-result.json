@@ -1,0 +1,536 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "state": "list",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Projects",
+      "buttons": [
+        {
+          "text": "New project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-light-list.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "state": "checking",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-light-checking.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "state": "checked",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-light-checked.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "state": "rejected",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Upload another video",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-light-rejected.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "state": "unconfirmed",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Contact support",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-light-unconfirmed.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "state": "list",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Projects",
+      "buttons": [
+        {
+          "text": "New project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-dark-list.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "state": "checking",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-dark-checking.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "state": "checked",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-dark-checked.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "state": "rejected",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Upload another video",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-dark-rejected.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "state": "unconfirmed",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Contact support",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/1440-dark-unconfirmed.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "state": "list",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Projects",
+      "buttons": [
+        {
+          "text": "New project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-light-list.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "state": "checking",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-light-checking.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "state": "checked",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-light-checked.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "state": "rejected",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Upload another video",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-light-rejected.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "state": "unconfirmed",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Contact support",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-light-unconfirmed.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "state": "list",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Projects",
+      "buttons": [
+        {
+          "text": "New project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        },
+        {
+          "text": "Open project",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-dark-list.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "state": "checking",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-dark-checking.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "state": "checked",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Back to projects",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-dark-checked.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "state": "rejected",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Upload another video",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-dark-rejected.png"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "state": "unconfirmed",
+      "passed": true,
+      "overflow": false,
+      "font": true,
+      "heading": "Creative journeys",
+      "buttons": [
+        {
+          "text": "Back to projects",
+          "height": 48
+        },
+        {
+          "text": "Contact support",
+          "height": 48
+        }
+      ],
+      "cardOverflow": false,
+      "screenshot": "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.6/design/screens/390-dark-unconfirmed.png"
+    }
+  ],
+  "pageErrors": [],
+  "unexpectedRequests": [],
+  "serviceCalls": 0
+}

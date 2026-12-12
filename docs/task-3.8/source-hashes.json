@@ -1,0 +1,17 @@
+{
+  "packages/shared/src/presets/selection.ts": "950f49bce07ed6dbb023d4c517c5c7c30a8caaba92b15ca87d3e96ae1318740f",
+  "packages/shared/src/presets/selection.test.ts": "2f9987e0e21394478bae7aa50445b1809dca197747d81a8169c54dcdadbbb7d3",
+  "packages/shared/package.json": "9b49a3668e4597accd60c3f6b16c56b51a5511e38b5869e4aef3b60cc66fbf96",
+  "apps/web/migrations/0007_project_selection.sql": "661f59d151a50720722830ca9beacfb94f66050f32f5de58297d2489662dffdc",
+  "apps/web/src/lib/auth/test-database.ts": "b8241ed0f7b2af6f234681805cb50e4e36d622ac59825d984810691504044264",
+  "apps/web/src/lib/projects/client.ts": "44068981547fc848bdfcd754cce456434b8e246c9247edb7de3ae36566282e76",
+  "apps/web/src/lib/projects/selection.ts": "58609d656520bad187847da12e07960f727af92e38e8b6f63d3597d35f1f1288",
+  "apps/web/src/lib/projects/selection.test.ts": "55d7c3443746bad8226d1ea92ee9dce42d93b3571b5b0241506c4819b227530f",
+  "apps/web/src/lib/i18n/en.ts": "dcc832bb072799847c99f0835d8918bcf22dd637fd1b544b7d4ff316f0981d3d",
+  "apps/web/src/components/uploads/PlatformPicker.tsx": "b023d47355cc8f049721df356f793b85a60303559cc58917508d6da28847a9e5",
+  "apps/web/src/components/projects/ProjectPlatforms.tsx": "60237558518d9e1e89b792ff4cfd804cb79033ea6f35f6146ab73116841db64e",
+  "apps/web/src/components/projects/ProjectDetail.tsx": "4df4d611562721f83b77c9388052554090dc61082ea178bcdfcf27479e224938",
+  "apps/web/src/app/api/projects/[projectId]/settings/route.ts": "e0b3b804f195d0c9e44fbeaa68818d484eb2156c9891ebda16535ce0f179327f",
+  "apps/web/src/app/projects/[projectId]/platforms/page.tsx": "65140dbc2af3d9e9d40f7f004554801f3bce62ec98cd23a1c2d4a283ee6aedd1",
+  "apps/web/src/app/globals.css": "8574d2f0962d0fc5d24591394c231a2db717af0b39b67ab74b9781e44c25773f"
+}

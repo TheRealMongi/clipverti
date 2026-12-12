@@ -1,0 +1,31 @@
+--- apps/web/src/components/uploads/PlatformPicker.tsx
++++ apps/web/src/components/uploads/PlatformPicker.tsx
+@@ -105,7 +105,7 @@
+       </Label>
+       <p>{t("platformAutomaticHint")}</p>
+       <div className="platform-range-fields">
+-        <div>
++        <div className="platform-range-field">
+           <Label htmlFor={`${prefix}-minimum`}>{t("platformMinimum")}</Label>
+           <Input
+             id={`${prefix}-minimum`}
+@@ -121,7 +121,7 @@
+             onChange={(e) => edit("minimum", e.target.value)}
+           />
+         </div>
+-        <div>
++        <div className="platform-range-field">
+           <Label htmlFor={`${prefix}-maximum`}>{t("platformMaximum")}</Label>
+           <Input
+             id={`${prefix}-maximum`}
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css
+@@ -1309,7 +1309,7 @@
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: calc(var(--spacing) * 4);
+ }
+-.platform-range-fields > div {
++.platform-range-field {
+   display: grid;
+   gap: calc(var(--spacing) * 3);
+ }

@@ -1,0 +1,13 @@
+# Task3.8 completion review
+
+Owner explicitly approved local implementation completion on2026-12-12. Task3.8 is checked complete; hosted activation remains separate.
+
+Delivered platform checkbox cards from the shared verified presets; automatic settings and a closed Advanced dialog on desktop/bottom sheet on phone. The approved typed-number layout validates20–90second ranges and1–10requested clips. Labels are drawn from the English catalog. Counts remain requests, not output guarantees. Desktop source/choices columns and the focused phone step reuse approved Task3.1 layouts.
+
+Project choices persist in owner-bound ProjectSelection with preset version and optimistic revision. Source readiness, origin, session, account deletion, payload validation and user/network rate limits are checked server-side; actual writes recheck readiness and authorization. Stale edits cannot overwrite another device. Failed/unknown saves expose Reload saved choices. No credits, rights, jobs or processing effects are created.
+
+Evidence: final tracked check66975exited0 with378tests/28files,29newselection/settingscases pluslint/format/allstrict types. Four desktop/phone×theme runtime cases and24screens pass:keyboardcards,closedautomaticAdvanced,focus trap/Escapereturn,invalid/custom values,Back/reloadpersistence,second-context409/reload,503recoveryandforeign404. All measured essential controls48px; no overflow,pageerrors orunexpected service requests. Copyaudit117files and52contrastpairs pass. DesktopLightempty andphoneDarkcustom images manually reviewed; full-page fixed-nav capture reflects viewport scroll position. Browser APIs were intercepted synthetic; SQLite/backend races tested separately. Final tracked-PTY Worker build53293 exited0 with oneCPU worker/1536MBNodeheap and PWA cachea64214b489df4aee. All15application source hashes remain unchanged after build.
+
+Application files are listed in changed-files.json with15sourcehashes in source-hashes.json. Newfiles include shared selection.ts/tests,ProjectSelectionmigration0007,ownedsettingsAPI/handler/tests,PlatformPicker,ProjectPlatforms and its page. Existing package export,catalog,ProjectDetail,return-path guard,testmigrationloaderandstylesupdated. See implementation-review.md for full decisions and data boundaries.
+
+No hosted migration/service activation,user-media upload,paid/providercall,commit/pushordeployment. Preview needs0006+0007; production0005+0006+0007beforeactivation,withthefullprobeconfiguration. Hosted rollout remains separate; Task3.9cost displayand3.11rights/Generateguardsremaintheirassignedwork. Task1ITERATE/Tasks4–6gate unchanged. iPhonephysical testing remains deferred; this is phone viewport emulation.

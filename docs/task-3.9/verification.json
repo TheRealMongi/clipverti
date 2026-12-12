@@ -1,0 +1,91 @@
+{
+  "task": "3.9",
+  "status": "owner_approved_complete",
+  "checkedComplete": true,
+  "requirements": [
+    "Req47 preparation",
+    "Req45/50 units and ledger"
+  ],
+  "ownerPolicy": {
+    "approved": "2026-12-12",
+    "oneCreditSeconds": 60,
+    "rounding": "up-to-next-second",
+    "version": "source-second-v1",
+    "integerAccounting": true,
+    "displayFractionDigits": 4
+  },
+  "strictChecks": {
+    "session": 93078,
+    "exitCode": 0,
+    "tests": 428,
+    "testFiles": 30,
+    "newCreditCases": 50,
+    "lint": true,
+    "format": true,
+    "allStrictTypes": true
+  },
+  "browser": {
+    "passed": true,
+    "cases": 4,
+    "screenshots": 24,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "desktopWidth": 1440,
+    "phoneWidth": 390,
+    "checks": [
+      "loading not zero",
+      "one-second shortfall",
+      "same header/footer units",
+      "genuine zero",
+      "error retry",
+      "owner/project-bound response",
+      "footer focus clearance",
+      "source cost independent of platforms/count",
+      "reload",
+      "quarter-credit price",
+      "foreign/unready quote absent"
+    ],
+    "unexpectedRequests": 0,
+    "externalServiceCalls": 0,
+    "scope": "Real components; synthetic intercepted service replies; backend money/access verified in real local SQLite."
+  },
+  "audits": {
+    "copyPassed": true,
+    "copyFiles": 121,
+    "contrastPassed": true,
+    "contrastPairs": 52
+  },
+  "nativeBuild": {
+    "session": 62962,
+    "status": "passed",
+    "cpuWorkers": 1,
+    "nodeHeapMB": 1536,
+    "deployment": false,
+    "exitCode": 0,
+    "pwaCacheRevision": "a8c3fb84233fc64f"
+  },
+  "sourceHashCount": 15,
+  "sourceHashesMatchFinalCheck": true,
+  "effects": {
+    "job": false,
+    "hold": false,
+    "debit": false,
+    "trialGrant": false,
+    "consent": false,
+    "migration": false,
+    "hostedActivation": false,
+    "providerOrMediaUpload": false,
+    "commitPushDeploy": false
+  },
+  "limitations": [
+    "Read-only quote is a snapshot, not reservation or job-start permission.",
+    "Future atomic credit checks/holds/start enforcement remain assigned later tasks.",
+    "Purchased packs/trial access are not activated here.",
+    "Phone tests are browser viewports; physical iPhone remains deferred."
+  ],
+  "requiresOwnerCompletionApproval": false,
+  "sourceHashesMatchAfterBuild": true,
+  "ownerCompletionApproval": "2026-12-12"
+}

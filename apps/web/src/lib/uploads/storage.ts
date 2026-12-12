@@ -10,7 +10,10 @@ import {
 export interface UploadStorage extends DeletionStorage {
   createMultipartUpload(
     key: string,
-    options: { httpMetadata: { contentType: string } },
+    options: {
+      httpMetadata: { contentType: string };
+      customMetadata?: Record<string, string>;
+    },
   ): Promise<{ key: string; uploadId: string; abort(): Promise<void> }>;
   resumeMultipartUpload(
     key: string,

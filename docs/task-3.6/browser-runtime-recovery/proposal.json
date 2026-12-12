@@ -1,0 +1,18 @@
+{
+  "applied": false,
+  "file": "docs/task-3.6/runtime/browser.cjs",
+  "sha256Before": "428025ea2a429ff29b96b537b77542f4458b6e7565cceb658ba61187b888ed16",
+  "sha256After": "5bdc0cab59d8c2658353c317768cb48e176c11c4d8a55ac4d46ce4becb640a6e",
+  "serverTarget": "docs/task-3.6/runtime/serve.py",
+  "serverSha256": "495093e266cb919a0c845f67e8c3e6f55bdd9bc09a7d96e13c45babd7ddf286d",
+  "diagnostic": {
+    "URL": "function",
+    "Buffer": "function",
+    "require": "undefined",
+    "setTimeout": "function",
+    "process": "undefined",
+    "browserAvailable": true
+  },
+  "change": "Import-free equivalent strict assertions; use an explicitly tracked loopback-only static server for existing public fixture assets. API and storage requests remain synthetic intercepted, same browser assertions. Server exposes only .cache/task-3.6-runtime, refuses traversal/directory listing, no secrets/source files.",
+  "observed": "ERR_VM_DYNAMIC_IMPORT_CALLBACK_MISSING before context creation."
+}

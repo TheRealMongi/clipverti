@@ -23,7 +23,9 @@
     "TAKEDOWN_EMAIL": "takedown@clipverti.com",
     "GOOGLE_SIGN_IN_ENABLED": "false",
     "ACCOUNT_DELETION_ENABLED": "false",
-    "UPLOADS_ENABLED": "false"
+    "UPLOADS_ENABLED": "false",
+    "PROJECTS_ENABLED": "false",
+    "PROBE_ENABLED": "false"
   },
   "env": {
     "preview": {
@@ -41,6 +43,8 @@
         "GOOGLE_AUTH_DIAGNOSTICS": "false",
         "ACCOUNT_DELETION_ENABLED": "true",
         "UPLOADS_ENABLED": "true",
+        "PROJECTS_ENABLED": "false",
+        "PROBE_ENABLED": "false",
         "R2_ACCOUNT_ID": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
         "R2_UPLOAD_BUCKET": "clipverti-media-preview"
       },
@@ -81,7 +85,9 @@
         "TAKEDOWN_EMAIL": "takedown@clipverti.com",
         "GOOGLE_SIGN_IN_ENABLED": "true",
         "ACCOUNT_DELETION_ENABLED": "true",
-        "UPLOADS_ENABLED": "false"
+        "UPLOADS_ENABLED": "false",
+        "PROJECTS_ENABLED": "false",
+        "PROBE_ENABLED": "false"
       },
       "d1_databases": [
         {

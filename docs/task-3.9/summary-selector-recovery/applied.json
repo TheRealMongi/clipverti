@@ -1,0 +1,18 @@
+{
+  "applied": true,
+  "files": [
+    {
+      "file": "apps/web/src/components/credits/CreditSummary.tsx",
+      "sha256Before": "ae91eb2f01df275c05a15242881df7288167ac2243273f530fba4554b685d8ca",
+      "sha256After": "daf0d1a5c313db5dbf8ff6861a89225a817c35b6c599ca13a38b69dc66efe7d7"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "33eeb862afbb7a4ae1321f4085de2c9cf1865c38fd9f6c4dd03783633c54fdb4",
+      "sha256After": "6b4bf4b8ba470b95607d00ff01aae75fc43ed54a25f106b63803384e56238606"
+    }
+  ],
+  "observed": "Initial pnpm check19526exits1atlint:one noDescendingSpecificity warning for .credit-summary p against .platform-picker >p:last-child. Types/tests not reached.",
+  "change": "Explicit credit-summary-detail /credit-summary-note classes on existing text elements and matching CSS. Same values/layout; no monetary arithmetic, API, units or behavior changes.",
+  "next": "Apply exact two-file correction, format affected files and resume local validation."
+}

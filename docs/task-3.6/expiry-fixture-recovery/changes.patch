@@ -1,0 +1,13 @@
+--- apps/web/src/lib/projects/projects.test.ts
++++ apps/web/src/lib/projects/projects.test.ts
+@@ -323,7 +323,9 @@
+     ).toBe(415);
+   });
+   it("does not create a project for expired or cancelled uploads", async () => {
+-    db.sqlite.prepare("UPDATE UploadSession SET expires_at=?").run(now - 1);
++    db.sqlite
++      .prepare("UPDATE UploadSession SET created_at=?1,expires_at=?2")
++      .run(now - 86_400_001, now - 1);
+     expect((await complete()).status).toBe(409);
+     expect(count("Project")).toBe(0);
+     db.sqlite

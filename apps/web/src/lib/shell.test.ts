@@ -138,3 +138,28 @@ describe("centering a focused control's related region", () => {
     },
   );
 });
+
+describe("live integer-second credit balance presentation", () => {
+  it("converts ledger seconds rather than labelling them whole credits", () => {
+    expect(
+      balancePresentation({ status: "ready", creditSeconds: 60 }).text,
+    ).toBe("1 credit");
+    expect(
+      balancePresentation({ status: "ready", creditSeconds: 75 }).text,
+    ).toBe("1.25 credits");
+    expect(
+      balancePresentation({ status: "ready", creditSeconds: 61 }).text,
+    ).toBe("1.0167 credits");
+    expect(
+      balancePresentation({ status: "ready", creditSeconds: 0 }).text,
+    ).toBe("0 credits");
+  });
+  it.each([-1, 0.1, Number.NaN, Number.MAX_SAFE_INTEGER + 1])(
+    "rejects invalid source-second balance %s",
+    (creditSeconds) => {
+      expect(
+        balancePresentation({ status: "ready", creditSeconds }).status,
+      ).toBe("unavailable");
+    },
+  );
+});

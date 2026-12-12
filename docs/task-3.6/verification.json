@@ -1,0 +1,59 @@
+{
+  "task": "3.6",
+  "status": "owner_approved_local_implementation_complete",
+  "checkedComplete": true,
+  "testEvidence": {
+    "session": 58738,
+    "exitCode": 0,
+    "tests": 332,
+    "files": 25,
+    "lint": true,
+    "format": true,
+    "strictTypesAllPackages": true,
+    "previousCleanSession": 44822,
+    "earlierNoninteractiveTerminal": {
+      "session": 12683,
+      "exitCode": 143,
+      "retainedWithoutAttributingSignalSender": true
+    }
+  },
+  "browser": {
+    "passed": true,
+    "viewportThemeCases": 4,
+    "screenshots": 28,
+    "syntheticUploads": 4,
+    "externalServiceCalls": 0,
+    "sameAccountTwoContexts": true,
+    "foreignAccountNeutral404": true,
+    "controlsPx": 48
+  },
+  "copyAudit": {
+    "passed": true,
+    "files": 112
+  },
+  "accessibilityTokenAudit": {
+    "passed": true
+  },
+  "workerBuild": {
+    "passed": true,
+    "session": 2184,
+    "exitCode": 0,
+    "nodeHeapMB": 1536,
+    "cpus": 1,
+    "pwaCacheRevision": "ed1027998a36b947"
+  },
+  "sourceHashCount": 35,
+  "sourceHashesUnchangedAfterBuild": true,
+  "hostedActivation": false,
+  "productionDeployment": false,
+  "requiresOwnerCompletionApproval": false,
+  "limitations": [
+    "Cron handles one check per10minute tick; backlog can wait longer.",
+    "Hosted migrations/configuration and CPU service activation are not performed.",
+    "Metadata plus decoded first-frame inspection is not a full corruption scan.",
+    "No clip generation, rights/job/credit effects or Tasks4\u20136 work.",
+    "Phone browser emulation, not physical iPhone testing."
+  ],
+  "sourceHashesUnchangedAfterFinalCheck": true,
+  "ownerApprovedDate": "2026-12-12"
+}

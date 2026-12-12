@@ -1,0 +1,31 @@
+--- docs/task-3.6/runtime/browser.cjs
++++ docs/task-3.6/runtime/browser.cjs
+@@ -1,6 +1,6 @@
+ async page=>{
+- const fs=await import('node:fs/promises'),path=await import('node:path'),assert=(await import('node:assert/strict')).default;
+- const root='/media/dlaminimongi/Storage/devs/clipverti',build=path.join(root,'.cache/task-3.6-runtime'),origin='http://127.0.0.1:8793',id='aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',storageOrigin=`https://${'1'.repeat(32)}.r2.cloudflarestorage.com`;
++ const assert={equal(actual,expected){if(actual!==expected)throw Error(`Expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);},ok(value){if(!value)throw Error('Expected truthy assertion');},deepEqual(actual,expected){if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error(`Unequal values: ${JSON.stringify(actual)} / ${JSON.stringify(expected)}`);}};
++ const root='/media/dlaminimongi/Storage/devs/clipverti',origin='http://127.0.0.1:8793',id='aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',storageOrigin=`https://${'1'.repeat(32)}.r2.cloudflarestorage.com`;
+  const browser=page.context().browser(),results=[],errors=[],unexpected=[];let calls={uploads:0,parts:0,completions:0};
+  const contexts=[];
+  try{
+@@ -24,16 +24,15 @@
+      }
+      if(u.pathname.startsWith('/api/projects/'))return owner==='creator-a'&&saved&&u.pathname.endsWith('/'+id)?json({project:saved}):json({error:'Not found'},404);
+      if(u.pathname.startsWith('/api/')){unexpected.push(u.pathname);return r.abort();}
+-     let file=u.pathname.startsWith('/assets/')||u.pathname.startsWith('/brand/')||u.pathname.startsWith('/icons/')?path.join(build,u.pathname):path.join(build,'index.html');
+-     assert.ok(file.startsWith(build+'/'));
+-     try{const body=await fs.readFile(file),ext=path.extname(file),contentType={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.svg':'image/svg+xml','.png':'image/png'}[ext]||'application/octet-stream';return r.fulfill({status:200,body,contentType});}catch(e){unexpected.push(u.pathname);return r.abort();}
++     if(method==='GET')return r.continue();
++     unexpected.push(method+' '+u.pathname);return r.abort();
+     });return c;
+    };
+    const c=await setup(),p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));
+    const screenshot=async(state)=>{
+     await p.evaluate(()=>document.fonts.ready);const measurements=await p.evaluate(()=>({theme:document.documentElement.classList.contains('dark')?'dark':'light',overflow:document.documentElement.scrollWidth>innerWidth,buttons:[...document.querySelectorAll('main [data-slot="button"]')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({text:e.textContent,height:e.getBoundingClientRect().height})),gridColumns:document.querySelector('.project-detail-grid')?getComputedStyle(document.querySelector('.project-detail-grid')).gridTemplateColumns:null}));
+     assert.equal(measurements.theme,theme);assert.equal(measurements.overflow,false);assert.ok(measurements.buttons.every(b=>b.height>=44));assert.deepEqual(errors,[]);assert.deepEqual(unexpected,[]);
+-    const shot=`docs/task-3.6/runtime/screens/${viewport.width}-${theme}-${state}.png`;await p.screenshot({path:path.join(root,shot),fullPage:true});return {state,...measurements,screenshot:shot};
++    const shot=`docs/task-3.6/runtime/screens/${viewport.width}-${theme}-${state}.png`;await p.screenshot({path:root+'/'+shot,fullPage:true});return {state,...measurements,screenshot:shot};
+    };
+    const screens=[];
+    await p.goto(origin+'/projects?theme='+theme);await p.getByRole('heading',{name:'Your videos start here',exact:true}).waitFor();screens.push(await screenshot('empty'));

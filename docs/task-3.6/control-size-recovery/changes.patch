@@ -1,0 +1,24 @@
+--- apps/web/src/components/projects/WorkspaceFrame.tsx
++++ apps/web/src/components/projects/WorkspaceFrame.tsx
+@@ -104,7 +104,9 @@
+         location.assign("/login");
+       }}
+     >
+-      <div key={session.id}>{children}</div>
++      <div className="project-workspace" key={session.id}>
++        {children}
++      </div>
+     </ResponsiveShell>
+   );
+ }
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css
+@@ -1245,3 +1245,8 @@
+     flex-basis: calc(100% - var(--spacing) * 16);
+   }
+ }
++
++.project-workspace [data-slot="button"],
++.workspace-session [data-slot="button"] {
++  min-height: var(--control-height);
++}

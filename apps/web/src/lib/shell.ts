@@ -1,10 +1,12 @@
+import { creditDisplayValue } from "@clipverti/shared/credits";
 import { t } from "./i18n";
 
 export type ShellPage = "new" | "projects" | "credits" | "account";
 export type ShellDestinations = Readonly<Record<ShellPage, `/${string}`>>;
 export type CreditBalance =
   | { status: "loading" | "unavailable" }
-  | { status: "ready"; credits: number };
+  | { status: "ready"; credits: number }
+  | { status: "ready"; creditSeconds: number };
 
 export function balancePresentation(balance: CreditBalance): {
   status: "loading" | "unavailable" | "ready";
@@ -13,17 +15,21 @@ export function balancePresentation(balance: CreditBalance): {
   if (balance.status === "loading") {
     return { status: "loading", text: t("shellLoadingCredits") };
   }
-  if (
-    balance.status !== "ready" ||
-    !Number.isSafeInteger(balance.credits) ||
-    balance.credits < 0
-  ) {
+  if (balance.status !== "ready")
     return { status: "unavailable", text: t("shellCredits") };
+  let credits: number;
+  if ("creditSeconds" in balance) {
+    try {
+      credits = creditDisplayValue(balance.creditSeconds);
+    } catch {
+      return { status: "unavailable", text: t("shellCredits") };
+    }
+  } else {
+    if (!Number.isSafeInteger(balance.credits) || balance.credits < 0)
+      return { status: "unavailable", text: t("shellCredits") };
+    credits = balance.credits;
   }
-  return {
-    status: "ready",
-    text: t("shellCreditBalance")(balance.credits),
-  };
+  return { status: "ready", text: t("shellCreditBalance")(credits) };
 }
 
 export function softwareKeyboardVisible({

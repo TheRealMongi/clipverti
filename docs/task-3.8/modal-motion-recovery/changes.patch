@@ -1,0 +1,26 @@
+--- docs/task-3.8/runtime/browser.cjs
++++ docs/task-3.8/runtime/browser.cjs
+@@ -28,6 +28,7 @@
+    const c=await setup(),p=await c.newPage();active=p;p.on('pageerror',e=>errors.push(e.message));
+    const base=origin+`/projects/${id}/platforms`,advanced=()=>p.getByRole('button',{name:'Advanced',exact:true}),dialog=()=>p.getByRole('dialog',{name:'Advanced',exact:true});
+    const snap=async(state)=>{
++    await p.waitForFunction(()=>[...document.querySelectorAll('[role=dialog]')].every(e=>{const b=e.getBoundingClientRect();return b.top>=-1&&b.bottom<=innerHeight+1&&e.getAnimations().every(a=>a.playState!=='running');}),null,{timeout:5000});
+     await p.evaluate(()=>document.fonts.ready);
+     const m=await p.evaluate(()=>({theme:document.documentElement.classList.contains('dark')?'dark':'light',overflow:document.documentElement.scrollWidth>innerWidth,buttons:[...document.querySelectorAll('.project-workspace [data-slot="button"],.platform-advanced-trigger,.platform-advanced [data-slot="button"],.platform-advanced [data-slot="dialog-close"]')].filter(e=>e.getBoundingClientRect().width>0).map(e=>({text:e.textContent.trim(),height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width})),cards:[...document.querySelectorAll('.platform-card-grid .checkbox-card')].map(e=>({height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width})),modal:[...document.querySelectorAll('[role=dialog]')].map(e=>({slot:e.dataset.slot,rect:JSON.parse(JSON.stringify(e.getBoundingClientRect())),scrollWidth:e.scrollWidth,clientWidth:e.clientWidth})),height:innerHeight,width:innerWidth}));
+     assert.equal(m.theme,theme,'theme');assert.equal(m.overflow,false,'horizontal overflow');assert.ok(m.buttons.every(b=>b.height>=44&&b.width>=44),'button targets '+JSON.stringify(m.buttons));assert.ok(m.cards.every(b=>b.height>=44&&b.width>=44),'card targets');for(const modal of m.modal){assert.ok(modal.rect.top>=-1&&modal.rect.bottom<=m.height+1,'modal within viewport '+JSON.stringify(modal));assert.ok(modal.scrollWidth<=modal.clientWidth+1,'modal horizontal overflow');}
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css
+@@ -1354,3 +1354,13 @@
+ .platform-advanced-trigger {
+   min-height: var(--control-height);
+ }
++
++@media (prefers-reduced-motion: reduce) {
++  .platform-advanced[data-slot][data-state],
++  body:has(.platform-advanced) [data-slot="drawer-overlay"][data-state],
++  body:has(.platform-advanced) [data-slot="dialog-overlay"][data-state] {
++    animation-duration: 0.01ms;
++    transition-duration: 0.01ms;
++    animation-iteration-count: 1;
++  }
++}

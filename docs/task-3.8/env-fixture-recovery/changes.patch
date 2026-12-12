@@ -1,0 +1,16 @@
+--- apps/web/src/lib/projects/selection.test.ts
++++ apps/web/src/lib/projects/selection.test.ts
+@@ -320,11 +320,12 @@
+     ).toBe(PLATFORM_PRESET_VERSION);
+   });
+   it("fails closed when features are off and rejects unsupported methods", async () => {
++    const disabled = { ...env(), PROJECTS_ENABLED: "false" };
+     expect(
+       (
+         await handleProjectSelection(
+           request(),
+-          { ...env(), PROJECTS_ENABLED: "false" },
++          disabled,
+           id,
+         )
+       ).status,

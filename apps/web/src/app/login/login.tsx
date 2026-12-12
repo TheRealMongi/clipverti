@@ -1,4 +1,5 @@
 "use client";
+import { safeWorkspaceReturn } from "../../lib/projects/client";
 import Link from "next/link";
 import { type FormEvent, useEffect, useRef, useState } from "react";
 import { z } from "zod";
@@ -306,6 +307,18 @@ export function Login({
                   ) : googleLinked === false ? (
                     googleButton("link")
                   ) : null)}
+                <Button
+                  className="login-action"
+                  onClick={() =>
+                    location.assign(
+                      safeWorkspaceReturn(
+                        new URLSearchParams(location.search).get("returnTo"),
+                      ),
+                    )
+                  }
+                >
+                  {t("projectContinue")}
+                </Button>
                 {accountDeletionEnabled && (
                   <Button asChild variant="outline" className="login-action">
                     <Link href="/account">{t("accountSettings")}</Link>

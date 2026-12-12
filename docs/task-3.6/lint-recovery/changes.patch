@@ -1,0 +1,68 @@
+--- apps/web/src/components/projects/ProjectDetail.tsx
++++ apps/web/src/components/projects/ProjectDetail.tsx
+@@ -31,6 +31,7 @@
+       "loading",
+     ),
+     [retry, setRetry] = useState(0);
++  // biome-ignore lint/correctness/useExhaustiveDependencies: retry intentionally reruns this request after the user chooses Try again.
+   useEffect(() => {
+     const controller = new AbortController();
+     let timer: ReturnType<typeof setTimeout> | undefined;
+@@ -172,7 +173,7 @@
+               <span className="project-file-icon">
+                 <FileVideo aria-hidden="true" />
+               </span>
+-              <div>
++              <div className="project-source-text">
+                 <strong>{data.fileName}</strong>
+                 <p>{t("projectOriginal")}</p>
+               </div>
+--- apps/web/src/components/projects/ProjectsList.tsx
++++ apps/web/src/components/projects/ProjectsList.tsx
+@@ -26,6 +26,7 @@
+     [moreFailed, setMoreFailed] = useState(false);
+   const generation = useRef(0),
+     moreRequest = useRef<AbortController | null>(null);
++  // biome-ignore lint/correctness/useExhaustiveDependencies: retry intentionally reruns this request after the user chooses Try again.
+   useEffect(() => {
+     const version = ++generation.current,
+       controller = new AbortController();
+@@ -135,7 +136,7 @@
+       </header>
+       <div className="project-search">
+         <Label htmlFor="project-search">{t("projectSearch")}</Label>
+-        <div>
++        <div className="project-search-field">
+           <Search aria-hidden="true" />
+           <Input
+             id="project-search"
+--- apps/web/src/components/projects/WorkspaceFrame.tsx
++++ apps/web/src/components/projects/WorkspaceFrame.tsx
+@@ -23,6 +23,7 @@
+ }) {
+   const [session, setSession] = useState<Session>({ state: "loading" }),
+     [retry, setRetry] = useState(0);
++  // biome-ignore lint/correctness/useExhaustiveDependencies: retry intentionally reruns this request after the user chooses Try again.
+   useEffect(() => {
+     const controller = new AbortController();
+     let running = false;
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css
+@@ -1151,7 +1151,7 @@
+   padding-block: calc(var(--spacing) * 6);
+   border-block: 1px solid var(--border);
+ }
+-.project-source-summary div,
++.project-source-text,
+ .project-row-body {
+   min-width: 0;
+   overflow-wrap: anywhere;
+@@ -1187,7 +1187,7 @@
+   max-width: calc(var(--spacing) * 120);
+   margin-bottom: calc(var(--spacing) * 8);
+ }
+-.project-search > div {
++.project-search-field {
+   display: flex;
+   align-items: center;
+   gap: calc(var(--spacing) * 3);

@@ -1,0 +1,83 @@
+{
+  "task": "3.8",
+  "status": "owner_approved_local_implementation_complete",
+  "checkedComplete": true,
+  "requirements": [
+    "Req12",
+    "Req14",
+    "Req15"
+  ],
+  "design": "Owner-approved Task3.1 desktop/mobile platform and typed-number Advanced designs",
+  "strictChecks": {
+    "session": 66975,
+    "exitCode": 0,
+    "tests": 378,
+    "testFiles": 28,
+    "newSelectionTests": 29,
+    "lint": true,
+    "format": true,
+    "strictTypesAllPackages": true
+  },
+  "browser": {
+    "passed": true,
+    "cases": 4,
+    "screenshots": 24,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "focusTrapEscapeReturn": true,
+    "backReloadPersistence": true,
+    "twoContextConflictReload": true,
+    "failedSaveRecovery": true,
+    "foreignAccountNeutral404": true,
+    "unexpectedRequests": 0,
+    "externalServiceCalls": 0,
+    "essentialControlsPx": 48,
+    "scope": "Real production components with intercepted synthetic service replies; SQLite backend guards separately tested."
+  },
+  "audits": {
+    "copyFiles": 117,
+    "copyPassed": true,
+    "contrastPairs": 52,
+    "contrastPassed": true
+  },
+  "nativeBuild": {
+    "session": 53293,
+    "exitCode": 0,
+    "passed": true,
+    "cpuWorkers": 1,
+    "nodeHeapMB": 1536,
+    "pwaCacheRevision": "a64214b489df4aee",
+    "deployment": false
+  },
+  "sourceHashCount": 15,
+  "hostedMigrationApplied": false,
+  "hostedActivation": false,
+  "commitPush": false,
+  "requiresOwnerCompletionApproval": false,
+  "sourceHashesUnchangedAfterFinalBuild": true,
+  "rolloutMigrations": {
+    "preview": [
+      "0006",
+      "0007"
+    ],
+    "production": [
+      "0005",
+      "0006",
+      "0007"
+    ],
+    "applied": false
+  },
+  "ownerApprovedDate": "2026-12-12"
+}

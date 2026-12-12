@@ -1,0 +1,26 @@
+{
+  "applied": false,
+  "files": [
+    {
+      "file": "docs/task-3.8/runtime/browser.cjs",
+      "sha256Before": "031e6919a7bab8c0b13ef79f7ffc1b2ea9d157d27d95ea7ebae7923c791c790a",
+      "sha256After": "6b87e6848a0e940de3e4c7fd0f94033728373ddaab3368580f689b6f0adeca44"
+    },
+    {
+      "file": "apps/web/src/components/uploads/PlatformPicker.tsx",
+      "sha256Before": "ec9f626c9a376b45fa2b10f85222fb19a9f91bb64d127dffb577b37a4c9a97ed",
+      "sha256After": "3d610d96e116b02042ad3572a9127d33f65f48d394552aca31ea596c5b401900"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "fd3b70c60d45ae497e3ade3daf7561a4a59f0eaac71d271176c605b90871cbc4",
+      "sha256After": "e5cfcb9268f094ac2f814bc1cd917b382f315a990c5c622652b854f278378634"
+    }
+  ],
+  "observed": [
+    "Browser fixture fails at stale LinkedIn checkbox.check():intentional409 rollback means it correctly does not stay checked. Use click then unchanged conflict/reload assertions.",
+    "Advanced trigger data-slot is overwritten by Radix asChild:existing data-slot button sizing rule misses it, leaving32px. Add explicit class with approved48px token and include it in target measurements."
+  ],
+  "scope": "One test action and stricter measurement; explicit trigger class/token sizing. No changes to settings persistence, auth, revision guards, modal behavior or shared shadcn internals.",
+  "next": "Apply exact changes, format component/CSS, rebuild local fixture and resume browser validation; final checks/build after browser success."
+}

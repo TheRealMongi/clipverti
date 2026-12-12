@@ -1,0 +1,45 @@
+--- apps/web/src/components/credits/CreditSummary.tsx
++++ apps/web/src/components/credits/CreditSummary.tsx
+@@ -25,7 +25,7 @@
+               ? t("quoteLoading")
+               : t("quoteUnavailable")}
+           </strong>
+-          <p>{t("quoteNoCharge")}</p>
++          <p className="credit-summary-detail">{t("quoteNoCharge")}</p>
+         </div>
+         <Button
+           variant="outline"
+@@ -47,13 +47,13 @@
+     >
+       <div className="credit-summary-copy" role="status" aria-live="polite">
+         <strong>{t("quoteRequired")(amount(quote.requiredSeconds))}</strong>
+-        <p>{t("quoteBalance")(amount(quote.balanceSeconds))}</p>
+-        <p>
++        <p className="credit-summary-detail">{t("quoteBalance")(amount(quote.balanceSeconds))}</p>
++        <p className="credit-summary-detail">
+           {quote.affordable
+             ? t("quoteCovered")
+             : t("quoteMissing")(amount(quote.missingSeconds))}
+         </p>
+-        <small>
++        <small className="credit-summary-detail credit-summary-note">
+           {t("quoteFullSource")} {t("quoteNoCharge")}
+         </small>
+       </div>
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css
+@@ -1381,12 +1381,11 @@
+ .credit-summary strong {
+   font-weight: 600;
+ }
+-.credit-summary p,
+-.credit-summary small {
++.credit-summary-detail {
+   color: var(--muted-foreground);
+   font-size: var(--text-small);
+ }
+-.credit-summary small {
++.credit-summary-note {
+   display: block;
+ }
+ .credit-summary [data-slot="button"] {

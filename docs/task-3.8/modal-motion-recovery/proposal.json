@@ -1,0 +1,22 @@
+{
+  "applied": false,
+  "files": [
+    {
+      "file": "docs/task-3.8/runtime/browser.cjs",
+      "sha256Before": "678fe30c5ebc0ef9ba6f4773ca3bf0494486543c74374a0d5c4a68b255705b60",
+      "sha256After": "30132b57cca339f028da79c6b51fe27f80d693916d0bc340b19ffb2fff0a7bef"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "e5cfcb9268f094ac2f814bc1cd917b382f315a990c5c622652b854f278378634",
+      "sha256After": "8574d2f0962d0fc5d24591394c231a2db717af0b39b67ab74b9781e44c25773f"
+    }
+  ],
+  "observed": {
+    "desktopCasesPassed": 2,
+    "phoneFailure": "Modal measured mid-opening:top566.4,bottom1093.4,viewport844; capture later in the failure screenshot shows the drawer farther through its transition.",
+    "reducedMotion": "Existing universal0.01ms rule has lower specificity than Vaul state-animation rules."
+  },
+  "change": "Wait up to5s for actual modal geometry/no running animations before retaining the same bounds assertions; scope reduced-motion timing override to Advanced content and its currently present modal overlay. No fixed sleep, layout/persistence/auth change or shared component edit.",
+  "next": "Apply exact2-file correction, format CSS, rebuild fixture and resume bounded browser check."
+}

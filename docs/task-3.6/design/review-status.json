@@ -1,0 +1,23 @@
+{
+  "task": "3.6",
+  "designApproval": "owner_approved",
+  "supplement": "saved-source detail and source-specific list statuses",
+  "designBuildPassed": true,
+  "renderCasesPassed": 20,
+  "serviceCalls": 0,
+  "desktopAndPhone": true,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "manualVisualReview": [
+    "screens/1440-light-checked.png",
+    "screens/390-dark-unconfirmed.png"
+  ],
+  "reviewURL": "http://127.0.0.1:8792/?screen=checked&theme=light",
+  "reviewServerSession": 12749,
+  "productionUIChanged": false,
+  "runtimeImplementationStarted": true,
+  "requiredBy": "dev-prompt.md UI TASK CHECK: If a screen has no design yet, stop and ask the owner.",
+  "approvalDate": "2026-12-12"
+}

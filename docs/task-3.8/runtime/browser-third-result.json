@@ -1,0 +1,970 @@
+{
+  "passed": false,
+  "phase": "focus trap",
+  "currentCase": "390-light",
+  "error": "Error: modal within viewport {\"slot\":\"drawer-content\",\"rect\":{\"x\":0,\"y\":566.4182739257812,\"width\":390,\"height\":526.9999389648438,\"top\":566.4182739257812,\"right\":390,\"bottom\":1093.418212890625,\"left\":0},\"scrollWidth\":390,\"clientWidth\":390}",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "passed": true,
+      "screenshots": [
+        {
+          "state": "empty",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-empty.png"
+        },
+        {
+          "state": "advanced-auto",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 239.5,
+                "width": 384,
+                "height": 521,
+                "top": 239.5,
+                "right": 912,
+                "bottom": 760.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-advanced-auto.png"
+        },
+        {
+          "state": "advanced-invalid",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 209.5,
+                "width": 384,
+                "height": 581,
+                "top": 209.5,
+                "right": 912,
+                "bottom": 790.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-advanced-invalid.png"
+        },
+        {
+          "state": "advanced-custom",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 239.5,
+                "width": 384,
+                "height": 521,
+                "top": 239.5,
+                "right": 912,
+                "bottom": 760.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-advanced-custom.png"
+        },
+        {
+          "state": "save-error",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Reload saved choices",
+              "height": 48,
+              "width": 161.3125
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-save-error.png"
+        },
+        {
+          "state": "selected-auto",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-light-selected-auto.png"
+        }
+      ],
+      "keyboardCards": true,
+      "focusTrapEscapeReturn": true,
+      "advancedPersistence": true,
+      "reloadAndBackPersistence": true,
+      "sameAccountTwoContexts": true,
+      "conflictReload": true,
+      "failedSaveReload": true,
+      "foreignNeutral404": true,
+      "finalRevision": 4
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "passed": true,
+      "screenshots": [
+        {
+          "state": "empty",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-empty.png"
+        },
+        {
+          "state": "advanced-auto",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 239.5,
+                "width": 384,
+                "height": 521,
+                "top": 239.5,
+                "right": 912,
+                "bottom": 760.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-advanced-auto.png"
+        },
+        {
+          "state": "advanced-invalid",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 209.5,
+                "width": 384,
+                "height": 581,
+                "top": 209.5,
+                "right": 912,
+                "bottom": 790.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-advanced-invalid.png"
+        },
+        {
+          "state": "advanced-custom",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            },
+            {
+              "text": "Done",
+              "height": 48,
+              "width": 56.609375
+            },
+            {
+              "text": "Close",
+              "height": 48,
+              "width": 48
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [
+            {
+              "slot": "dialog-content",
+              "rect": {
+                "x": 528,
+                "y": 239.5,
+                "width": 384,
+                "height": 521,
+                "top": 239.5,
+                "right": 912,
+                "bottom": 760.5,
+                "left": 528
+              },
+              "scrollWidth": 384,
+              "clientWidth": 384
+            }
+          ],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-advanced-custom.png"
+        },
+        {
+          "state": "save-error",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Reload saved choices",
+              "height": 48,
+              "width": 161.3125
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-save-error.png"
+        },
+        {
+          "state": "selected-auto",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to video",
+              "height": 48,
+              "width": 131.484375
+            },
+            {
+              "text": "Advanced",
+              "height": 48,
+              "width": 109.65625
+            }
+          ],
+          "cards": [
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            },
+            {
+              "height": 98,
+              "width": 262
+            }
+          ],
+          "modal": [],
+          "height": 1000,
+          "width": 1440,
+          "screenshot": "docs/task-3.8/runtime/screens/1440-dark-selected-auto.png"
+        }
+      ],
+      "keyboardCards": true,
+      "focusTrapEscapeReturn": true,
+      "advancedPersistence": true,
+      "reloadAndBackPersistence": true,
+      "sameAccountTwoContexts": true,
+      "conflictReload": true,
+      "failedSaveReload": true,
+      "foreignNeutral404": true,
+      "finalRevision": 4
+    }
+  ],
+  "trace": [
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 0
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 0,
+      "storedRevision": 1
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 1,
+      "storedRevision": 2
+    },
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 2
+    },
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 2
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 2,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 409,
+      "inputRevision": 2,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 503,
+      "inputRevision": 3,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 3,
+      "storedRevision": 4
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 0
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 0,
+      "storedRevision": 1
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 1,
+      "storedRevision": 2
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 2
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 2
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 2,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 409,
+      "inputRevision": 2,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 503,
+      "inputRevision": 3,
+      "storedRevision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 3
+    },
+    {
+      "case": "1440-dark",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 3,
+      "storedRevision": 4
+    },
+    {
+      "case": "390-light",
+      "method": "GET",
+      "owner": "creator-a",
+      "revision": 0
+    },
+    {
+      "case": "390-light",
+      "method": "PUT",
+      "owner": "creator-a",
+      "status": 200,
+      "inputRevision": 0,
+      "storedRevision": 1
+    }
+  ],
+  "pageErrors": [],
+  "unexpectedRequests": [],
+  "diagnostics": {
+    "title": "Clipverti local workspace check",
+    "text": "Skip to content\nClipverti\nCredits\nNew\nProjects\nCredits\nAccount\nChoose your platforms\n\nYour video is ready. Choose where to share it.\n\nUpload\n2\nPick platforms\n3\nReview and download\nBack to video\nWhere will you share?\n\nChoose the platforms you use. We’ll handle the settings.\n\nT\nTikTok\nRecommended: 20–90 seconds · 9:16\nIG\nInstagram Reels\nRecommended: 20–90 seconds · 9:16\nf\nFacebook\nRecommended: 20–90 seconds · 9:16\nYT\nYouTube Shorts\nRecommended: 20–90 seconds · 9:16\nX\nX\nRecommended: 20–90 seconds · 9:16\nin\nLinkedIn\nRecommended: 20–90 seconds · 9:16\n\nAutomatic settings\n\nAdvanced\n\nChoices saved. Clip processing has not started.\n\nAdvanced\n\nAutomatic settings work without changes.\n\nChoose clip length and number\n\nLeave this off to use automatic settings.\n\nShortest clip (seconds)\nLongest clip (seconds)\n\nChoose between 20 and 90 seconds.\n\nRequested number of clips\n\nRequest 1–10 clips. The final number depends on suitable moments in your video.\n\nDone",
+    "active": "<button data-slot=\"button\" data-variant=\"default\" data-size=\"default\" class=\"group/button inline-flex shrink-0 items-center justify-center rounded-full border border-transparent bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary-hover h-8 gap-1.5 px-2.5 has-data-[icon=inline-end]:pr-2 has-data-[icon=inline-start]:pl-2\">Done</button>",
+    "dialogs": [
+      "<div role=\"dialog\" id=\"radix-_r_a_\" data-state=\"open\" data-vaul-drawer-direction=\"bottom\" data-vaul-drawer=\"\" data-vaul-delayed-snap-points=\"false\" data-vaul-snap-points=\"false\" data-vaul-custom-container=\"false\" data-vaul-animate=\"true\" data-slot=\"drawer-content\" class=\"group/drawer-content fixed z-50 flex h-auto flex-col overflow-y-auto bg-popover text-sm text-popover-foreground data-[vaul-drawer-direction=bottom]:inset-x-0 data-[vaul-drawer-direction=bottom]:bottom-0 data-[vaul-drawer-direction=bottom]:mt-24 data-[vaul-drawer-direction=bottom]:max-h-[80vh] data-[vaul-drawer-direction=bottom]:rounded-t-xl data-[vaul-drawer-direction=bottom]:border-t data-[vaul-drawer-direction=left]:inset-y-0 data-[vaul-drawer-direction=left]:left-0 data-[vaul-drawer-direction=left]:w-3/4 data-[vaul-drawer-direction=left]:rounded-r-xl data-[vaul-drawer-direction=left]:border-r data-[vaul-drawer-direction=right]:inset-y-0 data-[vaul-drawer-direction=right]:right-0 data-[vaul-drawer-direction=right]:w-3/4 data-[vaul-drawer-direction=right]:rounded-l-xl data-[vaul-drawer-direction=right]:border-l data-[vaul-drawer-direction=top]:inset-x-0 data-[vaul-drawer-direction=top]:top-0 data-[vaul-drawer-direction=top]:mb-24 data-[vaul-drawer-direction=top]:max-h-[80vh] data-[vaul-drawer-direction=top]:rounded-b-xl data-[vaul-drawer-direction=top]:border-b data-[vaul-drawer-direction=left]:sm:max-w-sm data-[vaul-drawer-direction=right]:sm:max-w-sm platform-advanced\" tabindex=\"-1\" aria-labelledby=\"radix-_r_9_\" aria-describedby=\"radix-_r_b_\" style=\"pointer-events: auto;\"><div class=\"mx-auto mt-4 hidden h-1 w-[100px] shrink-0 rounded-full bg-muted group-data-[vaul-drawer-direction=bottom]/drawer-content:block\"></div><div data-slot=\"drawer-header\" class=\"flex flex-col gap-0.5 p-4 group-data-[vaul-drawer-direction=bottom]/drawer-content:text-center group-data-[vaul-drawer-direction=top]/drawer-content:text-center md:gap-0.5 md:text-left\"><h2 id=\"radix-_r_9_\" data-slot=\"drawer-title\" class=\"font-heading text-base font-medium text-foreground\">Advanced</h2><p id=\"radix-_r_b_\" data-slot=\"drawer-description\" class=\"text-sm text-muted-foreground\">Automatic settings work without changes.</p></div><div class=\"platform-advanced-fields\"><label data-slot=\"label\" class=\"flex items-center gap-2 text-sm leading-none font-medium select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 platform-custom-label\" for=\"_r_2_-custom\"><button type=\"button\" role=\"checkbox\" aria-checked=\"false\" data-state=\"unchecked\" value=\"on\" data-slot=\"checkbox\" class=\"peer relative flex size-4 shrink-0 items-center justify-center rounded-(--radius-checkbox) border border-input transition-colors outline-none group-has-disabled/field:opacity-50 group-has-[:focus-visible]/field-label:ring-0 group-has-[:focus-visible]/field-label:not-data-checked:border-input after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 aria-invalid:aria-checked:border-primary dark:bg-input/30 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 data-checked:border-primary data-checked:bg-primary data-checked:text-primary-foreground group-has-[:focus-visible]/field-label:data-checked:border-primary dark:data-checked:bg-primary\" id=\"_r_2_-custom\"></button>Choose clip length and number</label><p>Leave this off to use automatic settings.</p><div class=\"platform-range-fields\"><div class=\"platform-range-field\"><label data-slot=\"label\" class=\"flex items-center gap-2 text-sm leading-none font-medium select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50\" for=\"_r_2_-minimum\">Shortest clip (seconds)</label><input data-slot=\"input\" class=\"h-8 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 py-1 text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-input/50 disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 md:text-sm dark:bg-input/30 dark:disabled:bg-input/80 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40\" id=\"_r_2_-minimum\" inputmode=\"numeric\" min=\"20\" max=\"90\" step=\"1\" disabled=\"\" aria-describedby=\"_r_2_-range _r_2_-error\" aria-invalid=\"false\" type=\"number\" value=\"20\"></div><div class=\"platform-range-field\"><label data-slot=\"label\" class=\"flex items-center gap-2 text-sm leading-none font-medium select-none group-data-[disabled=true]:pointer-events-none group-data-[disabled=true]:opacity-50 peer-disabled:cursor-not-allowed peer-disabled:opacity-50\" for=\"_r_2_-maximum\">Longest clip (seconds)</label><input data-slot=\"input\" class=\"h-8 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 py-1 text-base transition-colors outline-none file:inline-flex file:h-6 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-input/50 disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 md:text-sm dark:bg-input/30 dark:disabled:bg-input/80 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40\" id=\"_r_2_-maximum\" inputmode=\"numeric\" min=\"20\" max=\"90\" step=\"1\" disabled=\"\" aria-describedby=\"_r_2_-range _r_2_-error\" aria-invalid=\"fals"
+    ]
+  }
+}

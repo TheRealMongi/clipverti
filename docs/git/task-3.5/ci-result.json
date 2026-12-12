@@ -1,0 +1,8 @@
+{
+  "commit": "348cfd23f00db866529cb93add4ca624e47e0904",
+  "runId": 48975838822,
+  "status": "completed",
+  "conclusion": "success",
+  "workflow": "Checks and preview",
+  "source": "Connected GitHub workflow-run query"
+}

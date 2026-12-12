@@ -916,3 +916,7 @@ All eight unchanged originals reviewed: seven Keep, one Remove for incomplete fi
 #### Owner acceptance — 2026-12-08
 
 Owner accepted the completed Pheello-cycle ITERATE recommendation and Task 2.1 workspace completion. Task list and docs/task-2.1-verification.json updated. Historical immutable review evidence keeps its pre-approval state. Cycle is closed without another retest; continuing authorised Tasks 2–3, starting Task 2.2. Tasks 4–6 remain gated; no new external/spending authority.
+
+### Task3.9 owner-approved partial-minute billing —2026-12-12
+
+Owner selected billing by the second, rounding a non-integer source duration up only to the next whole second. One credit remains60source seconds:75seconds uses1.25credits;75001milliseconds uses76ledger seconds. Ledger arithmetic and affordability stay integer source seconds; decimal credits are presentation only. This fills the earlier explicitly undecided partial-minute rounding policy. Existing paid pack prices/trial planning figures and Task1ITERATE gate are unchanged. Task3.9 quotes are read-only snapshots; actual reservation/debit/refund and job-start enforcement remain assigned later work, with no charge or launch approval implied.

@@ -1,0 +1,27 @@
+{
+  "applied": true,
+  "files": [
+    {
+      "file": "apps/web/src/components/projects/ProjectDetail.tsx",
+      "sha256Before": "e6e51067d4bd9b842146ce21ba276accdd72ec1caf315767dd3e05fbf626295f",
+      "sha256After": "03e9cc6eb396d485d0fdc7e4d5bd4976f31bcf7b82f44a93ae55b0f49e14c2ea"
+    },
+    {
+      "file": "apps/web/src/components/projects/ProjectsList.tsx",
+      "sha256Before": "1dda67ee299bc4d193674c32a86ac3f655ab802f4f2c9301075f2d0e6b5c5eee",
+      "sha256After": "e75b01fd728be8b570074f22bc37daf0ca564a30947f25afadff92389ec62896"
+    },
+    {
+      "file": "apps/web/src/components/projects/WorkspaceFrame.tsx",
+      "sha256Before": "406bdeb721561cc3647b5a302847368203df5bd4c940d445a97843577eee47d0",
+      "sha256After": "c1f6aabe4fc7c273c23944c0b1e1bfb7d43248b59ef5991d64692282ba68df79"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "77bfe11f90dcf2429e3e48db842deeb1a273d11eae0c1c20520b4f5ac02dd210",
+      "sha256After": "4f216bac26bb00e621eec0b300ba5897569468a71c5e6ef6ee17dfff89fac197"
+    }
+  ],
+  "validation": "Initial pnpm check exits1 at lint:3 retry-effect dependency errors and2 CSS specificity warnings. No typecheck/tests/build executed.",
+  "scope": "Three explanatory hook annotations and two explicit CSS classes; no request, retry, database, probe or upload behavior change."
+}

@@ -146,3 +146,89 @@ describe("upload screen controller", () => {
     expect(changed).not.toHaveBeenCalled();
   });
 });
+
+describe("upload completion handoff", () => {
+  it("forgets transferred parts only after the server confirms the durable project", async () => {
+    let release: (response: Response) => void = () => {};
+    const fetch = vi.fn(
+      async () =>
+        new Promise<Response>((resolve) => {
+          release = resolve;
+        }),
+    );
+    vi.stubGlobal("fetch", fetch);
+    const controller = new UploadController({
+      ...options(),
+      completeProjects: true,
+    });
+    await controller.load();
+    const transfer = controller.choose([file()]);
+    await vi.waitFor(() => expect(controller.snapshot().saving).toBe(true));
+    expect(records.size).toBe(1);
+    expect(controller.snapshot().projectId).toBeNull();
+    release(
+      Response.json(
+        { projectId: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa" },
+        { status: 202 },
+      ),
+    );
+    await transfer;
+    expect(records.size).toBe(0);
+    expect(controller.snapshot().projectId).toBe(
+      "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    );
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch.mock.calls[0]?.length).toBeDefined();
+    controller.dispose();
+  });
+  it("keeps acknowledged parts across a failed save and reload, then safely replays only the manifest", async () => {
+    const fetch = vi.fn(async () => new Response(null, { status: 503 }));
+    vi.stubGlobal("fetch", fetch);
+    const first = new UploadController({
+      ...options(),
+      completeProjects: true,
+    });
+    await first.load();
+    await first.choose([file()]);
+    expect(first.snapshot().records[0]?.state).toBe("parts_uploaded");
+    expect(records.size).toBe(1);
+    expect(first.snapshot().projectId).toBeNull();
+    first.dispose();
+    const second = new UploadController({
+      ...options(),
+      completeProjects: true,
+    });
+    await second.load();
+    const id = second.snapshot().records[0]?.requestId;
+    if (!id) throw Error("Missing completed checkpoint");
+    fetch.mockImplementation(async () =>
+      Response.json(
+        { projectId: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa" },
+        { status: 202 },
+      ),
+    );
+    await second.save(id);
+    expect(starts).toBe(1);
+    expect(records.size).toBe(0);
+    expect(second.snapshot().projectId).toBeTruthy();
+    second.dispose();
+  });
+  it("does not discard checkpoints after a malformed success reply", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () =>
+        Response.json({ projectId: "not-a-project" }, { status: 202 }),
+      ),
+    );
+    const controller = new UploadController({
+      ...options(),
+      completeProjects: true,
+    });
+    await controller.load();
+    await controller.choose([file()]);
+    expect(records.size).toBe(1);
+    expect(controller.snapshot().projectId).toBeNull();
+    expect(controller.snapshot().error).toBeTruthy();
+    controller.dispose();
+  });
+});

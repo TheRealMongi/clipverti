@@ -1,0 +1,9 @@
+--- docs/task-3.6/runtime/browser.cjs
++++ docs/task-3.6/runtime/browser.cjs
+@@ -1,5 +1,5 @@
+ async page=>{
+- const fs=require('node:fs/promises'),path=require('node:path'),assert=require('node:assert/strict');
++ const fs=await import('node:fs/promises'),path=await import('node:path'),assert=(await import('node:assert/strict')).default;
+  const root='/media/dlaminimongi/Storage/devs/clipverti',build=path.join(root,'.cache/task-3.6-runtime'),origin='http://127.0.0.1:8793',id='aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',storageOrigin=`https://${'1'.repeat(32)}.r2.cloudflarestorage.com`;
+  const browser=page.context().browser(),results=[],errors=[],unexpected=[];let calls={uploads:0,parts:0,completions:0};
+  const contexts=[];

@@ -158,6 +158,10 @@ export async function handleUploadStart(
         try {
           upload = await env.MEDIA.createMultipartUpload(key, {
             httpMetadata: { contentType: input.contentType },
+            customMetadata: {
+              clipvertiUpload: id,
+              clipvertiOwner: principal.id,
+            },
           });
         } catch {
           // No URLs were issued. Never replay an uncertain upstream create.

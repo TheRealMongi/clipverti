@@ -4,6 +4,8 @@ import { keyedHash, randomToken } from "../auth/crypto";
 import type { AuthDatabase } from "../auth/database";
 import { opaqueCookie } from "../auth/google";
 import { findAccountDeletionSession } from "../auth/session";
+import { projectsEnabled } from "../projects/contracts";
+import { noSuchMultipart } from "../uploads/r2-error";
 
 export interface DeletionStorage {
   list(options: {
@@ -136,6 +138,18 @@ export function accountDeletionService(
     try {
       const userId = resourceId.parse(task.user_id),
         prefix = `users/${userId}/`;
+      if (projectsEnabled(env)) {
+        const busy = await db
+          .prepare(
+            "SELECT project_id FROM ProjectUpload WHERE user_id=?1 AND lease_until>?2 AND state IN ('committing','checking','unconfirmed') LIMIT 1",
+          )
+          .bind(userId, clock())
+          .first<{ project_id: string }>();
+        if (busy) {
+          await release(id, lease, null);
+          return getTask(id);
+        }
+      }
       // Abort issued upload capabilities before clearing committed objects/user rows.
       const uploads = await db
         .prepare(
@@ -162,9 +176,13 @@ export function accountDeletionService(
         if (upload.upload_id) {
           if (!media.resumeMultipartUpload)
             throw Error("Multipart cleanup unavailable");
-          await media
-            .resumeMultipartUpload(upload.object_key, upload.upload_id)
-            .abort();
+          try {
+            await media
+              .resumeMultipartUpload(upload.object_key, upload.upload_id)
+              .abort();
+          } catch (error) {
+            if (!noSuchMultipart(error)) throw error;
+          }
         }
         // An unknown create has never issued URLs and contains no video parts.
         await db

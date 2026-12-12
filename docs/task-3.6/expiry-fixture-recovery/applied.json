@@ -1,0 +1,8 @@
+{
+  "applied": true,
+  "file": "apps/web/src/lib/projects/projects.test.ts",
+  "sha256Before": "2a49d11723787bdf48de8f6b0d6b185eea816f370dace3f56c050cc6b76696af",
+  "sha256After": "c0d1698c7fec391ba699ec14bdf0b455cad9556166f898534dea4bdbdcf72746",
+  "change": "Set the expired upload creation time 24 hours before its expiry, preserving the database constraint. Keep the current clock and valid auth session unchanged. No production changes or changed assertions.",
+  "validation": "Lint/format/all strict types pass;332 tests executed,331 passed,1 expired fixture failed before endpoint invocation."
+}

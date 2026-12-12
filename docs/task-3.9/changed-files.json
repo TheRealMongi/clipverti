@@ -1,0 +1,24 @@
+{
+  "applicationFiles": [
+    "packages/shared/src/credits.ts",
+    "packages/shared/src/credits.test.ts",
+    "packages/shared/package.json",
+    "apps/web/src/lib/projects/quote.ts",
+    "apps/web/src/lib/projects/quote.test.ts",
+    "apps/web/src/lib/projects/use-project-quote.ts",
+    "apps/web/src/lib/shell.ts",
+    "apps/web/src/lib/shell.test.ts",
+    "apps/web/src/lib/i18n/en.ts",
+    "apps/web/src/components/credits/CreditSummary.tsx",
+    "apps/web/src/components/projects/WorkspaceFrame.tsx",
+    "apps/web/src/components/projects/ProjectPlatforms.tsx",
+    "apps/web/src/app/projects/[projectId]/platforms/page.tsx",
+    "apps/web/src/app/api/projects/[projectId]/quote/route.ts",
+    "apps/web/src/app/globals.css"
+  ],
+  "docs": [
+    "docs/task-3.9",
+    "prototype/README.md"
+  ],
+  "status": "owner_approved_complete"
+}

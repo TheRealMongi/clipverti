@@ -1,0 +1,24 @@
+{
+  "applicationFiles": [
+    "packages/shared/src/presets/selection.ts",
+    "packages/shared/src/presets/selection.test.ts",
+    "packages/shared/package.json",
+    "apps/web/migrations/0007_project_selection.sql",
+    "apps/web/src/lib/auth/test-database.ts",
+    "apps/web/src/lib/projects/client.ts",
+    "apps/web/src/lib/projects/selection.ts",
+    "apps/web/src/lib/projects/selection.test.ts",
+    "apps/web/src/lib/i18n/en.ts",
+    "apps/web/src/components/uploads/PlatformPicker.tsx",
+    "apps/web/src/components/projects/ProjectPlatforms.tsx",
+    "apps/web/src/components/projects/ProjectDetail.tsx",
+    "apps/web/src/app/api/projects/[projectId]/settings/route.ts",
+    "apps/web/src/app/projects/[projectId]/platforms/page.tsx",
+    "apps/web/src/app/globals.css"
+  ],
+  "docs": [
+    "docs/task-3.8",
+    "docs/task-3.6/rollout-checklist.md"
+  ],
+  "status": "owner_approved_local_implementation_complete"
+}

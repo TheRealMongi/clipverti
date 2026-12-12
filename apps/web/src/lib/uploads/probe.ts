@@ -14,6 +14,8 @@ import {
 } from "@clipverti/shared/media-probe";
 import {
   authorize,
+  authorizeUploadCheck,
+  uploadCheckContext,
   authorizationContext,
   AuthorizationError,
   validateProjectObjectKey,
@@ -113,110 +115,177 @@ export async function probeUploadedVideo(
       row.object_key,
       false,
     );
-    const head = await env.MEDIA.head(key);
-    if (!head || head.key !== key) throw new VideoProbeError("changed");
-    if (!Number.isSafeInteger(head.size) || head.size <= 0)
-      throw new VideoProbeError("invalid_video");
-    if (head.size > VIDEO_MAX_BYTES) throw new VideoProbeError("too_large");
-    if (head.size !== row.size_bytes) throw new VideoProbeError("changed");
-    const identity = probeIdentitySchema.parse({
-      ownerId: principal.id,
-      uploadId: row.id,
-      objectKey: key,
-      sizeBytes: head.size,
-      etag: head.etag,
-    });
-    const service = serviceSchema.safeParse(env);
-    // Probe/cleanup can remain available when new upload starts are disabled.
-    const signing = signingConfigSchema.safeParse({
-      ...env,
-      UPLOADS_ENABLED: "true",
-    });
-    if (!service.success || !signing.success)
-      throw new VideoProbeError("unavailable");
-    const endpoint = new URL(service.data.PROBE_SERVICE_URL);
-    if (
-      endpoint.protocol !== "https:" ||
-      endpoint.username ||
-      endpoint.password ||
-      endpoint.pathname !== "/probe" ||
-      endpoint.search ||
-      endpoint.hash
-    )
-      throw new VideoProbeError("unavailable");
-    if (!(await lookup())) throw new AuthorizationError(401);
-    const url = new URL(
-      `https://${signing.data.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${signing.data.R2_UPLOAD_BUCKET}/${key.split("/").map(encodeURIComponent).join("/")}`,
-    );
-    url.searchParams.set("X-Amz-Expires", "900");
-    const signer = new AwsClient({
-      accessKeyId: signing.data.R2_UPLOAD_ACCESS_KEY_ID,
-      secretAccessKey: signing.data.R2_UPLOAD_SECRET_ACCESS_KEY,
-      service: "s3",
-      region: "auto",
-      retries: 0,
-    });
-    const signed = await signer.sign(url, {
-      method: "GET",
-      headers: { "If-Match": `"${identity.etag}"` },
-      aws: {
-        signQuery: true,
-        allHeaders: true,
-        datetime: new Date(clock()).toISOString().replace(/[:-]|\.\d{3}/g, ""),
+    return await probeStorageObject(
+      env,
+      {
+        ownerId: principal.id,
+        uploadId: row.id,
+        key,
+        sizeBytes: row.size_bytes,
       },
-    });
-    const body = JSON.stringify(
-      probeRequestSchema.parse({
-        version: PROBE_VERSION,
-        identity,
-        readUrl: signed.url,
-        expiresAt: clock() + 900_000,
-      }),
-    );
-    const response = await fetch(endpoint, {
-      method: "POST",
-      redirect: "error",
-      credentials: "omit",
-      headers: {
-        "Content-Type": "application/json",
-        "X-Clipverti-Probe-Signature": await probeMac(
-          service.data.PROBE_AUTH_SECRET,
-          "request",
-          body,
-        ),
+      async () => {
+        if (!(await lookup())) throw new AuthorizationError(401);
       },
-      body,
-      signal: AbortSignal.any([request.signal, AbortSignal.timeout(400_000)]),
-    });
-    if (!response.ok) throw new VideoProbeError("unavailable");
-    const text = await readReply(response);
-    if (
-      !(await verifyProbeMac(
-        service.data.PROBE_AUTH_SECRET,
-        "response",
-        text,
-        response.headers.get("X-Clipverti-Probe-Signature"),
-      ))
-    )
-      throw new VideoProbeError("unavailable");
-    const result = probeResultSchema.parse(JSON.parse(text));
-    if (probeIdentityText(result.identity) !== probeIdentityText(identity))
-      throw new VideoProbeError("changed");
-    if (!(await lookup())) throw new AuthorizationError(401);
-    const fresh = await env.MEDIA.head(key);
-    if (
-      !fresh ||
-      fresh.etag !== identity.etag ||
-      fresh.size !== identity.sizeBytes ||
-      fresh.key !== key
-    )
-      throw new VideoProbeError("changed");
-    if (result.outcome.state !== "ready")
-      throw new VideoProbeError(result.outcome.reason);
-    return result;
+      clock,
+      request.signal,
+    );
   } catch (error) {
     if (error instanceof AuthorizationError || error instanceof VideoProbeError)
       throw error;
     throw new VideoProbeError("unavailable");
   }
+}
+
+export function probeConfigured(env: unknown) {
+  const service = serviceSchema.safeParse(env);
+  if (!service.success) return false;
+  try {
+    const url = new URL(service.data.PROBE_SERVICE_URL);
+    return (
+      url.protocol === "https:" &&
+      !url.username &&
+      !url.password &&
+      url.pathname === "/probe" &&
+      !url.search &&
+      !url.hash &&
+      signingConfigSchema.safeParse({ ...Object(env), UPLOADS_ENABLED: "true" })
+        .success
+    );
+  } catch {
+    return false;
+  }
+}
+export async function probeUploadCheck(
+  env: ProbeEnvironment,
+  claim: { ownerId: string; uploadId: string; token: string },
+  clock: () => number = Date.now,
+): Promise<ProbeResult> {
+  const proof = await authorizeUploadCheck(env.DB, claim, clock);
+  const source = await uploadCheckContext(proof, env.DB);
+  try {
+    return await probeStorageObject(
+      env,
+      source,
+      async () => {
+        await uploadCheckContext(proof, env.DB);
+      },
+      clock,
+      new AbortController().signal,
+    );
+  } catch (error) {
+    if (error instanceof AuthorizationError || error instanceof VideoProbeError)
+      throw error;
+    throw new VideoProbeError("unavailable");
+  }
+}
+async function probeStorageObject(
+  env: ProbeEnvironment,
+  source: { ownerId: string; uploadId: string; key: string; sizeBytes: number },
+  ensure: () => Promise<void>,
+  clock: () => number,
+  signal: AbortSignal,
+): Promise<ProbeResult> {
+  const key = source.key;
+  await ensure();
+  const head = await env.MEDIA.head(key);
+  if (!head || head.key !== key) throw new VideoProbeError("changed");
+  if (!Number.isSafeInteger(head.size) || head.size <= 0)
+    throw new VideoProbeError("invalid_video");
+  if (head.size > VIDEO_MAX_BYTES) throw new VideoProbeError("too_large");
+  if (head.size !== source.sizeBytes) throw new VideoProbeError("changed");
+  const identity = probeIdentitySchema.parse({
+    ownerId: source.ownerId,
+    uploadId: source.uploadId,
+    objectKey: key,
+    sizeBytes: head.size,
+    etag: head.etag,
+  });
+  const service = serviceSchema.safeParse(env);
+  // Probe/cleanup can remain available when new upload starts are disabled.
+  const signing = signingConfigSchema.safeParse({
+    ...env,
+    UPLOADS_ENABLED: "true",
+  });
+  if (!service.success || !signing.success)
+    throw new VideoProbeError("unavailable");
+  const endpoint = new URL(service.data.PROBE_SERVICE_URL);
+  if (
+    endpoint.protocol !== "https:" ||
+    endpoint.username ||
+    endpoint.password ||
+    endpoint.pathname !== "/probe" ||
+    endpoint.search ||
+    endpoint.hash
+  )
+    throw new VideoProbeError("unavailable");
+  await ensure();
+  const url = new URL(
+    `https://${signing.data.R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${signing.data.R2_UPLOAD_BUCKET}/${key.split("/").map(encodeURIComponent).join("/")}`,
+  );
+  url.searchParams.set("X-Amz-Expires", "900");
+  const signer = new AwsClient({
+    accessKeyId: signing.data.R2_UPLOAD_ACCESS_KEY_ID,
+    secretAccessKey: signing.data.R2_UPLOAD_SECRET_ACCESS_KEY,
+    service: "s3",
+    region: "auto",
+    retries: 0,
+  });
+  const signed = await signer.sign(url, {
+    method: "GET",
+    headers: { "If-Match": `"${identity.etag}"` },
+    aws: {
+      signQuery: true,
+      allHeaders: true,
+      datetime: new Date(clock()).toISOString().replace(/[:-]|\.\d{3}/g, ""),
+    },
+  });
+  const body = JSON.stringify(
+    probeRequestSchema.parse({
+      version: PROBE_VERSION,
+      identity,
+      readUrl: signed.url,
+      expiresAt: clock() + 900_000,
+    }),
+  );
+  const response = await fetch(endpoint, {
+    method: "POST",
+    redirect: "error",
+    credentials: "omit",
+    headers: {
+      "Content-Type": "application/json",
+      "X-Clipverti-Probe-Signature": await probeMac(
+        service.data.PROBE_AUTH_SECRET,
+        "request",
+        body,
+      ),
+    },
+    body,
+    signal: AbortSignal.any([signal, AbortSignal.timeout(400_000)]),
+  });
+  if (!response.ok) throw new VideoProbeError("unavailable");
+  const text = await readReply(response);
+  if (
+    !(await verifyProbeMac(
+      service.data.PROBE_AUTH_SECRET,
+      "response",
+      text,
+      response.headers.get("X-Clipverti-Probe-Signature"),
+    ))
+  )
+    throw new VideoProbeError("unavailable");
+  const result = probeResultSchema.parse(JSON.parse(text));
+  if (probeIdentityText(result.identity) !== probeIdentityText(identity))
+    throw new VideoProbeError("changed");
+  await ensure();
+  const fresh = await env.MEDIA.head(key);
+  if (
+    !fresh ||
+    fresh.etag !== identity.etag ||
+    fresh.size !== identity.sizeBytes ||
+    fresh.key !== key
+  )
+    throw new VideoProbeError("changed");
+  if (result.outcome.state !== "ready")
+    throw new VideoProbeError(result.outcome.reason);
+  return result;
 }

@@ -1,0 +1,399 @@
+$ pnpm lint && pnpm format:check && pnpm typecheck && pnpm test
+$ biome lint . --error-on-warnings
+apps/web/scripts/build-pwa.mjs:26:3 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    24 │ await writeFile(
+    25 │   path.join(app, "src/lib/pwa/palette.json"),
+  > 26 │   JSON.stringify(palette, null, 2) + "\n",
+       │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    27 │ );
+    28 │ const escapeHtml = (value) =>
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    24 24 │   await writeFile(
+    25 25 │     path.join(app, "src/lib/pwa/palette.json"),
+    26    │ - ··JSON.stringify(palette,·null,·2)·+·"\n",
+       26 │ + ··`${JSON.stringify(palette,·null,·2)}\n`,
+    27 27 │   );
+    28 28 │   const escapeHtml = (value) =>
+  
+
+apps/web/src/lib/account/deletion.test.ts:417:11 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    415 │           "DELETE",
+    416 │           { confirmation: "DELETE" },
+  > 417 │           "__Host-clipverti_deletion=" + "c".repeat(64),
+        │           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    418 │         ),
+    419 │         env(),
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    415 415 │             "DELETE",
+    416 416 │             { confirmation: "DELETE" },
+    417     │ - ··········"__Host-clipverti_deletion="·+·"c".repeat(64),
+        417 │ + ··········`__Host-clipverti_deletion=${"c".repeat(64)}`,
+    418 418 │           ),
+    419 419 │           env(),
+  
+
+apps/web/src/lib/auth/google-handler.ts:86:17 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    84 │     );
+    85 │     const headers = new Headers({
+  > 86 │       Location: appUrl + "/login" + (result.linked ? "?google=connected" : ""),
+       │                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    87 │       "Cache-Control": "no-store",
+    88 │     });
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     84  84 │       );
+     85  85 │       const headers = new Headers({
+     86     │ - ······Location:·appUrl·+·"/login"·+·(result.linked·?·"?google=connected"·:·""),
+         86 │ + ······Location:·`${appUrl}/login${result.linked·?·"?google=connected"·:·""}`,
+     87  87 │         "Cache-Control": "no-store",
+     88  88 │       });
+  
+
+apps/web/src/lib/auth/google-handler.ts:99:21 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+     97 │         status: 303,
+     98 │         headers: {
+   > 99 │           Location: appUrl + "/login?google=" + reason,
+        │                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    100 │           "Cache-Control": "no-store",
+    101 │           "Set-Cookie": clearGoogleCookie(),
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     97  97 │           status: 303,
+     98  98 │           headers: {
+     99     │ - ··········Location:·appUrl·+·"/login?google="·+·reason,
+         99 │ + ··········Location:·`${appUrl}/login?google=${reason}`,
+    100 100 │             "Cache-Control": "no-store",
+    101 101 │             "Set-Cookie": clearGoogleCookie(),
+  
+
+apps/web/src/lib/auth/google.ts:48:33 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    46 │     .split(";")
+    47 │     .map((v) => v.trim())
+  > 48 │     .filter((v) => v.startsWith(name + "="));
+       │                                 ^^^^^^^^^^
+    49 │   if (values.length !== 1) return null;
+    50 │   const value = values[0]?.slice(name.length + 1);
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     46  46 │       .split(";")
+     47  47 │       .map((v) => v.trim())
+     48     │ - ····.filter((v)·=>·v.startsWith(name·+·"="));
+         48 │ + ····.filter((v)·=>·v.startsWith(`${name}=`));
+     49  49 │     if (values.length !== 1) return null;
+     50  50 │     const value = values[0]?.slice(name.length + 1);
+  
+
+apps/web/src/lib/auth/google.ts:83:23 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    81 │   const { db, secret, clientId, clientSecret, appUrl } = deps;
+    82 │   const clock = deps.now ?? Date.now;
+  > 83 │   const callbackUrl = appUrl + "/api/auth/google/callback";
+       │                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    84 │   async function exchange(
+    85 │     code: string,
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     81  81 │     const { db, secret, clientId, clientSecret, appUrl } = deps;
+     82  82 │     const clock = deps.now ?? Date.now;
+     83     │ - ··const·callbackUrl·=·appUrl·+·"/api/auth/google/callback";
+         83 │ + ··const·callbackUrl·=·`${appUrl}/api/auth/google/callback`;
+     84  84 │     async function exchange(
+     85  85 │       code: string,
+  
+
+apps/web/src/lib/projects/projects.test.ts:280:32 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    278 │   });
+    279 │   it("rejects missing sessions, foreign origins, unknown fields and invalid ordered parts", async () => {
+  > 280 │     const unauth = new Request(origin + "/api/projects");
+        │                                ^^^^^^^^^^^^^^^^^^^^^^^^
+    281 │     expect(
+    282 │       (await handleProjects(unauth, env(), undefined, () => now)).status,
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    278 278 │     });
+    279 279 │     it("rejects missing sessions, foreign origins, unknown fields and invalid ordered parts", async () => {
+    280     │ - ····const·unauth·=·new·Request(origin·+·"/api/projects");
+        280 │ + ····const·unauth·=·new·Request(`${origin}/api/projects`);
+    281 281 │       expect(
+    282 282 │         (await handleProjects(unauth, env(), undefined, () => now)).status,
+  
+
+apps/web/src/lib/pwa/worker.test.ts:126:32 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    124 │     await f.app.respond(request("/account", "GET", true));
+    125 │     const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+  > 126 │     expect(keys).not.toContain(origin + "/account");
+        │                                ^^^^^^^^^^^^^^^^^^^
+    127 │     expect(keys).toContain(origin + OFFLINE_URL);
+    128 │   });
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    124 124 │       await f.app.respond(request("/account", "GET", true));
+    125 125 │       const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+    126     │ - ····expect(keys).not.toContain(origin·+·"/account");
+        126 │ + ····expect(keys).not.toContain(`${origin}/account`);
+    127 127 │       expect(keys).toContain(origin + OFFLINE_URL);
+    128 128 │     });
+  
+
+apps/web/src/lib/uploads/handler.test.ts:187:13 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    185 │       createHmac("sha256", key).update(value).digest();
+    186 │     const key = h(
+  > 187 │       h(h(h("AWS4" + config.R2_UPLOAD_SECRET_ACCESS_KEY, day), "auto"), "s3"),
+        │             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    188 │       "aws4_request",
+    189 │     );
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    185 185 │         createHmac("sha256", key).update(value).digest();
+    186 186 │       const key = h(
+    187     │ - ······h(h(h("AWS4"·+·config.R2_UPLOAD_SECRET_ACCESS_KEY,·day),·"auto"),·"s3"),
+        187 │ + ······h(h(h(`AWS4${config.R2_UPLOAD_SECRET_ACCESS_KEY}`,·day),·"auto"),·"s3"),
+    188 188 │         "aws4_request",
+    189 189 │       );
+  
+
+packages/shared/src/media-probe.test.ts:30:52 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    28 │       false,
+    29 │     );
+  > 30 │     expect(await verifyProbeMac(secret, "request", body + " ", signature)).toBe(
+       │                                                    ^^^^^^^^^^
+    31 │       false,
+    32 │     );
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    28 28 │         false,
+    29 29 │       );
+    30    │ - ····expect(await·verifyProbeMac(secret,·"request",·body·+·"·",·signature)).toBe(
+       30 │ + ····expect(await·verifyProbeMac(secret,·"request",·`${body}·`,·signature)).toBe(
+    31 31 │         false,
+    32 32 │       );
+  
+
+services/processing/src/probe-service.test.ts:168:7 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    166 │       "https://foreign.example/file",
+    167 │       input().readUrl.replace("users/owner-a", "users/owner-b"),
+  > 168 │       input().readUrl + "&uploadId=other",
+        │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    169 │     ])
+    170 │       expect((await handle(await signed({ ...input(), readUrl }))).status).toBe(
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    166 166 │         "https://foreign.example/file",
+    167 167 │         input().readUrl.replace("users/owner-a", "users/owner-b"),
+    168     │ - ······input().readUrl·+·"&uploadId=other",
+        168 │ + ······`${input().readUrl}&uploadId=other`,
+    169 169 │       ])
+    170 170 │         expect((await handle(await signed({ ...input(), readUrl }))).status).toBe(
+  
+
+apps/web/src/app/globals.css:1154:1 lint/style/noDescendingSpecificity ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ! Descending specificity selector found. This selector specificity is (0, 1, 1)
+  
+    1152 │   border-block: 1px solid var(--border);
+    1153 │ }
+  > 1154 │ .project-source-summary div,
+         │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    1155 │ .project-row-body {
+    1156 │   min-width: 0;
+  
+  i This selector specificity is (0, 3, 1)
+  
+    1063 │ }
+    1064 │ .pwa-drawer > [aria-hidden="true"],
+  > 1065 │ .pwa-drawer > div:first-child:not([data-slot]) {
+         │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    1066 │   margin-top: calc(var(--spacing) * -3);
+    1067 │   margin-bottom: calc(var(--spacing) * 5);
+  
+  i Descending specificity selector may not be applied. Consider rearranging the order of the selectors. See MDN web docs for more details.
+  
+
+apps/web/src/app/globals.css:1190:1 lint/style/noDescendingSpecificity ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ! Descending specificity selector found. This selector specificity is (0, 1, 1)
+  
+    1188 │   margin-bottom: calc(var(--spacing) * 8);
+    1189 │ }
+  > 1190 │ .project-search > div {
+         │ ^^^^^^^^^^^^^^^^^^^^^
+    1191 │   display: flex;
+    1192 │   align-items: center;
+  
+  i This selector specificity is (0, 3, 1)
+  
+    1063 │ }
+    1064 │ .pwa-drawer > [aria-hidden="true"],
+  > 1065 │ .pwa-drawer > div:first-child:not([data-slot]) {
+         │ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    1066 │   margin-top: calc(var(--spacing) * -3);
+    1067 │   margin-bottom: calc(var(--spacing) * 5);
+  
+  i Descending specificity selector may not be applied. Consider rearranging the order of the selectors. See MDN web docs for more details.
+  
+
+apps/web/src/components/projects/ProjectDetail.tsx:34:3 lint/correctness/useExhaustiveDependencies  FIXABLE  ━━━━━━━━━━
+
+  × This hook specifies more dependencies than necessary: retry.
+  
+    32 │     ),
+    33 │     [retry, setRetry] = useState(0);
+  > 34 │   useEffect(() => {
+       │   ^^^^^^^^^
+    35 │     const controller = new AbortController();
+    36 │     let timer: ReturnType<typeof setTimeout> | undefined;
+  
+  i This dependency can be removed from the list.
+  
+    82 │       clearTimeout(timer);
+    83 │     };
+  > 84 │   }, [projectId, retry]);
+       │                  ^^^^^
+    85 │   const back = (
+    86 │     <Button asChild variant="outline">
+  
+  i React relies on hook dependencies to determine when to re-compute Effects.
+    Specifying more dependencies than required can lead to unnecessary re-rendering
+    and degraded performance.
+  
+  i Unsafe fix: Remove the extra dependencies from the list.
+  
+    84 │ ··},·[projectId,·retry]);
+       │                -------   
+
+apps/web/src/components/projects/ProjectsList.tsx:29:3 lint/correctness/useExhaustiveDependencies  FIXABLE  ━━━━━━━━━━
+
+  × This hook specifies more dependencies than necessary: retry.
+  
+    27 │   const generation = useRef(0),
+    28 │     moreRequest = useRef<AbortController | null>(null);
+  > 29 │   useEffect(() => {
+       │   ^^^^^^^^^
+    30 │     const version = ++generation.current,
+    31 │       controller = new AbortController();
+  
+  i This dependency can be removed from the list.
+  
+    75 │       moreRequest.current?.abort();
+    76 │     };
+  > 77 │   }, [query, retry]);
+       │              ^^^^^
+    78 │   const loadMore = async () => {
+    79 │     if (!cursor || moreRequest.current) return;
+  
+  i React relies on hook dependencies to determine when to re-compute Effects.
+    Specifying more dependencies than required can lead to unnecessary re-rendering
+    and degraded performance.
+  
+  i Unsafe fix: Remove the extra dependencies from the list.
+  
+    77 │ ··},·[query,·retry]);
+       │            -------   
+
+apps/web/src/components/projects/WorkspaceFrame.tsx:26:3 lint/correctness/useExhaustiveDependencies  FIXABLE  ━━━━━━━━━━
+
+  × This hook specifies more dependencies than necessary: retry.
+  
+    24 │   const [session, setSession] = useState<Session>({ state: "loading" }),
+    25 │     [retry, setRetry] = useState(0);
+  > 26 │   useEffect(() => {
+       │   ^^^^^^^^^
+    27 │     const controller = new AbortController();
+    28 │     let running = false;
+  
+  i This dependency can be removed from the list.
+  
+    62 │       document.removeEventListener("visibilitychange", visible);
+    63 │     };
+  > 64 │   }, [retry]);
+       │       ^^^^^
+    65 │   if (session.state !== "active")
+    66 │     return (
+  
+  i React relies on hook dependencies to determine when to re-compute Effects.
+    Specifying more dependencies than required can lead to unnecessary re-rendering
+    and degraded performance.
+  
+  i Unsafe fix: Remove the extra dependencies from the list.
+  
+    64 │ ··},·[retry]);
+       │       -----   
+
+Checked 173 files in 1849ms. No fixes applied.
+Found 3 errors.
+Found 2 warnings.
+Found 11 infos.
+lint ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Some warnings were emitted while running checks.
+  
+
+[ELIFECYCLE] Command failed with exit code 1.
+[ELIFECYCLE] Command failed with exit code 1.

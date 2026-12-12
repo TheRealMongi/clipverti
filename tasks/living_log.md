@@ -3083,3 +3083,185 @@ Preparing only owner-approved completed work and its evidence for origin/main. L
 ### 2026-12-12 — publication prerequisite: explicit CI native media tools
 
 Pre-push review checks upstream Ubuntu24.04 runner inventory, which does not list FFmpeg. New approved probe tests invoke actual FFmpeg/FFprobe; added explicit official Ubuntu APT ffmpeg installation/version output before pnpm check in the existing checks job. No application, assertions, provider credentials, production workflow or hosted probe activation changed. Locally reviewed step ordering and single check invocation. Existing299-test/native-build evidence accepted; hosted CI will verify its own image/tool installation after push. Inventory source: https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md. Re-run unchanged publication guards against final candidate set before committing. Full goal/Task1ITERATE/Tasks4–6gate/iPhonedeferral retained.
+
+### 2026-12-12 — committed/pushed348cfd2; Task3.6 design supplement ready for owner review
+
+125approvedTask3.4–3.5files/about2.35MB published after zero-finding secret/private-path/key-block/size scan; tested app sources unchanged. Commit348cfd23f00db866529cb93add4ca624e47e0904 pushed to origin/main, exact HEAD/tracking hash match and clean tree immediately after push. GitHub Checks and preview run48975838822 completed success; no production target. Explicit FFmpeg CI prerequisite is validated by that hosted run. Push/CI receipts saved under docs/git/task-3.5.
+
+Started3.6 Req10/11/dependencies3.2–3.5. Approved2.18 has project list and completed-clips detail states, but not a saved original awaiting/passing its source check. Per dev-prompt UI TASK CHECK, prepared concrete saved-source-detail supplement before production UI: desktop source/status plus side metadata, mobile stacked/full-width actions, checking/checked/rejected/unconfirmed plus list-status clarification. No false Clips ready or blind paid retry; contact support on unconfirmed result. Reuses existing shadcn/tokens/source summaries/shells. Supplemental Vite design build passes20state×device×theme render cases, no overflow/errors, fonts loaded,48px essential controls, zero service calls; manual desktopLightchecked/mobileDarkunconfirmed inspected.
+
+Chrome selected tab closed; used owner-required Playwright fallback. Initial unprivileged static-server/interface calls were denied by sandbox; loopback-only public design gallery started with authorized escalation, session12749, no private/source files exposed. Review URL http://127.0.0.1:8792/?screen=checked&theme=light; saved20PNG/screens and render-result.json. Production3.6UI/backend/migration/hosted resource work not started; seek owner approval for this missing screen before implementation.3.6 unchecked. Future implementation must coordinate multipart commit/cancellation/account-deletion leases, durable CPU check, idempotent Project and actual same-account state; no new paid/upload/provider/deploy authority inferred. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — owner approves saved-source project detail; Task3.6 runtime starts
+
+Owner approves supplemental detail/list status design. Reuse20accepted desktop/phone/both-theme renders; implement checking/checked/rejected/unconfirmed with truthful queued-waiting copy when work has not started. Backend plan: authenticated idempotent completion records own the ordered part manifest; saved Project appears immediately with pending check state; existing scheduled Worker performs bounded durable commit/probe independently of browser/session lifetime. At most one in-flight claim per upload; no automatic repeat of uncertain commit/probe; fresh owner/deletion fences and cleanup-safe leases. Ready only after actual R2 size/identity plus trusted signed probe. Source check scheduling uses existing10min cron (may wait up to interval before starting), no new general Task4queue/pipeline work or paid resources. New migration/feature enablement must precede hosted use; local implementation/tests first, no deploy/provider call authority inferred. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+## Issue #131 — Edit context misread during Task3.6 preparation
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** An edit-tool search-escaping patch did not match the file; a subsequent preparation assertion found no source difference. No edit was applied and no application validation had run.
+**Root Cause:** JSON-escaped tool output was mistaken for additional source backslashes.
+**Resolution:** Owner approved preserving the existing source and resuming implementation/validation. Added literal percent, underscore and backslash search regression cases.
+**Files Affected:** docs/task-3.6/recovery; apps/web/src/lib/projects/projects.test.ts.
+**Prevention Note:** Inspect literal file contents before proposing changes to escaped strings.
+
+## Issue #132 — Task3.6 lint rejects intentional retry triggers and unrelated CSS selectors
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** Initial strict check stopped at three effect-dependency errors and two specificity warnings. Type checking and tests had not run.
+**Root Cause:** Retry counters intentionally trigger fresh requests without being read inside the effects; new generic div selectors also compared against unrelated PWA drawer selectors.
+**Resolution:** Owner approved the prepared four-file correction. Applied exact source hashes: explanatory dependency annotations and explicit source/search CSS classes. Validation resumes separately.
+**Files Affected:** ProjectDetail.tsx, ProjectsList.tsx, WorkspaceFrame.tsx, globals.css; docs/task-3.6/lint-recovery.
+**Prevention Note:** Explain deliberate request-refresh dependencies and prefer explicit scoped container classes.
+
+## Issue #133 — Expired-upload fixture violated creation/expiry ordering
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** One of332 tests failed while constructing an expired upload, before invoking the endpoint;331 passed and all strict checks passed.
+**Root Cause:** Fixture expiry was moved before the unchanged creation timestamp, violating expires_at>created_at.
+**Resolution:** Owner approved backdating fixture creation24hours before its already-expired timestamp. Applied exact prepared one-file correction; production behavior and expected409/noProject assertions unchanged.
+**Files Affected:** apps/web/src/lib/projects/projects.test.ts; docs/task-3.6/expiry-fixture-recovery.
+**Prevention Note:** Model elapsed lifetimes with ordered creation/expiry timestamps while keeping auth sessions valid.
+
+## Issue #134 — Browser verification script used CommonJS imports in an ES-module runtime
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** Browser verification stopped before creating contexts or sending requests: ReferenceError require is not defined.
+**Root Cause:** The Playwright tool executes the script as an ES module.
+**Resolution:** Owner approved the exact script-only correction to async ES-module imports for three Node built-ins. No assertions or application behavior changed.
+**Files Affected:** docs/task-3.6/runtime/browser.cjs; docs/task-3.6/browser-import-recovery.
+**Prevention Note:** Use ES-module imports in Playwright tool scripts.
+
+## Issue #135 — Playwright VM does not support dynamic imports
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** The approved import correction stopped with ERR_VM_DYNAMIC_IMPORT_CALLBACK_MISSING before creating any browser context.
+**Root Cause:** The tool runs code in a VM without a dynamic-import callback, rather than a normal Node module.
+**Resolution:** Read-only inventory confirmed URL/Buffer/browser support. Owner approved import-free equivalent strict assertions and a tracked loopback-only static server exposing built public fixture assets, with API/storage requests still intercepted. Applied exact prepared files.
+**Files Affected:** docs/task-3.6/runtime/browser.cjs and serve.py; browser-runtime-recovery.
+**Prevention Note:** Keep Playwright tool scripts import-free and serve local fixture assets from a scoped server.
+
+## Issue #136 — New workspace buttons did not inherit approved touch-target height
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Medium
+
+**Problem:** First real workspace browser case measured two New video buttons at32px rather than the approved48px target; no runtime errors or overflow.
+**Root Cause:** New project composition used the shared Button default without the workspace control-height override.
+**Resolution:** Owner approved the exact two-file fix: scope min-height:var(--control-height) to the new workspace and session panel. Applied hashes; shared Button behavior, shell and API unchanged. Browser validation resumes separately.
+**Files Affected:** WorkspaceFrame.tsx, globals.css; docs/task-3.6/control-size-recovery.
+**Prevention Note:** Measure composed controls in actual screens, including empty states.
+
+## Issue #137 — Passing validation log had an unclean terminal exit
+**Date:** 2026-12-12
+**Task:** 3.6 saved projects
+**Severity:** Low
+
+**Problem:** Final noninteractive check12683 printed all passing stages/332tests but its terminal returned143.
+**Root Cause:** Signal sender is not established. A passing footer was not treated as proof of clean command completion.
+**Resolution:** Owner approved one tracked-interactive retry without source changes. Session58738 exited0: lint, format, all strict types and332tests/25files pass. All35application source hashes match the successful Worker build. Earlier output and status retained.
+**Files Affected:** docs/task-3.6/check-pty-output.json, verification.json and validation-runner-recovery.
+**Prevention Note:** Capture final command status as well as test output; retain signal uncertainty rather than inventing a cause.
+
+### 2026-12-12 — owner approves Task3.6 local implementation completion
+
+Marked only3.6 complete after explicit owner approval. Accepted332tests/25files and strict checks with clean exit0, four desktop/phone×theme runtime flow cases/28screens,112-file copy audit, accessibility token audit and final oneCPU/1536MBlocal Worker buildexit0. All35application source hashes match. SavedProject creation/list/detail and durable source-check coordination delivered; hosted migration/probe-service activation/deployment remain separately tracked in rollout-checklist.md. No external/provider/media/paid/deploy/commit/push action. Parent3.0 remains open. Next incomplete subtask3.7 (platform presets), not started in this status-only turn. Full original run-dev-prompt objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+## Issue #138 — Platform rules depend on upload path and overlay context
+**Date:** 2026-12-12
+**Task:** 3.7 platform presets
+**Severity:** Low
+
+**Problem:** Treating old Facebook90second guidance or advertising safe-zone templates as universal organic-upload rules would misstate current platform behavior. X's published web portrait ceiling also excludes1080×1920.
+**Root Cause:** Official manual-upload,API,advertising and account-tier guidance have different scopes; overlay positions vary by device and text.
+**Resolution:** Read official sources and store source-scoped compatibility facts separately from Clipverti editorial defaults. Use conservative20–90second clips and720×1280forX. Label numerical caption margins as product choices; document manual/API distinctions and quarterly review due2027-03-12.17newpresettests and all349tests/strict checks pass.
+**Files Affected:** packages/shared/src/presets/platforms.ts and platforms.test.ts; docs/task-3.7/platform-review.md and quarterly-update.md.
+**Prevention Note:** Preserve source scope and review date; never claim a numerical overlay guarantee from advertising guidance.
+
+### 2026-12-12 — owner approves Task3.7 completion
+
+Marked only3.7complete after explicit owner approval. Accepted all6shared presets/currentprimarysource review,version2026-12-12.1,quarterlydeadline2027-03-12UTC and maintenanceguide.349tests/26files,17newpresetcases,strictchecks/copyauditpass; verifiedsourcehashesmatch. No code change,newtest,hostedactivation,provider/media/paidcall,commit/push/deploy. Parent3.0 remainsopen. Next incomplete task3.8PlatformPicker; not started in this status-onlyturn. Full original run-dev-prompt objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+## Issue #139 — Advanced length-container selector triggered unrelated specificity comparison
+**Date:** 2026-12-12
+**Task:** 3.8 platform selection
+**Severity:** Low
+
+**Problem:** First strict check stopped at one noDescendingSpecificity warning, before types/tests.
+**Root Cause:** Generic div selector for length-input containers compared against an unrelated PWA drawer rule.
+**Resolution:** Owner approved explicit platform-range-field classes on both containers and matching CSS. Applied exact two-file correction; styles, layout, controls and requests unchanged. Validation resumes separately.
+**Files Affected:** PlatformPicker.tsx, globals.css; docs/task-3.8/selector-recovery.
+**Prevention Note:** Use explicit classes for new containers instead of generic element selectors.
+
+## Issue #140 — Inline feature-disabled fixture triggered excess-property checking
+**Date:** 2026-12-12
+**Task:** 3.8 platform selection
+**Severity:** Low
+
+**Problem:** Type checking stopped at TS2353 in a settings test before tests ran.
+**Root Cause:** Inline environment override named a feature flag outside the handler's deliberately narrow database/auth parameter interface.
+**Resolution:** Owner approved a local variable for the identical environment fixture. Applied exact one-file correction with no casts, changed assertions or production edits.
+**Files Affected:** apps/web/src/lib/projects/selection.test.ts; docs/task-3.8/env-fixture-recovery.
+**Prevention Note:** Pass complete typed environment fixtures through named variables when handlers accept narrow structural capabilities.
+
+## Issue #141 — Browser conflict action and Advanced trigger target sizing
+**Date:** 2026-12-12
+**Task:** 3.8 platform selection
+**Severity:** Low
+
+**Problem:** Browser check used checkbox.check for a stale edit that intentionally rolls back on409. Inspection also found the Advanced trigger remained32px.
+**Root Cause:** check expects a persistent checked state; the conflict scenario correctly restores the saved state. Radix asChild overwrites data-slot, bypassing the generic workspace Button height selector.
+**Resolution:** Owner approved a click action followed by unchanged conflict/reload assertions, stricter trigger measurement and an explicit48px trigger class using the existing token. Applied exact three-file correction; persistence/auth/revision/modal behavior unchanged.
+**Files Affected:** PlatformPicker.tsx,globals.css; docs/task-3.8/runtime/browser.cjs and browser-conflict-recovery.
+**Prevention Note:** Test the intended final state after rejection and measure composed triggers as well as plain buttons.
+
+## Issue #142 — Exact text locator did not match a composed alert
+**Date:** 2026-12-12
+**Task:** 3.8 platform selection
+**Severity:** Low
+
+**Problem:** Browser fixture timed out waiting for the exact conflict-message element text.
+**Root Cause:** AlertDescription contains both the message and Reload button; whole-element exact text includes both.
+**Resolution:** Owner approved role-alert/full-message locators for both recovery waits, synthetic request/revision tracing and failing-page diagnostics. Applied exact script-only change. Existing fixture server had exited143; owner approved starting the same scoped server in a tracked terminal before one retry. No application change.
+**Files Affected:** docs/task-3.8/runtime/browser.cjs and alert-fixture-recovery.
+**Prevention Note:** Locate composed feedback by semantic role and message, and include the correct context in failure diagnostics.
+
+## Issue #143 — Phone modal was measured during its opening transition
+**Date:** 2026-12-12
+**Task:** 3.8 platform selection
+**Severity:** Low
+
+**Problem:** Desktop themes passed; phone bounds assertion sampled a drawer mid-animation.
+**Root Cause:** Snapshot did not wait for actual modal geometry to settle; the universal reduced-motion rule also lost to more specific library state selectors.
+**Resolution:** Owner approved a bounded geometry/animation wait and scoped Advanced content/overlay reduced-motion timing override. Applied exact two-file correction, preserving bounds assertions, shared component behavior and data paths.
+**Files Affected:** globals.css; docs/task-3.8/runtime/browser.cjs and modal-motion-recovery.
+**Prevention Note:** Measure settled geometry and verify reduced-motion specificity against composed library styles.
+
+### 2026-12-12 — owner approves Task3.8 local implementation completion
+
+Marked only3.8complete after explicit owner approval. Accepted378tests/28files and strict checksclean0, four desktop/phone×theme runtime flows/24screens,117-file copyaudit,52contrastpairs and final oneCPU/1536MBWorkerbuildclean0. All15application sourcehashesmatch. Project-specificplatformchoices and closedautomatic/customAdvanced delivered withownership/readiness/origin/session/rate/schema/revision/deletionguards and recovery. Temporaryfixture server32381 cleanedup; pre-existing backgroundsessions unchanged. Hostedmigration0007/activation/provider/media/paid/deploy/commit/pushremainseparate. Parent3.0remainsopen. Nextincomplete3.9credit-costdisplay,notstartedinthisstatus-onlyturn. Fulloriginalrun-dev-promptobjective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhoneretained.
+
+## Issue #144 — Credit summary paragraph selector triggered specificity lint
+**Date:** 2026-12-12
+**Task:** 3.9 credit cost display
+**Severity:** Low
+
+**Problem:** Initial strict check stopped on one noDescendingSpecificity warning before types/tests.
+**Root Cause:** A generic summary paragraph selector compared against the platform step's more specific final-paragraph selector.
+**Resolution:** Owner approved explicit credit-summary-detail/note classes and matching CSS. Applied exact two-file correction; arithmetic, API, units and behavior unchanged.
+**Files Affected:** CreditSummary.tsx,globals.css; docs/task-3.9/summary-selector-recovery.
+**Prevention Note:** Use explicit text classes in new sections instead of broad paragraph selectors.
+
+### 2026-12-12 — Owner approves Task 3.9 completion and commit/push
+
+Marked Task 3.9 complete following explicit owner approval. Accepted 428 tests, strict checks, four browser cases/24 screenshots, copy/contrast audits and the successful bounded Worker build; all 15 reviewed source hashes match. Required credits, current balance and shortfall use the approved per-second policy. Owner authorized committing and pushing accumulated verified Tasks 3.6–3.9 to the existing origin/main. No deployment or hosted activation is authorized by this action. Parent Task 3.0 remains open; Task 3.10 has not started. Full run-dev-prompt objective, Task 1 ITERATE and Tasks 4–6 gate remain unchanged.

@@ -1,0 +1,45 @@
+{
+  "task": "3.7",
+  "status": "owner_approved_complete",
+  "checkedComplete": true,
+  "requirements": [
+    "Req13",
+    "OpenQuestion9"
+  ],
+  "reviewedOn": "2026-12-12",
+  "nextReviewOn": "2027-03-12",
+  "presetVersion": "2026-12-12.1",
+  "platformCount": 6,
+  "strictChecks": {
+    "session": 70821,
+    "exitCode": 0,
+    "lint": true,
+    "format": true,
+    "typesAllPackages": true,
+    "tests": 349,
+    "testFiles": 26,
+    "newPresetTests": 17
+  },
+  "copyAudit": {
+    "passed": true,
+    "filesChecked": 112
+  },
+  "sourceHashes": {
+    "packages/shared/src/presets/platforms.ts": "22a08de6c7014a6472e712060c4a412ca1df17b9328e8dae9cea2877d0f88234",
+    "packages/shared/src/presets/platforms.test.ts": "4b425fb952e155363d09fb29017c82a419e3c162d15b42447d9189cecf2ecba8",
+    "packages/shared/package.json": "bedd18d2b995c0d3c2d4407db979229e38601ea09d51425ed0d7cfe46e2f3a2e",
+    "apps/web/src/lib/i18n/en.ts": "68b7838738376fad43064c151bfec853dc99836aadf3bc234c8a4d9a8494cf80"
+  },
+  "uiChanged": false,
+  "browserChecksNeeded": false,
+  "nativeBuildNeeded": false,
+  "validationScope": "Configuration, schemas, exported module path, catalog keys and maintenance notes; no renderer/framework change. No new native build or browser run needed for this data-only task.",
+  "externalActions": "Read-only public official documentation research only; no account changes, posting, media upload, provider call, paid use or deployment.",
+  "limitations": [
+    "Compatibility envelopes retain source route/account context; not a universal upload guarantee.",
+    "Numerical caption margins/title/hashtag styles are explicit Clipverti editorial choices, not official organic platform mandates.",
+    "Actual rendered media validation and real platform-overlay checks remain later render/export work.",
+    "Hosted activation and Task1 quality gate unchanged."
+  ],
+  "ownerApprovedDate": "2026-12-12"
+}

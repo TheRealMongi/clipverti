@@ -10,6 +10,7 @@ import { takeRateLimit } from "../auth/rate-limit";
 import { loadAppConfig } from "../config";
 import { t } from "../i18n";
 import type { UploadEnvironment } from "./handler";
+import { projectsEnabled } from "../projects/contracts";
 
 const inputSchema = z.object({ requestId: z.uuid() }).strict();
 const active =
@@ -82,6 +83,14 @@ export async function handleUploadCancel(
       return reply(204);
     }
     if (row.status === "complete") return reply(409, t("uploadCancelFailed"));
+    if (projectsEnabled(env)) {
+      const saved = await env.DB.prepare(
+        "SELECT project_id FROM ProjectUpload WHERE user_id=?1 AND upload_id=?2",
+      )
+        .bind(principal.id, row.id)
+        .first<{ project_id: string }>();
+      if (saved) return reply(409, t("projectSaving"));
+    }
     if (row.status === "aborted") return reply(204);
     if (row.lease_until > clock())
       return reply(409, t("uploadInitializing"), { "Retry-After": "2" });
@@ -93,7 +102,7 @@ export async function handleUploadCancel(
     );
     // Reuse the fail-closed uncertain state: no new signed URLs while abort runs.
     const claimed = await env.DB.prepare(
-      `UPDATE UploadSession SET status='uncertain' WHERE user_id=?1 AND id=?4 AND status IN ('initializing','ready','uncertain') AND lease_until<=?3 AND ${active} RETURNING id`,
+      `UPDATE UploadSession SET status='uncertain' WHERE user_id=?1 AND id=?4 AND status IN ('initializing','ready','uncertain') AND lease_until<=?3 AND ${active} ${projectsEnabled(env) ? "AND NOT EXISTS(SELECT 1 FROM ProjectUpload WHERE user_id=?1 AND upload_id=?4)" : ""} RETURNING id`,
     )
       .bind(...scope(), row.id)
       .first<{ id: string }>();

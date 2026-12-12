@@ -1,0 +1,8 @@
+{
+  "session": 32381,
+  "scope": "Temporary public browser-fixture server only",
+  "reason": "Browser checks complete; deliberate Ctrl-C cleanup",
+  "exitCode": 1,
+  "sessionStillRunning": false,
+  "observation": "Temporary server session exited after deliberate interrupt. A subsequent exact-command cleanup found no matching process."
+}

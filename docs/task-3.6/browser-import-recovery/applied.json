@@ -1,0 +1,9 @@
+{
+  "applied": true,
+  "file": "docs/task-3.6/runtime/browser.cjs",
+  "sha256Before": "69c9bbe604cddce5061e78e5a795f266c65a1b4f5c62eeaaad7d5a451eb1ec08",
+  "sha256After": "428025ea2a429ff29b96b537b77542f4458b6e7565cceb658ba61187b888ed16",
+  "observed": "Playwright tool returned ReferenceError: require is not defined before any browser context or request was created.",
+  "change": "Use asynchronous ES module imports for three Node built-ins. Browser assertions, routes, application code and synthetic-only service policy unchanged.",
+  "next": "Apply this script-only correction and resume the prepared browser validation; then copy/accessibility audits and native build if it passes."
+}

@@ -1,0 +1,37 @@
+{
+  "applied": true,
+  "files": [
+    {
+      "file": "apps/web/src/components/projects/WorkspaceFrame.tsx",
+      "sha256Before": "c1f6aabe4fc7c273c23944c0b1e1bfb7d43248b59ef5991d64692282ba68df79",
+      "sha256After": "e6e8473b0daf0f15fa598bcde2a660e423d4de70c2175669f7405af3e18ec4e3"
+    },
+    {
+      "file": "apps/web/src/app/globals.css",
+      "sha256Before": "4f216bac26bb00e621eec0b300ba5897569468a71c5e6ef6ee17dfff89fac197",
+      "sha256After": "ef5d8c58e3c18aad93e4a971a536acd34cecf8ad3f9c56733a40bff79d28280c"
+    }
+  ],
+  "observed": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "theme": "light",
+    "buttons": [
+      {
+        "text": "New video",
+        "height": 32
+      },
+      {
+        "text": "New video",
+        "height": 32
+      }
+    ],
+    "controlHeightToken": "3rem",
+    "overflow": false,
+    "pageErrors": []
+  },
+  "change": "Scope --control-height minimum to shadcn buttons inside the new project workspace and session retry panel. Reuses approved48px token, preserves all shared Button/shell behavior and API logic.",
+  "validation": "332tests/strict checks pass before this proposed layout correction. Browser flow stopped on first target-size assertion before uploads."
+}

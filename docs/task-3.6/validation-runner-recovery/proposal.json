@@ -1,0 +1,31 @@
+{
+  "status": "owner_approved_executed_passed",
+  "observed": {
+    "terminalSession": 12683,
+    "exitCode": 143,
+    "logStages": [
+      "lint passed",
+      "format passed",
+      "all strict TypeScript packages passed",
+      "332 tests /25 files passed"
+    ],
+    "rootCause": "Not established; signal sender is not identified. Do not equate a passing test footer with clean command completion."
+  },
+  "previousCleanValidation": "Session44822 exited0 with332 tests before the approved CSS/wrapper sizing correction.",
+  "proposal": "Run pnpm check once in a tracked interactive terminal, retaining complete output chunks and final exit status. No source or assertion changes. The same existing local synthetic test scope and restrictions apply.",
+  "currentBuild": {
+    "session": 2184,
+    "exitCode": 0,
+    "passed": true,
+    "action": "Completed; no retry needed."
+  },
+  "externalCallsOrDeployment": false,
+  "result": {
+    "session": 58738,
+    "exitCode": 0,
+    "tests": 332,
+    "files": 25,
+    "sourceChanges": false,
+    "rootCauseOfEarlierSignal": "Not established"
+  }
+}

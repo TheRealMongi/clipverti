@@ -1,0 +1,17 @@
+{
+  "packages/shared/src/credits.ts": "6531d2bac32efe21a9e1cce08f2ef93fb224ca74cbfbedb754ec412b4eef4110",
+  "packages/shared/src/credits.test.ts": "549ce4b788bc5dd1c906ec186b51c219aa6a18c7409a0ea82dfc7daa5f1aca25",
+  "packages/shared/package.json": "b7ae43ec8ac98e4f722d9609b73e609d2ead0ee114b39d11003c78864047b330",
+  "apps/web/src/lib/projects/quote.ts": "5150a5973e7eef21e4938e656de312b0459d81717ade1f9e3de49c4bcd41afe9",
+  "apps/web/src/lib/projects/quote.test.ts": "536249a074038886c57112814a744f0a972e5bfe01f98154bfd5b23269f999ea",
+  "apps/web/src/lib/projects/use-project-quote.ts": "815e3dfc334b9d300942a20efe8a2b1f5d018e2a24ceb8116ed017c8ff4b7f1f",
+  "apps/web/src/lib/shell.ts": "60d61a13689045584847cd471d6616cb5c3864218939fdf7b90ed2b9e408d352",
+  "apps/web/src/lib/shell.test.ts": "301247025ea2f4c464aea5b100655db7e229584bd502ac31a23662a27acde454",
+  "apps/web/src/lib/i18n/en.ts": "771db1c890b0da242d50aa9edafc08bd94d32000b6491f9bff61832303a1c3f9",
+  "apps/web/src/components/credits/CreditSummary.tsx": "28534a397a656db9eec547ed1673a9a525452b9bbe4b450bf2aed1794e6f9220",
+  "apps/web/src/components/projects/WorkspaceFrame.tsx": "bd224aec29f92319f8dc49d15773e8bd6aa8e31a0809780be15c89cbaf66af2f",
+  "apps/web/src/components/projects/ProjectPlatforms.tsx": "0630fa7cef89ec445518d32c768b2ff414009089b28df298140b9190fa3c54a0",
+  "apps/web/src/app/projects/[projectId]/platforms/page.tsx": "43ff943b892101130e81645b65bb692fc9b9f3fd35b1428126d0199e1cb59384",
+  "apps/web/src/app/api/projects/[projectId]/quote/route.ts": "4b9290a79a5f4309faf1609bae150dc38892897af430d26917ffa6be7401f859",
+  "apps/web/src/app/globals.css": "6b4bf4b8ba470b95607d00ff01aae75fc43ed54a25f106b63803384e56238606"
+}

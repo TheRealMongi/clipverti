@@ -1,4 +1,6 @@
 import { z } from "zod";
+import { projectsEnabled } from "../projects/contracts";
+import { probeConfigured } from "./probe";
 
 const schema = z.object({
   UPLOADS_ENABLED: z.literal("true"),
@@ -8,6 +10,14 @@ const schema = z.object({
 export interface PublicUploadConfig {
   uploadOrigin: string;
   bucket: string;
+  completeProjects?: boolean;
+}
+/** The customer workspace must not accept live uploads without its entire check path configured. */
+export function projectUploadConfig(env: unknown): PublicUploadConfig | null {
+  const config = publicUploadConfig(env);
+  return config && projectsEnabled(env) && probeConfigured(env)
+    ? { ...config, completeProjects: true }
+    : null;
 }
 /** Explicit public allowlist: never serialize signing credentials or the environment. */
 export function publicUploadConfig(env: unknown): PublicUploadConfig | null {

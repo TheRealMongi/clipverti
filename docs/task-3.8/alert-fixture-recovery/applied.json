@@ -1,0 +1,10 @@
+{
+  "applied": true,
+  "file": "docs/task-3.8/runtime/browser.cjs",
+  "sha256Before": "6b87e6848a0e940de3e4c7fd0f94033728373ddaab3368580f689b6f0adeca44",
+  "sha256After": "678fe30c5ebc0ef9ba6f4773ca3bf0494486543c74374a0d5c4a68b255705b60",
+  "observed": "Browser stops at exact-text conflict locator. AlertDescription contains message plus Reload button, so exact whole-element text does not match. No application error or unexpected request observed.",
+  "change": "Use alert role plus full message for conflict and failed-save waits. Keep outcome/reload assertions; add synthetic request revision/status trace and inspect the actual failing page. No application changes.",
+  "server": "Existing fixture server36905 reported exited; start same scoped public-fixture server once in a tracked interactive terminal before retry. No server code changes or external service calls.",
+  "next": "Apply script-only correction, start tracked loopback fixture server if exited, and run the bounded browser check once."
+}

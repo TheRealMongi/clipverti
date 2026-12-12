@@ -90,6 +90,59 @@ export function authorizationContext(
     now: context.clock(),
   };
 }
+
+declare const uploadCheckBrand: unique symbol;
+export interface UploadCheckPrincipal {
+  readonly [uploadCheckBrand]: true;
+}
+interface UploadCheckContext {
+  database: AuthDatabase;
+  ownerId: string;
+  uploadId: string;
+  token: string;
+  clock: () => number;
+}
+const uploadChecks = new WeakMap<UploadCheckPrincipal, UploadCheckContext>();
+/** Background source checks use a fenced server lease, never a fabricated customer session. */
+export async function authorizeUploadCheck(
+  database: AuthDatabase,
+  input: { ownerId: string; uploadId: string; token: string },
+  clock: () => number = Date.now,
+): Promise<UploadCheckPrincipal> {
+  resourceId.parse(input.ownerId);
+  z.uuid().parse(input.uploadId);
+  z.uuid().parse(input.token);
+  const proof = Object.freeze({}) as UploadCheckPrincipal;
+  uploadChecks.set(proof, { database, ...input, clock });
+  await uploadCheckContext(proof, database);
+  return proof;
+}
+export async function uploadCheckContext(
+  proof: UploadCheckPrincipal,
+  database: AuthDatabase,
+) {
+  const context = uploadChecks.get(proof);
+  if (!context || context.database !== database)
+    throw new AuthorizationError(401);
+  const row = await database
+    .prepare(
+      `SELECT u.id,u.object_key,u.size_bytes FROM UploadSession u JOIN ProjectUpload w ON w.upload_id=u.id AND w.user_id=u.user_id JOIN User a ON a.id=u.user_id WHERE u.user_id=?1 AND u.id=?2 AND u.status='complete' AND w.state='checking' AND w.lease_token=?3 AND w.lease_until>?4 AND NOT EXISTS(SELECT 1 FROM AccountDeletion WHERE user_id=?1)`,
+    )
+    .bind(context.ownerId, context.uploadId, context.token, context.clock())
+    .first<{ id: string; object_key: string; size_bytes: number }>();
+  if (!row) throw new AuthorizationError(401);
+  if (
+    row.object_key !==
+    `users/${context.ownerId}/projects/${context.uploadId}/source`
+  )
+    throw new AuthorizationError(403);
+  return {
+    ownerId: context.ownerId,
+    uploadId: context.uploadId,
+    key: row.object_key,
+    sizeBytes: row.size_bytes,
+  };
+}
 /** Validate an opaque R2 key, not a filesystem path or a client-supplied owner. */
 export function validateProjectObjectKey(
   principal: Principal,

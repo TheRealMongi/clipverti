@@ -12,7 +12,13 @@ import { Progress } from "../ui/progress";
 import { UploadDropzone } from "./UploadDropzone";
 import { UploadPicker } from "./UploadPicker";
 
-function ConnectedUpload({ controller }: { controller: UploadController }) {
+function ConnectedUpload({
+  controller,
+  completeProjects = false,
+}: {
+  controller: UploadController;
+  completeProjects?: boolean;
+}) {
   const view = useSyncExternalStore(
     controller.subscribe,
     controller.snapshot,
@@ -20,25 +26,28 @@ function ConnectedUpload({ controller }: { controller: UploadController }) {
   );
   const error = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    if (view.projectId) location.assign(`/projects/${view.projectId}`);
+  }, [view.projectId]);
+  useEffect(() => {
     if (view.error) error.current?.focus();
   }, [view.error]);
   useEffect(() => {
-    if (!view.active) return;
+    if (!view.active && !view.saving) return;
     return holdUploadScreen(
       navigator.wakeLock
         ? () => navigator.wakeLock.request("screen")
         : undefined,
     );
-  }, [view.active]);
+  }, [view.active, view.saving]);
   useEffect(() => {
-    if (!view.active) return;
+    if (!view.active && !view.saving) return;
     const exit = (event: BeforeUnloadEvent) => {
       event.preventDefault();
       event.returnValue = "";
     };
     window.addEventListener("beforeunload", exit);
     return () => window.removeEventListener("beforeunload", exit);
-  }, [view.active]);
+  }, [view.active, view.saving]);
   const progress = view.progress;
   return (
     <div className="upload-source-stack">
@@ -49,7 +58,7 @@ function ConnectedUpload({ controller }: { controller: UploadController }) {
       )}
       {view.loading ? (
         <p role="status">{t("uploadRestoring")}</p>
-      ) : view.records.length === 0 && !view.active ? (
+      ) : view.records.length === 0 && !view.active && !view.saving ? (
         <UploadDropzone
           disabled={view.removing}
           onFiles={(files) => void controller.choose(files)}
@@ -87,7 +96,15 @@ function ConnectedUpload({ controller }: { controller: UploadController }) {
           </CardContent>
         </Card>
       )}
+      {view.saving && (
+        <Card>
+          <CardContent className="upload-source-content">
+            <p role="status">{t("projectSaving")}</p>
+          </CardContent>
+        </Card>
+      )}
       {!view.active &&
+        !view.saving &&
         view.records.map((record) => (
           <Card key={record.requestId}>
             <CardContent className="upload-source-content">
@@ -99,6 +116,14 @@ function ConnectedUpload({ controller }: { controller: UploadController }) {
                   : t("uploadResumeHint")}
               </p>
               <div className="upload-source-actions">
+                {record.state === "parts_uploaded" && completeProjects && (
+                  <Button
+                    disabled={view.removing}
+                    onClick={() => void controller.save(record.requestId)}
+                  >
+                    {t("projectSaveAction")}
+                  </Button>
+                )}
                 {record.state !== "parts_uploaded" &&
                   (controller.canResume(record.requestId) ? (
                     <Button
@@ -133,7 +158,7 @@ function ConnectedUpload({ controller }: { controller: UploadController }) {
       {!view.loading && view.error && (
         <Button
           variant="outline"
-          disabled={view.active || view.removing}
+          disabled={view.active || view.saving || view.removing}
           onClick={() => void controller.load()}
         >
           {t("shellRetry")}
@@ -181,7 +206,10 @@ export function VideoUpload({ config }: { config: PublicUploadConfig | null }) {
       </Alert>
     );
   return controller ? (
-    <ConnectedUpload controller={controller} />
+    <ConnectedUpload
+      controller={controller}
+      completeProjects={config.completeProjects ?? false}
+    />
   ) : (
     <p role="status">{t("uploadRestoring")}</p>
   );

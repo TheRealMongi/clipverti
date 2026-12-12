@@ -1,0 +1,1227 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "passed": true,
+      "shots": [
+        {
+          "state": "loading",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 902,
+            "width": 1104,
+            "height": 74,
+            "top": 902,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 71.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "Loading credits",
+              "state": "loading"
+            }
+          ],
+          "quote": "Checking cost and balance…\n\nNo credits charged.\n\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-loading.png"
+        },
+        {
+          "state": "ready",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "2 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 2 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-ready.png"
+        },
+        {
+          "state": "shortfall",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1 credit",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 1 credit\n\nYou need 0.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-shortfall.png"
+        },
+        {
+          "state": "zero",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "0 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 0 credits\n\nYou need 1.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-zero.png"
+        },
+        {
+          "state": "unavailable",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 902,
+            "width": 1104,
+            "height": 74,
+            "top": 902,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Try again",
+              "height": 48,
+              "width": 80.59375
+            }
+          ],
+          "header": [
+            {
+              "text": "Credits",
+              "state": "unavailable"
+            }
+          ],
+          "quote": "We could not check the cost and your balance. Please try again.\n\nNo credits charged.\n\nTry again",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-unavailable.png"
+        },
+        {
+          "state": "quarter-credit",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1.25 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.25 credits needed\n\nYour balance: 1.25 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-light-quarter-credit.png"
+        }
+      ],
+      "loadingNoZero": true,
+      "exactSecondShortfall": true,
+      "refreshLedgerSnapshot": true,
+      "unavailableRetry": true,
+      "identityBoundResponse": true,
+      "focusClearance": true,
+      "settingsDoNotMultiplyCost": true,
+      "reload": true,
+      "foreignAndUnreadyNoQuote": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "passed": true,
+      "shots": [
+        {
+          "state": "loading",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 902,
+            "width": 1104,
+            "height": 74,
+            "top": 902,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 71.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "Loading credits",
+              "state": "loading"
+            }
+          ],
+          "quote": "Checking cost and balance…\n\nNo credits charged.\n\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-loading.png"
+        },
+        {
+          "state": "ready",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "2 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 2 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-ready.png"
+        },
+        {
+          "state": "shortfall",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1 credit",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 1 credit\n\nYou need 0.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-shortfall.png"
+        },
+        {
+          "state": "zero",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "0 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 0 credits\n\nYou need 1.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-zero.png"
+        },
+        {
+          "state": "unavailable",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 902,
+            "width": 1104,
+            "height": 74,
+            "top": 902,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Try again",
+              "height": 48,
+              "width": 80.59375
+            }
+          ],
+          "header": [
+            {
+              "text": "Credits",
+              "state": "unavailable"
+            }
+          ],
+          "quote": "We could not check the cost and your balance. Please try again.\n\nNo credits charged.\n\nTry again",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-unavailable.png"
+        },
+        {
+          "state": "quarter-credit",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 168,
+            "y": 851,
+            "width": 1104,
+            "height": 125,
+            "top": 851,
+            "right": 1272,
+            "bottom": 976,
+            "left": 168
+          },
+          "tabs": null,
+          "height": 1000,
+          "width": 1440,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1.25 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.25 credits needed\n\nYour balance: 1.25 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/1440-dark-quarter-credit.png"
+        }
+      ],
+      "loadingNoZero": true,
+      "exactSecondShortfall": true,
+      "refreshLedgerSnapshot": true,
+      "unavailableRetry": true,
+      "identityBoundResponse": true,
+      "focusClearance": true,
+      "settingsDoNotMultiplyCost": true,
+      "reload": true,
+      "foreignAndUnreadyNoQuote": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "passed": true,
+      "shots": [
+        {
+          "state": "loading",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 698,
+            "width": 358,
+            "height": 74,
+            "top": 698,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 71.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "Loading credits",
+              "state": "loading"
+            }
+          ],
+          "quote": "Checking cost and balance…\n\nNo credits charged.\n\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-loading.png"
+        },
+        {
+          "state": "ready",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "2 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 2 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-ready.png"
+        },
+        {
+          "state": "shortfall",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1 credit",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 1 credit\n\nYou need 0.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-shortfall.png"
+        },
+        {
+          "state": "zero",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "0 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 0 credits\n\nYou need 1.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-zero.png"
+        },
+        {
+          "state": "unavailable",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 653,
+            "width": 358,
+            "height": 119,
+            "top": 653,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Try again",
+              "height": 48,
+              "width": 80.59375
+            }
+          ],
+          "header": [
+            {
+              "text": "Credits",
+              "state": "unavailable"
+            }
+          ],
+          "quote": "We could not check the cost and your balance. Please try again.\n\nNo credits charged.\n\nTry again",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-unavailable.png"
+        },
+        {
+          "state": "quarter-credit",
+          "theme": "light",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1.25 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.25 credits needed\n\nYour balance: 1.25 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-light-quarter-credit.png"
+        }
+      ],
+      "loadingNoZero": true,
+      "exactSecondShortfall": true,
+      "refreshLedgerSnapshot": true,
+      "unavailableRetry": true,
+      "identityBoundResponse": true,
+      "focusClearance": true,
+      "settingsDoNotMultiplyCost": true,
+      "reload": true,
+      "foreignAndUnreadyNoQuote": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "passed": true,
+      "shots": [
+        {
+          "state": "loading",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 698,
+            "width": 358,
+            "height": 74,
+            "top": 698,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 71.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "Loading credits",
+              "state": "loading"
+            }
+          ],
+          "quote": "Checking cost and balance…\n\nNo credits charged.\n\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-loading.png"
+        },
+        {
+          "state": "ready",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "2 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 2 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-ready.png"
+        },
+        {
+          "state": "shortfall",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1 credit",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 1 credit\n\nYou need 0.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-shortfall.png"
+        },
+        {
+          "state": "zero",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "0 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.0167 credits needed\n\nYour balance: 0 credits\n\nYou need 1.0167 credits more.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-zero.png"
+        },
+        {
+          "state": "unavailable",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 653,
+            "width": 358,
+            "height": 119,
+            "top": 653,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Try again",
+              "height": 48,
+              "width": 80.59375
+            }
+          ],
+          "header": [
+            {
+              "text": "Credits",
+              "state": "unavailable"
+            }
+          ],
+          "quote": "We could not check the cost and your balance. Please try again.\n\nNo credits charged.\n\nTry again",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-unavailable.png"
+        },
+        {
+          "state": "quarter-credit",
+          "theme": "dark",
+          "overflow": false,
+          "footer": {
+            "x": 16,
+            "y": 614,
+            "width": 358,
+            "height": 158,
+            "top": 614,
+            "right": 374,
+            "bottom": 772,
+            "left": 16
+          },
+          "tabs": {
+            "x": 0,
+            "y": 780,
+            "width": 390,
+            "height": 64,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "height": 844,
+          "width": 390,
+          "controls": [
+            {
+              "text": "Refresh",
+              "height": 48,
+              "width": 93.828125
+            }
+          ],
+          "header": [
+            {
+              "text": "1.25 credits",
+              "state": "ready"
+            }
+          ],
+          "quote": "1.25 credits needed\n\nYour balance: 1.25 credits\n\nYour balance covers this video.\n\nBased on the full source video. No credits charged.\nRefresh",
+          "screenshot": "docs/task-3.9/runtime/screens/390-dark-quarter-credit.png"
+        }
+      ],
+      "loadingNoZero": true,
+      "exactSecondShortfall": true,
+      "refreshLedgerSnapshot": true,
+      "unavailableRetry": true,
+      "identityBoundResponse": true,
+      "focusClearance": true,
+      "settingsDoNotMultiplyCost": true,
+      "reload": true,
+      "foreignAndUnreadyNoQuote": true
+    }
+  ],
+  "trace": [
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 120
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 60
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 0
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "error",
+      "balance": 0
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "wrong-owner",
+      "balance": 75
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-light",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-light",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 120
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 60
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 0
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "error",
+      "balance": 0
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "wrong-owner",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "1440-dark",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 120
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 60
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 0
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "error",
+      "balance": 0
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "wrong-owner",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-light",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 120
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 60
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 0
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "error",
+      "balance": 0
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "wrong-owner",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    },
+    {
+      "case": "390-dark",
+      "projectId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "mode": "ready",
+      "balance": 75
+    }
+  ],
+  "pageErrors": [],
+  "unexpectedRequests": [],
+  "externalServiceCalls": 0,
+  "scope": "Real components; synthetic intercepted quote/auth/project/settings endpoints. Integer money/ledger/owner guards separately verified in SQLite tests."
+}

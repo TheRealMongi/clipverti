@@ -1,0 +1,610 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "passed": true,
+      "sameAccountTwoContexts": true,
+      "serverStatusPolling": true,
+      "reload": true,
+      "foreignAccountNeutral404": true,
+      "search": true,
+      "focus": {
+        "focused": true,
+        "rect": {
+          "x": 202.203125,
+          "y": 242,
+          "width": 445.796875,
+          "height": 48,
+          "top": 242,
+          "right": 648,
+          "bottom": 290,
+          "left": 202.203125
+        },
+        "height": 1000,
+        "header": 57
+      },
+      "screens": [
+        {
+          "state": "empty",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "New video",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-empty.png"
+        },
+        {
+          "state": "waiting",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-waiting.png"
+        },
+        {
+          "state": "checking",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-checking.png"
+        },
+        {
+          "state": "checked",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-checked.png"
+        },
+        {
+          "state": "list",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "Open project",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-list.png"
+        },
+        {
+          "state": "rejected",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Upload another video",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-rejected.png"
+        },
+        {
+          "state": "unconfirmed",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Contact support",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-light-unconfirmed.png"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "passed": true,
+      "sameAccountTwoContexts": true,
+      "serverStatusPolling": true,
+      "reload": true,
+      "foreignAccountNeutral404": true,
+      "search": true,
+      "focus": {
+        "focused": true,
+        "rect": {
+          "x": 202.203125,
+          "y": 242,
+          "width": 445.796875,
+          "height": 48,
+          "top": 242,
+          "right": 648,
+          "bottom": 290,
+          "left": 202.203125
+        },
+        "height": 1000,
+        "header": 57
+      },
+      "screens": [
+        {
+          "state": "empty",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "New video",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-empty.png"
+        },
+        {
+          "state": "waiting",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-waiting.png"
+        },
+        {
+          "state": "checking",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-checking.png"
+        },
+        {
+          "state": "checked",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-checked.png"
+        },
+        {
+          "state": "list",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "Open project",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-list.png"
+        },
+        {
+          "state": "rejected",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Upload another video",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-rejected.png"
+        },
+        {
+          "state": "unconfirmed",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Contact support",
+              "height": 48
+            }
+          ],
+          "gridColumns": "629.984px 450px",
+          "screenshot": "docs/task-3.6/runtime/screens/1440-dark-unconfirmed.png"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "passed": true,
+      "sameAccountTwoContexts": true,
+      "serverStatusPolling": true,
+      "reload": true,
+      "foreignAccountNeutral404": true,
+      "search": true,
+      "focus": {
+        "focused": true,
+        "rect": {
+          "x": 49.59375,
+          "y": 302,
+          "width": 324.40625,
+          "height": 48,
+          "top": 302,
+          "right": 374,
+          "bottom": 350,
+          "left": 49.59375
+        },
+        "height": 844,
+        "header": 0
+      },
+      "screens": [
+        {
+          "state": "empty",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "New video",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-empty.png"
+        },
+        {
+          "state": "waiting",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-waiting.png"
+        },
+        {
+          "state": "checking",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-checking.png"
+        },
+        {
+          "state": "checked",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-checked.png"
+        },
+        {
+          "state": "list",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "Open project",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-list.png"
+        },
+        {
+          "state": "rejected",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Upload another video",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-rejected.png"
+        },
+        {
+          "state": "unconfirmed",
+          "theme": "light",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Contact support",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-light-unconfirmed.png"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "passed": true,
+      "sameAccountTwoContexts": true,
+      "serverStatusPolling": true,
+      "reload": true,
+      "foreignAccountNeutral404": true,
+      "search": true,
+      "focus": {
+        "focused": true,
+        "rect": {
+          "x": 49.59375,
+          "y": 302,
+          "width": 324.40625,
+          "height": 48,
+          "top": 302,
+          "right": 374,
+          "bottom": 350,
+          "left": 49.59375
+        },
+        "height": 844,
+        "header": 0
+      },
+      "screens": [
+        {
+          "state": "empty",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "New video",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-empty.png"
+        },
+        {
+          "state": "waiting",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-waiting.png"
+        },
+        {
+          "state": "checking",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-checking.png"
+        },
+        {
+          "state": "checked",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Back to projects",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-checked.png"
+        },
+        {
+          "state": "list",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "New video",
+              "height": 48
+            },
+            {
+              "text": "Open project",
+              "height": 48
+            }
+          ],
+          "gridColumns": null,
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-list.png"
+        },
+        {
+          "state": "rejected",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Upload another video",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-rejected.png"
+        },
+        {
+          "state": "unconfirmed",
+          "theme": "dark",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Back to projects",
+              "height": 48
+            },
+            {
+              "text": "Contact support",
+              "height": 48
+            }
+          ],
+          "gridColumns": "358px",
+          "screenshot": "docs/task-3.6/runtime/screens/390-dark-unconfirmed.png"
+        }
+      ]
+    }
+  ],
+  "calls": {
+    "uploads": 4,
+    "parts": 4,
+    "completions": 4
+  },
+  "pageErrors": [],
+  "unexpectedRequests": [],
+  "externalServiceCalls": 0,
+  "scope": "Real production components and synthetic intercepted APIs/storage; backend SQLite and signed-probe behavior separately covered by332 passing tests."
+}
