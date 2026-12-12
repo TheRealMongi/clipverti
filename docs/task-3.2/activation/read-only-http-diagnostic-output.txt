@@ -1,0 +1,71 @@
+{
+  "readOnly": true,
+  "localNonce": {
+    "sourcesMatch": true,
+    "length": 64,
+    "fixtureFileMode": "0o600",
+    "secretFileMode": "0o600"
+  },
+  "fixtureRows": {
+    "users": 0,
+    "sessions": 0,
+    "uploads": 0
+  },
+  "deployedMetadata": {
+    "queriedVersion": "2e9188e4-6a9b-4f05-83d6-3cb628e56015",
+    "readSucceeded": true,
+    "selectedBindings": [
+      {
+        "name": "APP_ENV",
+        "type": "plain_text",
+        "value": "preview"
+      },
+      {
+        "name": "R2_UPLOAD_ACCESS_KEY_ID",
+        "type": "secret_text"
+      },
+      {
+        "name": "R2_UPLOAD_SECRET_ACCESS_KEY",
+        "type": "secret_text"
+      },
+      {
+        "name": "UPLOAD_PROOF_ENABLED",
+        "type": "plain_text",
+        "value": "true"
+      },
+      {
+        "name": "UPLOAD_PROOF_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "name": "UPLOADS_ENABLED",
+        "type": "plain_text",
+        "value": "true"
+      }
+    ]
+  },
+  "http": [
+    {
+      "path": "/api/health",
+      "method": "GET",
+      "status": 403,
+      "contentType": "text/plain; charset=UTF-8",
+      "cfMitigated": null,
+      "cfRay": "a68b6a0eeeace7d8-JNB",
+      "classification": "text",
+      "capturedBytes": 17,
+      "manualChallengeRequired": false
+    },
+    {
+      "path": "/_task32_upload_proof",
+      "method": "GET",
+      "status": 403,
+      "contentType": "text/plain; charset=UTF-8",
+      "cfMitigated": null,
+      "cfRay": "a68b6a0f2e4c73de-JNB",
+      "classification": "text",
+      "capturedBytes": 17,
+      "manualChallengeRequired": false
+    }
+  ]
+}

@@ -1,0 +1,1003 @@
+{
+  "passed": false,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "projects",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Projects",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "processing",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Finding the best moments…",
+      "buttons": [
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your clips are ready",
+      "buttons": [
+        {
+          "label": "Review clips",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "failed",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t finish your clips",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "credits",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You need more credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        },
+        {
+          "label": "Back to project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "payment-pending",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Confirming your payment",
+      "buttons": [
+        {
+          "label": "Back to credits",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "payment-cancelled",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your payment wasn’t completed",
+      "buttons": [
+        {
+          "label": "Choose a pack",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your first project starts here",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Loading your projects…",
+      "buttons": [],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "load-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t load your projects",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "not-found",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "This page isn’t available",
+      "buttons": [
+        {
+          "label": "Go to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "offline",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You’re offline",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "session-expired",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Sign in to continue",
+      "buttons": [
+        {
+          "label": "Sign in",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "projects",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Projects",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "processing",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Finding the best moments…",
+      "buttons": [
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your clips are ready",
+      "buttons": [
+        {
+          "label": "Review clips",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "failed",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t finish your clips",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "credits",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You need more credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        },
+        {
+          "label": "Back to project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "payment-pending",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Confirming your payment",
+      "buttons": [
+        {
+          "label": "Back to credits",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "payment-cancelled",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your payment wasn’t completed",
+      "buttons": [
+        {
+          "label": "Choose a pack",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your first project starts here",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Loading your projects…",
+      "buttons": [],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "load-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t load your projects",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "not-found",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "This page isn’t available",
+      "buttons": [
+        {
+          "label": "Go to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "offline",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You’re offline",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "state": "session-expired",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Sign in to continue",
+      "buttons": [
+        {
+          "label": "Sign in",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "projects",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Projects",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "processing",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Finding the best moments…",
+      "buttons": [
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your clips are ready",
+      "buttons": [
+        {
+          "label": "Review clips",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "failed",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t finish your clips",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "credits",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You need more credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        },
+        {
+          "label": "Back to project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "payment-pending",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Confirming your payment",
+      "buttons": [
+        {
+          "label": "Back to credits",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "payment-cancelled",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your payment wasn’t completed",
+      "buttons": [
+        {
+          "label": "Choose a pack",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your first project starts here",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Loading your projects…",
+      "buttons": [],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "load-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t load your projects",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "not-found",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "This page isn’t available",
+      "buttons": [
+        {
+          "label": "Go to projects",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "offline",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You’re offline",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "session-expired",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Sign in to continue",
+      "buttons": [
+        {
+          "label": "Sign in",
+          "height": 32
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "projects",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Projects",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        },
+        {
+          "label": "Open project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "processing",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Finding the best moments…",
+      "buttons": [
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your clips are ready",
+      "buttons": [
+        {
+          "label": "Review clips",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "failed",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t finish your clips",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "credits",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You need more credits",
+      "buttons": [
+        {
+          "label": "Buy 60 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 180 credits",
+          "height": 32
+        },
+        {
+          "label": "Buy 360 credits",
+          "height": 32
+        },
+        {
+          "label": "Back to project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "payment-pending",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Confirming your payment",
+      "buttons": [
+        {
+          "label": "Back to credits",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "payment-cancelled",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your payment wasn’t completed",
+      "buttons": [
+        {
+          "label": "Choose a pack",
+          "height": 32
+        },
+        {
+          "label": "Back to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Your first project starts here",
+      "buttons": [
+        {
+          "label": "New project",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Loading your projects…",
+      "buttons": [],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "load-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "We couldn’t load your projects",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "not-found",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "This page isn’t available",
+      "buttons": [
+        {
+          "label": "Go to projects",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "offline",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "You’re offline",
+      "buttons": [
+        {
+          "label": "Try again",
+          "height": 32
+        }
+      ],
+      "passed": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "state": "session-expired",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Sign in to continue",
+      "buttons": [
+        {
+          "label": "Sign in",
+          "height": 32
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "errors": [],
+  "scope": "Design-only render/layout review, not functional production verification; no external services connected."
+}

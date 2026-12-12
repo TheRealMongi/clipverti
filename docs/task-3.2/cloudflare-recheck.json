@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "requestedAccount": "sandiledlmn@gmail.com",
+  "targetAccountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "connectorIdentityMatches": false,
+  "connectorEmail": "oligasibanda@gmail.com",
+  "connectorVisibleAccountIds": [
+    "d56cccf2b181b6c1d811625edee7f83f"
+  ],
+  "chromeDevtools": "Navigation could not establish browser connection within60000ms",
+  "playwrightFallback": "Reached Cloudflare security verification, HTTP403; no account identity verified",
+  "hostedChangesMade": false,
+  "nextStep": "Reconnect the Cloudflare integration itself to the intended account; browser sign-in alone did not update connector identity"
+}

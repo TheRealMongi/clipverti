@@ -1,0 +1,9 @@
+
+ RUN  v5.0.4 /media/dlaminimongi/Storage/devs/clipverti
+
+
+ Test Files  1 passed (1)
+      Tests  32 passed (32)
+   Start at  20:44:26
+   Duration  398ms (tests 50%, transform 33%, import 13%, worker 4%)
+

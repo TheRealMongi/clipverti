@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { balancePresentation, softwareKeyboardVisible } from "./shell";
+import {
+  balancePresentation,
+  centeredFocusScrollDelta,
+  focusScrollDelta,
+  softwareKeyboardVisible,
+} from "./shell";
 
 describe("shell balance display", () => {
   it("distinguishes unavailable and loading from a genuine zero", () => {
@@ -74,6 +79,62 @@ describe("software keyboard navigation clearance", () => {
       expect(softwareKeyboardVisible({ ...normal, viewportHeight })).toBe(
         false,
       );
+    },
+  );
+});
+
+describe("focused content clearance from fixed desktop chrome", () => {
+  it.each([
+    [100, 148, 72, 487, 0],
+    [526.5, 574.5, 72, 487, 87.5],
+    [30, 78, 72, 487, -42],
+    [562, 610, 72, 585, 25],
+    [72, 487, 72, 487, 0],
+    [0, 800, 72, 487, -72],
+    [100, 148, 72, 50, 0],
+    [200, 100, 72, 487, 0],
+    [Number.NaN, 100, 72, 487, 0],
+    [0, Number.POSITIVE_INFINITY, 72, 487, 0],
+  ])(
+    "reveals %s..%s inside %s..%s with delta %s",
+    (targetTop, targetBottom, visibleTop, visibleBottom, expected) => {
+      expect(
+        focusScrollDelta({
+          targetTop,
+          targetBottom,
+          visibleTop,
+          visibleBottom,
+        }),
+      ).toBe(expected);
+    },
+  );
+});
+
+describe("centering a focused control's related region", () => {
+  it.each([
+    [278.5, 670.5, 526.5, 574.5, 72, 787, 45],
+    [278.5, 670.5, 526.5, 574.5, 72, 487, 195],
+    [278.5, 670.5, 526.5, 574.5, 72, 387, 245],
+    [278.5, 670.5, 526.5, 574.5, 72, 237, 337.5],
+    [83.5, 475.5, 331.5, 379.5, 72, 487, 0],
+    [0, 100, 20, 68, 72, 487, -229.5],
+    [Number.NaN, 670.5, 526.5, 574.5, 72, 487, 87.5],
+    [10, 10, 526.5, 574.5, 72, 487, 87.5],
+    [0, 800, 0, 800, 72, 487, -72],
+    [0, 800, 0, 48, 72, 50, 0],
+  ])(
+    "centres or safely clamps region %s..%s",
+    (regionTop, regionBottom, targetTop, targetBottom, visibleTop, visibleBottom, expected) => {
+      expect(
+        centeredFocusScrollDelta({
+          regionTop,
+          regionBottom,
+          targetTop,
+          targetBottom,
+          visibleTop,
+          visibleBottom,
+        }),
+      ).toBe(expected);
     },
   );
 });

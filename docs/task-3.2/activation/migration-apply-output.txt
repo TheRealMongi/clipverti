@@ -1,0 +1,20 @@
+
+ ⛅️ wrangler 4.171.1 (update available 4.173.1)
+───────────────────────────────────────────────
+Resource location: remote 
+
+Migrations to be applied:
+┌──────────────────┐
+│ name             │
+├──────────────────┤
+│ 0005_uploads.sql │
+└──────────────────┘
+--force passed, applying 1 migration(s) without prompt.
+🌀 Executing on remote database DB (17e14799-e3b5-403e-a0c8-764beeb4a8b6):
+🌀 To execute on your local development database, remove the --remote flag from your wrangler command.
+🚣 Executed 3 commands in 1.22ms
+┌──────────────────┬────────┐
+│ name             │ status │
+├──────────────────┼────────┤
+│ 0005_uploads.sql │ ✅     │
+└──────────────────┴────────┘

@@ -50,3 +50,64 @@ export function softwareKeyboardVisible({
   }
   return Math.max(baselineHeight, layoutHeight) - viewportHeight > 150;
 }
+
+/** Minimum page scroll needed to reveal a control inside unobscured bounds. */
+export function focusScrollDelta({
+  targetTop,
+  targetBottom,
+  visibleTop,
+  visibleBottom,
+}: {
+  targetTop: number;
+  targetBottom: number;
+  visibleTop: number;
+  visibleBottom: number;
+}): number {
+  if (
+    ![targetTop, targetBottom, visibleTop, visibleBottom].every(
+      Number.isFinite,
+    ) ||
+    targetBottom < targetTop ||
+    visibleBottom <= visibleTop
+  )
+    return 0;
+  if (targetBottom - targetTop > visibleBottom - visibleTop) {
+    return targetTop - visibleTop;
+  }
+  if (targetTop < visibleTop) return targetTop - visibleTop;
+  if (targetBottom > visibleBottom) return targetBottom - visibleBottom;
+  return 0;
+}
+
+/** Centre a related region, clamping the scroll so its focused control stays clear. */
+export function centeredFocusScrollDelta({
+  regionTop,
+  regionBottom,
+  ...bounds
+}: {
+  regionTop: number;
+  regionBottom: number;
+  targetTop: number;
+  targetBottom: number;
+  visibleTop: number;
+  visibleBottom: number;
+}): number {
+  const fallback = focusScrollDelta(bounds);
+  if (
+    ![regionTop, regionBottom, ...Object.values(bounds)].every(
+      Number.isFinite,
+    ) ||
+    regionBottom <= regionTop ||
+    bounds.targetBottom < bounds.targetTop ||
+    bounds.visibleBottom <= bounds.visibleTop ||
+    bounds.targetBottom - bounds.targetTop >
+      bounds.visibleBottom - bounds.visibleTop
+  )
+    return fallback;
+  const centered =
+    (regionTop + regionBottom - bounds.visibleTop - bounds.visibleBottom) / 2;
+  return Math.min(
+    bounds.targetTop - bounds.visibleTop,
+    Math.max(bounds.targetBottom - bounds.visibleBottom, centered),
+  );
+}

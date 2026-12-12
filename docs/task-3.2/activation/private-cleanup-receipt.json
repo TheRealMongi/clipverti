@@ -1,0 +1,12 @@
+{
+  "removedRevokedFixturePrivateFiles": [
+    "fixture-private.json",
+    "proof-secret.json",
+    "browser-trial.cjs",
+    "browser-read-only.cjs",
+    "browser-recovery.cjs"
+  ],
+  "keptSigningCredentialBackup": "Ignored .env.uploads-preview, mode0600, preview bucket only",
+  "helperSourceSnapshotSHA256": "aedc125b3316689d917c13667b7f626e1ddd91382cf8ef895bd439cf6455ef93",
+  "actualSecretValuesRecorded": false
+}

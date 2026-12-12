@@ -11,6 +11,10 @@ export interface DeletionStorage {
     limit: number;
   }): Promise<{ objects: { key: string }[]; truncated: boolean }>;
   delete(keys: string[]): Promise<void>;
+  resumeMultipartUpload?(
+    key: string,
+    uploadId: string,
+  ): { abort(): Promise<void> };
 }
 export interface AccountEnvironment {
   DB: AuthDatabase;
@@ -132,6 +136,48 @@ export function accountDeletionService(
     try {
       const userId = resourceId.parse(task.user_id),
         prefix = `users/${userId}/`;
+      // Abort issued upload capabilities before clearing committed objects/user rows.
+      const uploads = await db
+        .prepare(
+          "SELECT id,object_key,upload_id,lease_until FROM UploadSession WHERE user_id=?1 AND status NOT IN ('aborted','complete') LIMIT 20",
+        )
+        .bind(userId)
+        .all<{
+          id: string;
+          object_key: string;
+          upload_id: string | null;
+          lease_until: number;
+        }>();
+      for (const upload of uploads.results) {
+        if (!(await renew(id, lease))) return getTask(id);
+        if (!upload.upload_id && upload.lease_until > clock()) {
+          await release(id, lease, null);
+          return getTask(id);
+        }
+        if (
+          upload.object_key !==
+          `${prefix}projects/${resourceId.parse(upload.id)}/source`
+        )
+          throw Error("Invalid upload namespace");
+        if (upload.upload_id) {
+          if (!media.resumeMultipartUpload)
+            throw Error("Multipart cleanup unavailable");
+          await media
+            .resumeMultipartUpload(upload.object_key, upload.upload_id)
+            .abort();
+        }
+        // An unknown create has never issued URLs and contains no video parts.
+        await db
+          .prepare(
+            "UPDATE UploadSession SET status='aborted',lease_until=0 WHERE user_id=?1 AND id=?2 AND status!='complete'",
+          )
+          .bind(userId, upload.id)
+          .run();
+      }
+      if (uploads.results.length === 20) {
+        await release(id, lease, null);
+        return getTask(id);
+      }
       for (let batch = 0; batch < 4; batch++) {
         if (!(await renew(id, lease))) return getTask(id);
         stage = "storage";

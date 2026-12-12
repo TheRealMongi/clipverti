@@ -1,0 +1,18 @@
+{
+  "healthStatus": 200,
+  "results": [
+    {
+      "path": "/_task32_upload_proof",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/api/uploads",
+      "status": 405,
+      "contentType": null
+    }
+  ],
+  "passed": true,
+  "mutations": 0,
+  "uploads": 0
+}

@@ -1,0 +1,24 @@
+{
+  "readOnly": true,
+  "health": {
+    "path": "/api/health",
+    "status": 200,
+    "contentType": "application/json",
+    "cfMitigated": null,
+    "cfRay": "a68b6e1d0e8573be-JNB",
+    "title": "",
+    "errorCode": null
+  },
+  "helper": {
+    "path": "/_task32_upload_proof",
+    "status": 405,
+    "contentType": "application/json",
+    "cfMitigated": null,
+    "cfRay": "a68b6e38efd2c89d-JNB",
+    "errorCode": null,
+    "classification": "JSON"
+  },
+  "manualChallengeRequired": false,
+  "postRequests": 0,
+  "uploads": 0
+}

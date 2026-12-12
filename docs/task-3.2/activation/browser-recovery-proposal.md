@@ -1,0 +1,15 @@
+# Recovery after Python-path HTTP403 — working browser transport
+
+Prepared, not executed. The approved read-only diagnostic completed successfully: matching64-character private nonce source files (0600), zero fixture User/AuthSession/UploadSession rows, intended preview version/flags/secret names present. Python GET health/helper both received Cloudflare403 plain text; isolated browser GET health200 and helper405 JSON proves the helper accepts its nonce and reaches its method guard. No interactive challenge was encountered. The evidence isolates rejection to the Python HTTP request path; it does not identify the exact Cloudflare rule or require changing it.
+
+Proposed one recovery:
+
+- Use the successful isolated browser transport for one setup retry of the same fixed disposable fixture identity/session. Keep original failed setup evidence and write a separate recovery intent/receipt. Setup remains fixed-scope, nonce-gated and preview-only; no email or AUTH_SECRET export. If a fixture already exists, the existing helper rejects overwrite.
+- After confirmed setup, attach only its synthetic HttpOnly/Secure session cookie in the isolated context. Run the original unused trial: one authenticated metadata-only upload-start request, one direct R2 PUT of exactly32 synthetic non-video bytes. Verify the exact account/bucket/fixture key, one-part plan,15-minute signature lifetime,200 response and exposed ETag. Do not complete an object or start any media processing.
+- Browser interception allows only required same-origin GETs, one setup POST, one upload-start POST, one32-byte PUT to the exact approved preview-bucket namespace and one cleanup POST. Abort analytics and unrelated writes. No automatic retries.
+- Perform the already-authorized fixed-fixture cleanup using the same browser transport even if the upload check fails: abort its multipart handle, verify no completed objects, delete only the disposable user/session/staging rows and its user-specific rate-limit keys. Never delete shared network rate-limit rows or customer data. Record cleanup honestly.
+- Then deploy the normal preview entrypoint without the helper and remove the temporary UPLOAD_PROOF_TOKEN secret. Verify the helper is absent, signing secrets remain, preview health is valid and production deployment version is unchanged. These restoration actions are part of the original approved trial cleanup, not a new trial.
+
+No application, helper authorization, nonce, signing credential or CORS change. Production unchanged. Same one32-byte upload allowance and total$0.01incrementalR2 ceiling; no user videos, purchases, plan change, model calls or second upload trial. Stop on a new failure after necessary scoped cleanup; no automatic repeated setup, R2 initialization or part PUT.
+
+Expected exit: one successful browser upload proof with verified cleanup/helper removal, or a preserved failed proof plus scoped cleanup and a concrete next proposal. No further quality retest or Task3.3 implementation in this recovery cycle.

@@ -1,0 +1,7 @@
+{
+  "action": "setup",
+  "passed": false,
+  "errorType": "HTTPError",
+  "status": 403,
+  "outcome": "uncertain; no automatic replay"
+}

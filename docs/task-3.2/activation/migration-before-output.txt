@@ -1,0 +1,36 @@
+[
+  {
+    "results": [
+      {
+        "name": "0001_init.sql"
+      },
+      {
+        "name": "0002_auth.sql"
+      },
+      {
+        "name": "0003_google_auth.sql"
+      },
+      {
+        "name": "0004_account_deletion.sql"
+      }
+    ],
+    "success": true,
+    "meta": {
+      "served_by": "v3-prod",
+      "served_by_region": "WEUR",
+      "served_by_colo": "LIS",
+      "served_by_primary": true,
+      "timings": {
+        "sql_duration_ms": 0.4566
+      },
+      "duration": 0.4566,
+      "changes": 0,
+      "last_row_id": 0,
+      "changed_db": false,
+      "size_after": 229376,
+      "rows_read": 4,
+      "rows_written": 0,
+      "total_attempts": 1
+    }
+  }
+]

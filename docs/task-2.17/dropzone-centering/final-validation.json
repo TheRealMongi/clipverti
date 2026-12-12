@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "strictChecks": {
+    "testsPassed": 190,
+    "log": "check-output.txt"
+  },
+  "fixtureBuildPassed": true,
+  "browserCasesPassed": 8,
+  "browserErrors": 0,
+  "nativeWorkerBuild": {
+    "exitCode": 0,
+    "offlineRevision": "49c59d928fc243dc",
+    "log": "worker-build-output.txt"
+  },
+  "physicalFirefoxRetest": "pending",
+  "deployed": false,
+  "scope": "Desktop keyboard focus centers the complete dropzone in the usable area between the header and action bar. Short windows clamp scrolling to keep the focused control clear. Other controls retain minimum reveal; mobile geometry unchanged."
+}

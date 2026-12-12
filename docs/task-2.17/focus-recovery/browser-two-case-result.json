@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "theme": "light",
+      "height": 600,
+      "before": {
+        "top": 526.5,
+        "bottom": 574.5,
+        "actionTop": 502,
+        "clearance": 0
+      },
+      "corrected": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 88,
+        "top": 438.5,
+        "bottom": 486.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 502,
+        "actionHeight": 74,
+        "margin": 72
+      },
+      "minimumScroll": true,
+      "noExtraScroll": true,
+      "resized": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 188,
+        "top": 338.5,
+        "bottom": 386.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 402,
+        "actionHeight": 74,
+        "margin": 72
+      },
+      "taller": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 239,
+        "top": 287.5,
+        "bottom": 335.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 351,
+        "actionHeight": 125,
+        "margin": 72
+      },
+      "staleTargetGuard": true,
+      "noActions": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 455,
+        "top": 71.5,
+        "bottom": 119.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 500,
+        "actionHeight": 0,
+        "margin": 72
+      },
+      "cleanup": {
+        "mainGone": true,
+        "scrollCalls": 0
+      },
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "height": 600,
+      "before": {
+        "top": 526.5,
+        "bottom": 574.5,
+        "actionTop": 502,
+        "clearance": 0
+      },
+      "corrected": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 88,
+        "top": 438.5,
+        "bottom": 486.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 502,
+        "actionHeight": 74,
+        "margin": 72
+      },
+      "minimumScroll": true,
+      "noExtraScroll": true,
+      "resized": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 188,
+        "top": 338.5,
+        "bottom": 386.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 402,
+        "actionHeight": 74,
+        "margin": 72
+      },
+      "taller": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 239,
+        "top": 287.5,
+        "bottom": 335.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 351,
+        "actionHeight": 125,
+        "margin": 72
+      },
+      "staleTargetGuard": true,
+      "noActions": {
+        "focused": true,
+        "visibleFocus": true,
+        "scrollY": 455,
+        "top": 71.5,
+        "bottom": 119.5,
+        "headerBottom": 57,
+        "headerHeight": 57,
+        "actionTop": 500,
+        "actionHeight": 0,
+        "margin": 72
+      },
+      "cleanup": {
+        "mainGone": true,
+        "scrollCalls": 0
+      },
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Compiled source regression: forced no-native-scroll, minimal scroll, dynamic height, resize, stale target, unmount and mobile geometry. Physical Firefox confirmation remains separate."
+}

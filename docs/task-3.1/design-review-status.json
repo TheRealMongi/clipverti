@@ -1,0 +1,21 @@
+{
+  "task": "3.1",
+  "complete": true,
+  "designApproval": "approved",
+  "productionChanged": false,
+  "buildPassed": true,
+  "screenRenderCasesPassed": 52,
+  "overlayInteractionCasesPassed": 4,
+  "renderErrors": 0,
+  "evidence": "design-render-result.json",
+  "desktopProposal": "Combined upload and platform selection",
+  "mobileProposal": "Separate upload/check and platform/rights steps",
+  "advancedProposal": "Project-specific; closed by default; desktop Dialog/mobile Drawer",
+  "serverSession": 41745,
+  "reviewURL": "http://192.168.18.32:8790/",
+  "nextStep": "Task3.2 multipart-upload initiation and short-lived signed part URLs; production implementation remains separate.",
+  "iphoneCoverage": "Owner-deferred under Task2.17",
+  "serverNote": "Initial server89367 exited143 after successful renders. Restored same isolated server configuration for owner review; no rebuild or test repeat.",
+  "ownerApprovalExact": "yes",
+  "approvalDate": "2026-12-11"
+}

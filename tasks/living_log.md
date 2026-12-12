@@ -2729,3 +2729,213 @@ Ownerapprovedmarking2.16completeandproceeding. Updatedcheckbox/verification. Tas
 ### 2026-12-11 — Task2.17 physical fixture ready; Android first observation pending
 
 OwnerreportsXiaomiRedmiNote15andLinuxlaptop(possiblyDebian);browsernamespending. Staticbuildoftheapprovedshared-shellfixturepassed;isolatedserver97747servesonlycompiledpublicartifactsfrom.cache/task-2.17-physical-fixtureonLAN192.168.18.32:8788. GETdelivery/isolationchecksroot200/privateenv/source/APIpaths404pass;CSPconnect-srcnone. Singleautomatedpreparationconfirms4tabs/themepersist/noerrors/noAPIcallsbutcountsaszerophysicalpasses. Manualguideandphysical-results.jsonsaved;owneropensAndroidfirst,thenreportlayout/browser. iPhoneunavailable/pending/noexceptionapproved. Serverintentionallyleftforownerreview,notproduction/publictunnel;noauth/email/realmedia/provideraction. Task2.16ownercomplete;publishitsclosureevidencewithoutTask2.17unfinishedfixture. Fullgoal/ITERATE/Tasks4–6gatepreserved.
+
+### 2026-12-11 — Task2.17 Android initial physical observation passed
+
+OwneronXiaomiRedmiNote15reportsChrome,fixtureloadsandshowsNew/Projects/Credits/Accounts alongbottom. Savedexactobservationasandroid-01-initial-loadpass;scopeonlyload/navigationpresence,theme/interactions/installnotinferred. NextguidedstepAndroidAccount/AppearanceLight+reload/readability. LaptopandiPhonechecksremainpending;temporaryisolatedfixture97747leftavailableforreview. Noappchange/test/deploy/realmedia/account/email/provideraction;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android Light observation recorded
+
+OwnerrespondedtoLight/reloadstep: “It does say Light, with readable text and no clipped buttons or content”. Savedexactreplyasandroid-02-lightpasswithowner-reportedscopelimits,noindependentcapture/broaderinference. NextDark/reload/readability/clipping. Task2.17stillopen;laptop/iPhoneandremainingAndroidchecks pending;server97747available. Noappchange/retest/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android Dark passed
+
+Ownerconfirmed“yes”toDark/reload/readability/no-clippingquestion on RedmiNote15/Chrome. Savedandroid-03-darkpass;threephysicalobservationssofar(initialload,Light,Dark),notcomplete-devicecertification. NextSystem/device-settingfollowcheck. Laptop/iPhone/remainingAndroidchecks pending;noappchange/retest/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android System theme passed
+
+OwnerconfirmedSystemfollowsthephoneoppositethemebeforeandafterreload. Savedandroid-04-system-themepasswithscope:owner-observedfollowing/reload,noindependentfirst-paintflashmeasurement. Nextactualsoftwarekeyboard/editing/fixed-barclearance/restoration. Task2.17open;laptop/iPhoneandremainingAndroidchecks pending;noappchange/test/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android keyboard clearance/restoration passed
+
+Ownerreportsfieldvisiblewhiletyping,bothtabs/actionbarhidden,andbarsreturnafterkeyboarddismissal. Savedexactreplyasandroid-05-software-keyboardpass;theme/orientationnotseparatelyinferred. Nextlastcontentcontrolscrollclearanceabovefixedbars. Task2.17open;laptop/iPhoneandremainingAndroidchecks pending;noappchange/test/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android last-control clearance passed
+
+OwnerconfirmedwholeLastcontentcontrolvisible/tappableabovefixedactions/tabswithkeyboarddismissed. Savedandroid-06-bottom-control-clearancepass;noothertheme/orientationinferred. Nextrotation/edge-spacinginspectioninLightandDark. Task2.17open;laptop/iPhoneandremainingAndroidchecks pending;noappchange/test/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android rotation and edge-spacing passed
+
+Ownerconfirmedportrait/landscaperotation/text/buttons/nav/edge-spacing/nohorizontalclippinginLightandDark. Savedandroid-07-orientation-and-edgespass. Androidshared-shelllayoutsequencepassedbyowner;actualHTTPSappinstallation/fullscreenstillpending. Nextguidedpreviewlogin/Accountsettings/installofferobservation;noassistantauth/email/upload/deleteaction. Laptop/iPhonepending,Task2.17unchecked/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android Install option observed
+
+Ownerclarifiedbuttonlabel“It just says Install”beforeclickingintheguidedHTTPSpreviewflow. Savedandroid-08-https-install-offerasobserved,notinstallationpass;actualinstall/launchpending. NextownertapsInstall/completesnormalinstallation/opensactualappiconandreportsbrowserchromebehaviour. Noassistantdeviceinstallation/auth/email/delete/upload/provideraction. Task2.17open/laptop+iPhonepending/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android actual install/standalone launch passed
+
+Ownerconfirmed“yes”afterguidedChromeInstallandactualhome-screen/app-drawerlaunchwithoutChromeaddressbar. Savedandroid-09-installed-launchpass;installedapptheme/persistence/layoutchecksremainpending. Noemulationusedforthisresult. NextinstalledLight/Darkclose-reopeninspection. Task2.17open/laptop+iPhonepending;noassistantappchange/deploy/auth/email/delete/upload/provideraction;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android installed theme persistence and promotion hiding passed
+
+Ownerreports“Each choice persists and the installation offer has disappeared.” Savedandroid-10-installed-theme-persistencepassforLight/Darkclose-reopenpersistenceandabsentinstallpromotion. Readability/clippingnotseparatelyaffirmedinreply,sooneinstalledlayoutconfirmationremainsbeforelaptop. Task2.17open/iPhonepending/noexception;noappchange/retest/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Android installed layout passed; current product scope clarified
+
+OwnerconfirmsinstalledLight/Darktext/buttonsreadable/unclippedandnotesonlyauth/accountpagesexist. Savedexactandroid-11-installed-layoutpass,explicitlylimitedtocurrentpages. Thismatchesimplementation:reusableworkspaceshellfixtureseparate;futureproject/upload/review/billingpagesnotclaimedimplemented/tested. AvailableAndroidreviewsequencecompletebyowner;Task2.17stillopenforlaptopandiPhone(noexception). Nextlaptopfixture/browser/topnav. Noappchange/deploy/retest/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 navbar revision prepared after physical feedback
+
+OwnerreportsFirefoxlaptopoversizednavandconfirmsChromealsoaffected;clarifiedChromeisoncurrentcomputer,separatefromlaptop. Recordsseparatedaccordingly. ChromiumreproducesCSS56header/44controls/50group,3pxgroupclearance. Preparedunapplieddesktop-only36controls/42group/unchanged56header/text/mobileproposaldiff+hashes andLight/Darkcomparisonhttp://192.168.18.32:8788/navbar-review/. Actualappfixtureunchanged. AuxiliaryFirefoxCLIcannotlaunch(expected1553,cache1572);nopackageinstall/profiletouch/retry. InitialpreviewrunnerfalsebecauseLighttransition36.046875andincorrecthidden-desktopassertionsatmobile;allmobilegeometryunchanged/Darkexact. Savedfailedreceiptandpreparedunappliedactual-animationwait/viewport-conditionaltestfix. NeedownerUI/recoveryapprovalbeforeCSS/testapply/rebuild/focusedvalidation;donotclaimnewphysicalpass. docs/task-2.17/navbar-revision/recovery-proposal.md. Server97747continuesforreview;noappsource/deploy/provider/account/emailaction;Task2.17unchecked/iPhonepending/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — approved Task2.17 compact navbar applied and validated locally
+
+OwnerapprovedCSS+previewtestcorrection. Appliedexacthash-bound44→36desktopcontrols,56headerkept,42navgroup/avatar28/icon20;existingprivateDesktopShell/AccountMenuclassesonly. Appliedactual-animationwait/viewport-awaretestcorrection;rebuiltisolatedstaticfixture. Dedicatedactual-source4caseChromiumchecks(Light/Darkdesktop+phone)pass:exactdimensions,opaque2pxfocus/menuHomeEnd/Escape/return,noerrors/overflowandmobilegeometryidentical.170tests/lint/format/stricttypespass;nativeWorker17846exit0/newSWrevisiondf5d80d5fff73c9f. Historicalfailedpreview/snapshotsretained;noFirefoxbundleinstall/newFirefoxautomationclaim. Noappcommit/push/deployment;currentownerfixtureupdatedonserver97747andcomparisonpagepreservedwithappliedstatus. AskownerrefreshFirefoxlaptopandChromecurrentcomputerandconfirmboth-themenavbar;physicalpasspending. Task2.17unchecked/remaininglaptop+iPhonepending/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 compact navbar physical review accepted
+
+Owneransweredyesafterhard-refreshrequestforFirefoxlaptopandChromeonthecurrentcomputerinLight/Dark. Savedseparateobservations/laptop-03pass;resolvednavbarrevisionstatuswithoutremovingoriginalissuereports. Physicalacceptancelimitedtonavbarsizing;remaininglaptoptheme/reload/content/keyboard/window/installchecksnotinferred. NextFirefoxLight/Darkpersistence/readabilitystep. Task2.17unchecked/iPhonepending/noexception;noappchange/retest/deploy/provider/account/emailaction;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Firefox laptop Light/Dark persistence and layout passed
+
+Ownerconfirmedyes toLight/reloadandDark/reloadpersistence/readability/no-clipping. Savedlaptop-04-theme-persistence-layoutpass;System/keyboard/window/installnotinferred. NextactualkeyboardSkip/Enter/Tab/focusclearance. Task2.17unchecked/iPhonepending;noappchange/retest/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Firefox first-Tab skip link visible
+
+ClarifiedfixtureURLafterowneraskedwhichpage. OwnerconfirmedSkip to contentappearsonfirstTabafterFirefoxreload. Savedlaptop-05-skip-link-visiblepassonly;activation/focustransfer/laterorderremainpending. NextEnterthenTabtofirstcontentcontrol. Task2.17unchecked/iPhonepending;noappchange/test/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Firefox skip activation/focus transfer confirmed; viewport clarification pending
+
+OwnerconfirmedChooseavideovisiblefocusafterSkip/Enter/Tab,andnotedexpectationofcenteringwithoutobservedcentering. Savedexactlaptop-06-skip-focus-transferpassforfocusonly;notclaimingunobscuredgeometryorascrolldefect. Explainpurposeisbypassnavigation/keepfocusvisible,thenaskwhetherbuttonfullyvisible/clearofnavbarbeforeanylayoutchange. Task2.17unchecked/iPhonepending;noappchange/retest/deploy/realmutation;fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — Task2.17 Firefox focused control hidden by action bar; bounded fix prepared
+
+OwnerconfirmsfocusedChooseavideohidesunderfixedactionbarunlessmanuallyscrolled;recordedlaptop-07fail. NaturalChromium1366×900/700/600/500checksallclear,soearlierChromiumcoverageinsufficient. KeyboardfocuswithpreventScrollreproducesnocorrectivescrollconditionat600h(button526.5..574.5/barTop502/scrollY0),savedassimulationnotnativeFirefoxproof. Preparedformattedunapplied3filepatch:desktop-onlymainfocus/resizeRAFfallbackmeasuresactualchrome,reusesexistingfocusmargins,minimalscrollonlywhenoccluded,stabletarget/cleanupguards,mobilehandlingunchanged;puregeometryhelper+10cases. Exactfiles/hashes/diffandboundedvalidation/physicalexitin docs/task-2.17/focus-recovery/recovery-proposal.md;awaitownerperErrorRecoverybeforeapply/tests/rebuild. NoFirefoxinstall/appchange/deploy/realmutation. Task2.17unchecked/remaininglaptop+iPhonepending/fullgoal/ITERATE/gatesretained;fixture97747remainsavailable.
+
+### 2026-12-11 — approved focus fix applied; intentional layout-trigger lint annotation pending
+
+Appliedexact3filehash-boundfocusfixand10geometrycases. Targeted22shelltests pass; isolatedfixturebuild pass. pnpmcheck46276stoppedatlint/correctness/useExhaustiveDependencies:actionHeightconsideredextra. Thisstatewrites--shell-action-height/layoutCSS,soeffectrecheckaftermeasuredlayoutupdateisintentional;removingtriggerwoulddropdynamicbarcoverage. Preservedcheck-output;no browserregression/nativebuild/strictcontinuationrun. Preparedunappliedone-commentscopedannotation+fullsnapshot/diff/hashin docs/task-2.17/focus-recovery/layout-trigger-proposal.json;runtime/test/assertions/globallintrulesunchanged. AwaitownerperErrorRecoverybeforeapplying/resumingauthorizedfocusedchecks. Fixture97747continues;actualFirefoxconfirmationpending/Task2.17unchecked/iPhonepending/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — focus correction strict checks passed; test focused-margin reader correction pending
+
+Ownerapprovedone-commentlayouttriggerannotationappliedwithhashverification. pnpmcheck47133pass:lint/format/types/180tests;fixture31313buildpass. Browserregressionallactualfocusvisibility/resize/tallerbar/no-extra-scroll/stale-target/unmount/mobilegeometrychecks pass/noerrors. OverallfalseonlyminimumScrollintwo600hcases:testreadmarginbeforefocus(:focus-visiblenotmatched→0),whileappcorrectlyuses72pxfocusedmargin/header57→15clearance;appscroll88vsincorrecttestexpected72.5. Originalresultpreservedbrowser-initial-result.json. Preparedunappliedtest-onlypost-focusmargin/headerHeightreader+hash/diff;repeatonly600Light/Darkonce,reuse900/mobilepasses,noappchange/rebuild/fullretest. AwaitownerErrorRecoveryapproval docs/task-2.17/focus-recovery/focused-margin-proposal.json. NativeWorker73012wasalreadyrunningbeforefixturefailure;collectcompletionwithoutnewbuild. Fixture97747available;physicalFirefoxretrypending/Task2.17unchecked/iPhonepending/fullgoal/ITERATE/gatesretained.
+
+### 2026-12-11 — focus measurement correction approved; targeted validation passed
+
+Appliedowner-approvedhash-boundtest-onlyfocused-marginreader;ranexactlytwo1366×600Light/Darkcasesonce. Bothpass:focusclearwithminimumscroll88pxincluding15pxCSSclearance,alreadyclearstable,resize/tallerbarclear,staletargetguard/unmountcleanup/nofooterheadercasepass/noerrors. Reusedfour900px/mobilepassesfromoriginalreceipt;nomobile/fullsuite/buildrepeatforfixturecorrection. Existingstrict180testsandnativebuild73012exit0/f21e8b4cd820c1e0retained. Rawinitialfailureandnewtwo-caseresultseparate;aggregatefinal-validation.jsonstatesexactscopecounts. Sourcefixalreadyinownerstaticfixture;requestactualFirefoxhardrefreshSkip/Enter/Tabreviewbeforeclosingphysicalissue. Noappcommit/push/deploy/provider/account/emailaction. Task2.17unchecked/laptopremaining+iPhonepending/fullgoal/ITERATE/gatesretained;server97747available.
+
+### 2026-12-11 — owner-requested dropzone centering implemented and locally validated
+
+Owner reports the button is only slightly visible above the action bar and requests vertical centering of the whole drag-and-drop component. Applied this explicit refinement to desktop keyboard focus: mark the shared dropzone as a centered focus region, center its full bounds within the actual header/action-bar clearance, and clamp scrolling to preserve focused-control visibility when the window is too short. Ordinary controls retain minimum reveal; initial page layout and mobile handling are unchanged. Ten new geometry cases pass; full lint/format/strict types and 190 tests pass. Eight browser cases pass across Light/Dark desktop heights 900/600/350 and mobile geometry, including stable refocus, resizing, taller action bar and unmarked controls. Native Worker build exits 0, offline revision 49c59d928fc243dc. Evidence: docs/task-2.17/dropzone-centering/final-validation.json. Static review fixture updated on existing server 97747; actual Firefox laptop retest remains pending. No commit, push or deployment. Task 2.17 remains unchecked, iPhone coverage pending; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Firefox owner confirms centered dropzone and unobscured focus
+
+Owner answered “yes” to the hard-refresh/Tab/Enter/Tab question asking whether the entire dropzone is centered and clearly visible without scrolling. Recorded laptop-08 physical pass and closed the original focus-obscuring issue while retaining its failed observation. This reply does not separately confirm both themes or other laptop behaviors. Next: account menu keyboard operation, then remaining System/window checks. No new code, retest or deployment. Task 2.17 remains unchecked with iPhone coverage pending; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate remain.
+
+### 2026-12-11 — Firefox account menu keyboard check passed
+
+Owner answered “yes” to Tab-focus account button, Enter-open, up/down navigation and Escape-close with visible focus returned. Recorded laptop-09 pass scoped to that guided interaction; no separate Home/End or both-theme claim. Next: actual Firefox window resize with sample title retained. No code changes or automated retests. Task 2.17 remains unchecked and iPhone coverage pending; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Firefox actual window resize and retained input passed
+
+Owner answered “yes” to entering sample title text, narrowing the actual Firefox window through bottom-navigation breakpoint, then widening again with text retained, readable controls and Last content control reachable above fixed bars. Saved laptop-10 physical observation with exact scope; no phone or separate both-theme inference. Next: System appearance follows actual laptop setting before/after reload. No source changes, retests or deployment. Task 2.17 remains unchecked with real iPhone coverage pending; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Firefox System appearance following passed
+
+Owner answered “it does” to choosing System, changing the actual laptop appearance and confirming the page follows before and after reload. Saved laptop-11 physical pass; no independently captured first-paint claim. Next: Firefox HTTPS preview readability/clipping on currently implemented auth/account screens in Light/Dark. No code changes, automated retests or deployment. Task 2.17 remains unchecked with real iPhone coverage pending; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Firefox hosted buttons passed in both themes
+
+Owner reports “buttons are readable and unclipped in both” for the HTTPS preview. Saved laptop-12 pass limited to explicit button confirmation in Light/Dark; page text and signed-in Account coverage not inferred. Next: confirm page text readability. Real iPhone coverage remains pending, so Task 2.17 stays unchecked. No code changes, new sign-in, retests or deployment; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Firefox hosted text passed; real iPhone review remains
+
+Owner confirms “page text is also readable and unclipped” in response to the remaining hosted both-theme text question. Saved laptop-13 pass. Guided available Android and laptop checks are covered by owner observations, scoped to current fixture and existing pages; no Firefox installation or unreported signed-in page coverage claimed. Remaining Task 2.17 requirement is a real iPhone review, including Safari shell layout and actual HTTPS Add to Home Screen. Task remains unchecked, no scope exception approved. Existing isolated fixture server remains available for review. No source changes, retests or deployment; full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — owner defers iPhone review and permits progression
+
+Owner explicitly says “we can skip iPhone testing for now.” Recorded a temporary scope exception permitting progression past Task 2.17; the real iPhone check is deferred, not passed or permanently removed. Android and laptop observations remain intact. Task 2.17 stays unchecked and the outstanding coverage is visible in the task list. Next Task 2.18 is design/review of remaining desktop/mobile screens and states in both themes before Task 3 implementation; existing approved login/account designs should be reused. No source changes, new automated checks, commit, push or deployment. Full dev-prompt objective, ITERATE decision and Tasks 4–6 gate retained.
+
+### 2026-12-11 — Task 2.18 screen packet drafted; review-harness recovery prepared
+
+Prepared fourteen states for Projects, processing/ready/failure, Credits/packs/shortfall/payment recovery, empty/loading/error/not-found/offline/session-ended in separate desktop/mobile compositions using installed shadcn components and current semantic tokens. Existing login/account approvals retained; draft prices $19/60, $35/180, $65/360 preserved. Design-only Vite build passed; static-only isolated server 98931 on LAN port 8789, no services connected. Initial 56 renders have no JS errors or horizontal overflow, but all requested Dark boards remain Light: ThemeProvider rereads default System after bootstrap. Content buttons also measure32px, below mobile44px target. No correction applied or rerender started. Exact proposed review-only bootstrap seeds existing appearance storage key before provider reads; content button/input min-height uses existing48px token; runner asserts requested theme and44px targets. Hashes/snapshots/diff in docs/task-2.18/recovery/. Await owner input under dev-prompt Error Recovery before applying/rebuilding/rerendering once. Initial failed evidence preserved; design-proposal.md contains scope/interaction/component map. No product routes/deployment, Task2.18 unchecked, Task2.17 iPhone owner-deferred; full objective/ITERATE/Tasks4–6gate retained.
+
+### 2026-12-11 — approved Task 2.18 harness recovery applied; design review ready
+
+Owner approved the prepared harness fix and one rerender. Verified all before/after hashes and applied exactly the review bootstrap, composition CSS and render-check changes. Vite rebuild exits0; one 56-case rerender passes all fourteen states × desktop/mobile × Light/Dark, with correct requested themes, content buttons at least44px, loaded local Inter, no horizontal overflow and no JS errors. Saved design-resumed-result.json separately from original failure; inspected Projects desktop Light, Credits desktop Dark, processing mobile Dark and insufficient-credit mobile Light screenshots. No production component/token/route changes or service calls. Current status and design-proposal.md updated for owner review, not approval. Gallery on isolated server98931/port8789 remains available. Task2.18 unchecked pending owner design approval; Task2.17 iPhone explicitly deferred; full objective/ITERATE/Tasks4–6gate retained.
+
+### 2026-12-11 — owner approves Task 2.18 designs; task completed
+
+Owner answers “yes” to explicit approval of the Task 2.18 desktop/mobile Light/Dark design gallery. Recorded exact approval and marked only Task 2.18 complete. Approved packet includes fourteen workspace/status/billing states, reuses existing approved authentication/account designs and has56 passing local design renders; this does not claim implemented projects, processing or checkout. Task2 parent remains unchecked because Task2.17 real iPhone review is explicitly deferred. Next Task3.1 designs upload/platform screens and mobile flow before implementation. No API/provider/media/payment action, production deployment, commit or push; full dev-prompt objective/ITERATE/Tasks4–6gate retained.
+
+### 2026-12-11 — Task3.1 upload/platform designs prepared for review
+
+Prepared local design-only desktop combined upload/platform layout and proposed two-step mobile upload/check then platforms/rights flow. Thirteen states cover upload/interruption/probe/ready, format/size/duration rejection, caption fallback, credit loading/unavailable/shortfall. Existing installed shadcn controls and shared shells/tokens reused; unticked rights, no-platform and insufficient-credit guards reflected. Closed project-specific Advanced uses desktop Dialog/mobile Drawer; no platform-rule values fabricated ahead of3.7. Local Vite build passes;52 screen renders and4 overlay/selection/rights interaction cases pass across desktop/mobile and Light/Dark, no JS errors/overflow. Evidence/screens in docs/task-3.1; isolated static server89367/8790 for review, no production routes or upload/provider/job/payment actions. Ready for owner design approval;3.1 unchecked,3.2 not started. Full dev-prompt objective/ITERATE/Tasks4–6gate retained, real iPhone owner-deferred under2.17.
+
+Task3.1 review delivery note: initial static server89367 exited143 after all passing renders. Restored the same isolated configuration as tracked server41745 on8790; no code/build/render retry or service call. Gallery remains ready for owner review.
+
+### 2026-12-11 — owner approves Task3.1 upload/platform designs
+
+Owner answers “yes” to explicit approval of desktop combined layout, two-step mobile flow and associated design packet. Recorded exact approval and marked only Task3.1 complete. Existing52 renders and4 interaction/overlay cases remain evidence; no new tests, source routes or services started. Next Task3.2 is authenticated, scoped multipart-upload initiation with short-lived part URLs and size validation. Full dev-prompt objective/ITERATE/Tasks4–6gate retained; Task2.17 real iPhone review remains owner-deferred. No commit/push/deployment or media/provider/payment action.
+
+### 2026-12-12 — Task3.2 upload initiation implemented; scoped lint recovery awaiting approval
+
+Implemented metadata-only authenticated POST/api/uploads, per-user UUID idempotency, 5,000,000,000-byte claimed-size rejection,16MiB part plan,15-minute SigV4 part URLs with pinned locally available aws4fetch1.0.20, persistent staging UploadSession migration, bounded request/start limits, three active uploads,24-hour session expiry, no automatic replay of uncertain storage creates, and final fresh ownership/deletion/session checks. Extended account deletion to wait for pending initialization then abort known multipart capabilities before deleting user/media. Added security/signature/size/replay/race tests but none executed yet. pnpmcheck19972 exited1 at lint warning useOptionalChain in the final guard; format/types/tests did not run. Prepared unapplied exact one-guard optional-chain replacement and hashes in docs/task-3.2/recovery/proposal.json; authorization behavior preserved. Await owner per dev-prompt ErrorRecovery before applying/resuming. Uploads explicitly disabled in local/preview/production config; no signing credentials created/read, hosted bucket change, real media upload, migration application, provider call, deployment, commit or push.3.2 unchecked; full objective/ITERATE/Tasks4–6gate and deferrediPhone retained.
+
+## Issue #124 — Upload-start ownership guard lint recovery
+**Date:** 2026-12-12
+**Task:** 3.2 multipart-upload initiation
+**Severity:** Low
+
+**Problem:** Initial pnpm check stopped at lint/complexity/useOptionalChain in the final fresh upload ownership/status guard; types/tests had not run.
+**Root Cause:** The explicit null-or-status guard violated the project's warning-free lint requirement.
+**Resolution:** Owner approved the exact prepared syntax-only correction. Verified before/after hashes, applied fresh?.status short-circuit, resumed pnpm check once: lint/format/all strict workspace types and221 tests pass. Copy audit checks83 files with no findings. Native Worker build5464 exits0, offline revisionce538bf1d577dd86. No authorization condition removed, assertion weakened or global rule changed.
+**Files Affected:** apps/web/src/lib/uploads/handler.ts; docs/task-3.2/recovery/ and validation receipts.
+**Prevention Note:** Match the repository's optional-chain style when expressing nullable guard short-circuits.
+
+### 2026-12-12 — Task3.2 local verification complete; owner review and activation remain
+
+Local multipart-upload start is ready for review: authenticated/owned metadata-only POST, bounded claim/part/session limits, SigV4 part URLs, durable replay identity, uncertainty safeguards, rate limits and account-deletion abort/wait handling.221 tests/strict checks,83-file copy audit and native build pass; verification.json and implementation-review.md state exact evidence and limitations. Uploads remain disabled in all environments. Connected Cloudflare identity is not the intended ownership context; no hosted resources changed. Activation needs intended account, migration0005 before deploying changed deletion code, bucket-restricted encrypted signing credentials, matching bucket settings, CORS and separately scoped live direct-part/abort proof. No credentials/media/charges/deployment, task3.2 unchecked awaiting owner review. Full original goal/ITERATE/Tasks4–6gate and owner-deferred realiPhone retained.
+
+### 2026-12-12 — owner approves Task3.2 local completion; Cloudflare recheck requested
+
+Owner approves completing the local implementation with live activation separately tracked and reports sign-in to sandiledlmn@gmail.com, asking to try Cloudflare again. Marked only3.2 complete with the explicit activation limitation in the task list and receipt. Next recheck connector identity/intended account, then read preview prerequisites before any changes. No hosted activation claimed. Full original objective/ITERATE/Tasks4–6gate and iPhone deferral retained.
+
+### 2026-12-12 — requested Cloudflare recheck still cannot reach intended account
+
+Connectorwhoami still reports oligasibanda@gmail.com; read-only GET/accounts exposes only that account, not target7f5b0b8b0b9a6b6ff21ca2ef97a34476. ChromeDevtools navigation could not establish browser connection within60000ms. Used owner's required Playwright fallback; reached Cloudflare security verification HTTP403 and could not verify intended account. No challenge bypass, credential action or hosted mutation. Saved sanitized cloudflare-recheck.json without challenge URL/token. User must reconnect Cloudflare integration itself; browser sign-in did not update connector. Task3.2 local completion remains approved; live activation separately pending. Full original objective/ITERATE/Tasks4–6gate and iPhone deferral retained.
+
+### 2026-12-12 — intended Cloudflare account accessible through local Wrangler
+
+Owner supplies successful Wranglerwhoami. Independently confirmed using pinnedWrangler4.171.1 and its existing OAuth login; no personal token read/export. Correct sandiledlmn@gmail.com/account7f5b0b8b0b9a6b6ff21ca2ef97a34476. Read-only preview inspection succeeds: private bucket metadata reports0objects/0B/WEUR; existing exact-preview-origin CORS permitsPUT/Content-Type and exposesETag, so no CORS change is required. Default incomplete-multipart abort7days enabled. Read-only D1history has0001–0004, pending0005; queryreports0writes. Secret-name list contains fourexistingauth/email secrets and no upload signing key. Saved sanitized wrangler-preview-inspection.json. No need to reconnect ChatGPT connector for CLI-supported operations; browser access and S3 signing credentials remain separate. Next prepare preview-only migration/signing/one synthetic-part proof; no hosted mutation, tokencreation, media/upload, deployment or newpaiduse performed. Local3.2completionapproved; fullobjective/ITERATE/Tasks4–6gate/iPhonedeferralretained.
+
+### 2026-12-12 — approved preview activation advanced; helper runner recovery pending
+
+Owner approved exact preview-only migration/signing/deploy/one32-byte synthetic trial with$0.01 ceiling. Rechecked exact migration history and applied only0005 to preview. ChromeDevtools connection restored and correct account verified. Created one account R2 API credential named Clipverti preview upload signing, Object Read & Write restricted to clipverti-media-preview, verifiedActiveuntilMar12,2027. Captured only AccessKeyID/SecretAccessKey through non-echoing stdin to ignored0600.env.uploads-preview, with no values printed; installed exactly those two encrypted preview secrets. CORS/lifecycle unchanged. Local preview vars now match bucket/account and enableuploads; production remainsfalse.
+
+Existing AUTH_SECRET is not locally available, so prepared a temporary fixed-scope preview-only nonce-gated fixture helper to create/clean exactly one disposable user/session inside the Worker without exporting AUTH_SECRET or sending email. It is not deployed and its temporary nonce secret is not installed. Local helper validation stopped before any of seven checks ran: Node strip-only mode rejects the existing SQLite adapter's TypeScript parameter properties (ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX). Application221-test pass remains intact. Prepared unapplied test-only switch from node:test to installed Vitest plus dedicated single-file config, with unchanged assertions/helper/runtime/trialscope. Await owner perErrorRecovery before applying/one focused retry/resuming rollout. No preview code deployment, synthetic upload or new paid usage yet; migration/credential changes documented activation-checkpoint.json. Full objective/ITERATE/Tasks4–6gate and iPhone deferral retained.
+
+### 2026-12-12 — approved helper runner correction passed; preview deployed, fixture setup403
+
+Applied exact hash-bound test-only import/config recovery. Dedicated Vitest run23112 passes all seven helper checks; original Node-loader failure preserved. Installed one temporary encrypted preview-only UPLOAD_PROOF_TOKEN and deployed the validated upload code with fixed-scope helper using isolated ignored config. Preview deployment43291 exits0/version2e9188e4-6a9b-4f05-83d6-3cb628e56015; production baseline saved read-only, no production deploy. The temporary helper never exports AUTH_SECRET; intended fixture user/session is isolated and no email permitted. First and only setup POST wrapper62910 receivesHTTP403 and exits1. No upload-start call or R2 part PUT attempted;32-byte trial remains unused. Fixture rows not yet confirmed; no false cleanup claim. No automatic replay, auth weakening, scope expansion or new deployment after this failure.
+
+Prepared bounded read-only diagnostic in activation/http403-diagnostic-proposal.md: verify private nonce source consistency without values, count exact fixture rows via Wrangler, inspect GET health/helper response classification and deployment/secret-name metadata. Await owner per dev-prompt ErrorRecovery. Current preview helper/guard remains deployed and protected pending diagnosis; encrypted R2 credential restricted to preview bucket/Mar12 expiry. Existing$0.01cap, no real media, full goal/ITERATE/Tasks4–6gate/iPhonedeferral retained.
+
+### 2026-12-12 — approved read-only403 diagnosis complete; browser transport succeeds
+
+Executed only approved diagnostic reads, no setup replay or media writes. Local private nonce sources match64chars/both0600. Wrangler read-only exact-fixture counts are User0/AuthSession0/UploadSession0. Intended preview version metadata confirms APP_ENVpreview, uploads/helper enabled and relevant encrypted secret names present; no values read. Python GET/api/health and GET/helper both return403 text/plain17bytes withCF-Ray, no cf-mitigated challenge. To distinguish transport from handler authorization, compared the same two read-only GETs in an isolated browser context: health200 application/json, nonce-protected helper405 application/json (expected method guard), no challenge, zeroPOSTs/uploads. Evidence points to Python HTTP path rejection outside the expected handlers; exact Cloudflare rule remains unknown. No auth/nonce/CORS weakening proposed.
+
+Prepared browser-recovery-proposal.md: one same-fixture setup retry via working browser, original unused one32-byte direct-part trial, fixed-scope cleanup in browser, then remove helper/tempsecret and verify production unchanged. Same$0.01cap, no application change, usermedia, email, newtrial or modelcall. Await owner before setup/upload recovery. Temporary protected helper remains on preview; full objective/ITERATE/Tasks4–6gate/iPhonedeferral retained.
+
+## Issue #125 — Preview fixture HTTP transport rejection resolved through bounded browser recovery
+**Date:** 2026-12-12
+**Task:** 3.2 preview upload activation
+**Severity:** Low
+
+**Problem:** Disposable-session setup through Python returned403 before the32-byte trial.
+**Root Cause:** Read-only SQL showed no fixture rows; nonce sources/flags/bindings matched. Python health/helper GETs both returned Cloudflare403 plain text, while isolated browser health200/helper405 confirmed working app and nonce. Exact edge rule unverified; rejection was specific to the Python HTTP path.
+**Resolution:** Owner approved one same-fixture browser setup retry and original unused trial. Browser setup200, upload initiation200, one32-byte R2 PUT200, ETag exposed and900-second URL expiry. Scoped cleanup200 aborted the handle and deleted fixture rows. Independent SQL and bucket reads confirm0fixture users/sessions/uploads/projects/ledger/jobs and0objects/0B. Normal preview entrypoint restored; temporary helper secret removed. Final GETs health200/helper404HTML/uploads405. Production deployment/version unchanged before/after. No guard weakened or second upload trial.
+**Files Affected:** docs/task-3.2/activation/ receipts/templates, docs/task-3.2/verification.json and implementation-review.md; approved preview config retained.
+**Prevention Note:** Use the demonstrated browser transport for scoped browser/CORS verification; preserve failed transport evidence and never blindly replay state-changing setup.
+
+### 2026-12-12 — Task3.2 preview activation completed within approved bounded trial
+
+Final preview953a0a58-079f-4459-9fae-37834cb97429; production782ee49f-2a94-473c-adfc-688dc43e8750 unchanged. Upload initiation is enabled/proven only on preview, with migration0005 and bucket-restricted90-day signing credential; existing CORS/lifecycle unchanged. Removed revoked fixture private files; retained ignored0600signing backup and non-secret helper audit snapshot.221app tests/strict checks,83-file copy audit/native build and7helper tests remain accepted; no unnecessary repeats. Actual R2 bill unverified, authorization ceiling$0.01. No completed video, real media, email, model call, job, credit debit, production deploy, commit or push. Next3.3 browser resumability; no3.3implementation during this closed recovery cycle. Full goal/ITERATE/Tasks4–6gate/iPhonedeferral retained.
+
+### 2026-12-12 — owner requests commit/push then3.3; publication scanner self-match correction prepared
+
+Owner authorizes committing/pushing completed work then Task3.3. Git diffcheck clean, expected TheRealMongi SSH identity/origin confirmed; candidate publication315files/about12.4MB including completed design/preview evidence. Publication scan finds no actual private credential-value matches, private paths or oversized files, but exits1 because its own source contains the isolated OpenSSH private-key header literal used by its detector. Exact file is docs/git/task-3.2/check-publication.py; no real key exposed. No staging/commit/push or3.3implementation performed after this failed check. Prepared unapplied scanner-only complete-armored-block regex replacing the marker-only search; actual-value/private-path guards and all candidate files remain in scope. Snapshots/hash/diff in docs/git/task-3.2/scanner-recovery/proposal.json. Await owner per dev-prompt ErrorRecovery, then synthetic detector check/one scan/authorizedcommitpush and3.3. Full objective/ITERATE/Tasks4–6gate/iPhonedeferral retained; production unchanged.
+
+### 2026-12-12 — approved publication scanner correction passed; publishing completed work
+
+Applied the exact owner-approved scanner-only complete-key-block correction after hash checks. Three synthetic detector checks pass; one publication scan clears320candidatefiles/about12.4MB with zero findings, including actual private credential-value matches/private-path/size guards. No candidate excluded to obtain the pass. Existing completed-work evidence remains221app tests/strict checks,83-file copy audit/native build,7helper checks, owner-approved design renders and the successful single32-byte preview trial with cleanup/production unchanged. User authorizes commit/push to TheRealMongi/clipverti main, then3.3. Preview CI may redeploy normal preview config; production is outside the workflow. Full goal/ITERATE/Tasks4–6gate/iPhonedeferral retained.

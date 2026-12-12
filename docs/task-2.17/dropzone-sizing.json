@@ -1,0 +1,65 @@
+{
+  "measurements": [
+    {
+      "viewport": 900,
+      "headerBottom": 57,
+      "actionTop": 802,
+      "dropzone": {
+        "top": 278.5,
+        "bottom": 670.5,
+        "height": 392
+      },
+      "button": {
+        "top": 526.5,
+        "bottom": 574.5
+      },
+      "availableHeight": 745
+    },
+    {
+      "viewport": 700,
+      "headerBottom": 57,
+      "actionTop": 602,
+      "dropzone": {
+        "top": 278.5,
+        "bottom": 670.5,
+        "height": 392
+      },
+      "button": {
+        "top": 526.5,
+        "bottom": 574.5
+      },
+      "availableHeight": 545
+    },
+    {
+      "viewport": 600,
+      "headerBottom": 57,
+      "actionTop": 502,
+      "dropzone": {
+        "top": 278.5,
+        "bottom": 670.5,
+        "height": 392
+      },
+      "button": {
+        "top": 526.5,
+        "bottom": 574.5
+      },
+      "availableHeight": 445
+    },
+    {
+      "viewport": 500,
+      "headerBottom": 57,
+      "actionTop": 402,
+      "dropzone": {
+        "top": 278.5,
+        "bottom": 670.5,
+        "height": 392
+      },
+      "button": {
+        "top": 526.5,
+        "bottom": 574.5
+      },
+      "availableHeight": 345
+    }
+  ],
+  "scope": "Read-only sizing for owner-requested dropzone centering; no application change."
+}

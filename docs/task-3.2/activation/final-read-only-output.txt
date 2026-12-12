@@ -1,0 +1,41 @@
+{
+  "fixtureRows": {
+    "users": 0,
+    "sessions": 0,
+    "uploads": 0,
+    "projects": 0,
+    "ledger": 0,
+    "jobs": 0
+  },
+  "bucket": {
+    "name": "clipverti-media-preview",
+    "object_count": "0",
+    "bucket_size": "0 B"
+  },
+  "previewSecretNames": [
+    "AUTH_SECRET",
+    "GOOGLE_CLIENT_ID",
+    "GOOGLE_CLIENT_SECRET",
+    "R2_UPLOAD_ACCESS_KEY_ID",
+    "R2_UPLOAD_SECRET_ACCESS_KEY",
+    "RESEND_API_KEY"
+  ],
+  "proofSecretRemoved": true,
+  "signingSecretsRemain": true,
+  "productionDeploymentUnchanged": true,
+  "productionDeploymentId": "ca37186f-6ad7-4792-938b-6eaa5631cf57",
+  "productionVersions": [
+    {
+      "version_id": "782ee49f-2a94-473c-adfc-688dc43e8750",
+      "percentage": 100
+    }
+  ],
+  "previewDeploymentId": "04c835d2-0d70-4a9d-8c6a-fd153fdf7fe2",
+  "previewVersions": [
+    {
+      "version_id": "953a0a58-079f-4459-9fae-37834cb97429",
+      "percentage": 100
+    }
+  ],
+  "passed": true
+}

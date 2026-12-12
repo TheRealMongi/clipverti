@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "candidateFiles": 320,
+  "totalBytes": 12407285,
+  "findings": [],
+  "largestFiles": [
+    {
+      "path": "tasks/living_log.md",
+      "bytes": 457974
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 330854
+    },
+    {
+      "path": "docs/task-3.1/screens/advanced-desktop-dark.png",
+      "bytes": 187169
+    },
+    {
+      "path": "docs/task-3.1/screens/advanced-desktop-light.png",
+      "bytes": 181381
+    },
+    {
+      "path": "docs/task-3.1/screens/invalid-type-desktop-dark.png",
+      "bytes": 149513
+    }
+  ],
+  "actualPrivateValuesPrinted": false
+}

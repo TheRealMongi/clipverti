@@ -1,0 +1,12 @@
+--- apps/web/src/lib/uploads/handler.ts
++++ apps/web/src/lib/uploads/handler.ts
+@@ -240,8 +240,7 @@
+     // A logout/deletion during signing must not issue new URLs.
+     const fresh = await lookup();
+     if (
+-      !fresh ||
+-      fresh.status !== "ready" ||
++      fresh?.status !== "ready" ||
+       fresh.upload_id !== row.upload_id ||
+       fresh.expires_at <= clock() ||
+       signed.urlExpiresAt <= clock()

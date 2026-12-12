@@ -1,0 +1,18 @@
+{
+  "sourceCSSSHA256": "e06912161ede9866bdfc46640cf969582c50f3746cbf63b210cdeb0e21bd89c1",
+  "ownerApproved": true,
+  "fixtureRebuilt": true,
+  "strictChecksAnd170TestsPassed": true,
+  "focusedNavbarChecksPassed": true,
+  "nativeWorkerBuildExit": 0,
+  "nativeWorkerRevision": "df5d80d5fff73c9f",
+  "desktopControlPx": 36,
+  "desktopHeaderPx": 56,
+  "navigationGroupPx": 42,
+  "mobileGeometryUnchanged": true,
+  "physicalFirefoxReview": "passed by owner, both themes",
+  "physicalCurrentComputerChromeReview": "passed by owner, both themes",
+  "firefoxBundleInstalledOrUpdated": false,
+  "committedOrPushed": false,
+  "deployed": false
+}

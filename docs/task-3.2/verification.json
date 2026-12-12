@@ -1,0 +1,62 @@
+{
+  "task": "3.2",
+  "complete": true,
+  "approval": "Owner approved local implementation with live activation tracked separately",
+  "scope": "Local upload-start implementation; hosted activation not performed",
+  "strictChecks": {
+    "passed": true,
+    "tests": 221,
+    "newUploadCases": 31,
+    "log": "check-resumed-output.txt"
+  },
+  "copyAudit": {
+    "passed": true,
+    "filesChecked": 83,
+    "log": "copy-audit-output.txt"
+  },
+  "nativeWorkerBuild": {
+    "passed": true,
+    "exitCode": 0,
+    "offlineRevision": "ce538bf1d577dd86",
+    "log": "worker-build-output.txt"
+  },
+  "optionalChainRecovery": "recovery/applied.json",
+  "uploadsEnabled": {
+    "development": false,
+    "preview": true,
+    "production": false
+  },
+  "remoteMigrationApplied": "Preview0005 only; production migration still pending before any future production rollout",
+  "signingCredentialsConfigured": "Encrypted preview secrets, bucket-restricted, expiry2027-03-12",
+  "bucketCORSChanged": false,
+  "mediaUploaded": false,
+  "deployed": "Preview only; normal entrypoint restored and temporary helper/token removed",
+  "connectedCloudflareAccountMatchesIntendedOwner": false,
+  "remainingIntegration": [
+    "Task3.3 browser resumability and progress",
+    "Tasks3.5\u20133.6 finished-object validation/probe and project creation",
+    "Separate approved production migration/signing/rollout before production uploads"
+  ],
+  "review": "implementation-review.md",
+  "nextStep": "Task3.3; preview-only upload-start is activated and proven",
+  "ownerApprovalExact": "I approve. Try Cloudflare again, I have signed in to the sandiledlmn@gmail.com account.",
+  "approvalDate": "2026-12-12",
+  "cloudflareRecheck": "cloudflare-recheck.json",
+  "wranglerPreviewInspection": "wrangler-preview-inspection.json",
+  "intendedCloudflareAccountAccessibleViaCLI": true,
+  "previewActivationProposal": "preview-activation-proposal.md",
+  "liveActivationStatus": "Preview activation and single32-byte synthetic direct-part trial passed; cleanup/helper removal independently verified",
+  "syntheticBytesUploaded": 32,
+  "syntheticUploadTrials": 1,
+  "multipartAborted": true,
+  "completedMediaObjects": 0,
+  "previewVersion": "953a0a58-079f-4459-9fae-37834cb97429",
+  "productionVersionVerifiedUnchanged": "782ee49f-2a94-473c-adfc-688dc43e8750",
+  "activationEvidence": [
+    "activation/browser-recovery-result.json",
+    "activation/final-read-only-result.json",
+    "activation/final-browser-result.json"
+  ],
+  "actualR2BillingVerified": false,
+  "authorizedR2ChargeCeilingUSD": 0.01
+}

@@ -164,6 +164,20 @@ export const en = {
   authSent: "Check your email for your sign-in code.",
   authInvalid:
     "That code is incorrect or has expired. Please try again or request a new code.",
+  uploadUnavailable:
+    "Video upload is unavailable right now. Please try again shortly.",
+  uploadInput: "Choose an MP4 or MOV video up to 5 GB, then try again.",
+  uploadRate: "Please wait before starting or resuming another upload.",
+  uploadUncertain:
+    "This upload could not be started safely. Choose the video again to start a new upload.",
+  uploadInitializing:
+    "Your upload is being prepared. Please try again shortly.",
+  uploadActiveLimit:
+    "You already have several uploads in progress. Finish one before starting another.",
+  uploadConflict:
+    "This upload belongs to a different file. Choose the video again to start a new upload.",
+  uploadExpired:
+    "This upload has expired. Choose the video again to start a new upload.",
   authUnavailable:
     "Sign-in is unavailable right now. Please try again shortly.",
   authInput: "Please check your email address or six-digit code.",

@@ -1,0 +1,22 @@
+{
+  "applied": true,
+  "changes": [
+    {
+      "target": "docs/task-3.2/activation/proof-helper.test.ts",
+      "snapshot": "docs/task-3.2/activation/runner-recovery/proof-helper.test.ts",
+      "beforeSHA256": "152851ee4d98644df52d57ee434b36ed39ecb638344749fb9431af9e3460b9f7",
+      "afterSHA256": "067ceddea200326f057a8efeafc1fe53a2006ea532bc6535ee895621992822be"
+    },
+    {
+      "target": "docs/task-3.2/activation/proof-vitest.config.ts",
+      "snapshot": "docs/task-3.2/activation/runner-recovery/proof-vitest.config.ts",
+      "newFile": true,
+      "afterSHA256": "b74d607ad48cf9f946e0e36fc3377a15e5f0acced7c91516c2b1481424e86378"
+    }
+  ],
+  "reason": "Node strip-only runner rejects existing SQLite adapter TypeScript parameter properties before test execution; reuse installed Vitest transformer instead.",
+  "runtimeChanges": false,
+  "assertionsChanged": false,
+  "validation": "Run only the seven helper checks once via pnpm exec vitest run --config docs/task-3.2/activation/proof-vitest.config.ts. If they pass, resume the approved preview-only rollout and one32-byte trial; no full application suite repeat.",
+  "ownerApproval": "apply the prepared test-runner-only fix, run its seven checks, and resume the approved trial"
+}

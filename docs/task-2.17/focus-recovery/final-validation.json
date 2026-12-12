@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "retainedCases": 4,
+  "replacedShortDesktopCases": 2,
+  "repeatMobileCases": 0,
+  "errors": [],
+  "strictChecksAnd180TestsPassed": true,
+  "nativeBuildExit": 0,
+  "workerRevision": "f21e8b4cd820c1e0",
+  "allCurrentPhysicalFirefoxChecksPassed": false,
+  "physicalFirefoxRetry": "pending owner",
+  "runtimeChangedDuringMeasurementCorrection": false,
+  "scope": "Combine four retained passing900px/mobile cases with exactly two corrected600px desktop cases. No full matrix/test/build repeated for the test-only measurement correction."
+}

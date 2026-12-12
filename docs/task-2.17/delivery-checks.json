@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "requests": [
+    {
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/.env.prototype",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/@fs/etc/passwd",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/api/auth/request",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    }
+  ],
+  "scope": "Static fixture preparation only; no physical-device pass inferred"
+}

@@ -1,0 +1,55 @@
+
+┌──────────────────────────────┐
+│ OpenNext — Cloudflare deploy │
+└──────────────────────────────┘
+
+Monorepo detected at /media/dlaminimongi/Storage/devs/clipverti
+Incremental cache does not need populating
+Tag cache does not need populating
+
+ ⛅️ wrangler 4.171.1 (update available 4.173.1)
+───────────────────────────────────────────────
+🌀 Building list of assets...
+✨ Read 106 files from the assets directory /media/dlaminimongi/Storage/devs/clipverti/apps/web/.open-next/assets
+🌀 Starting asset upload...
+🌀 Found 6 new or modified static assets to upload. Proceeding with upload...
++ /BUILD_ID
++ /sw.js
++ /_next/static/chunks/next/dist/client/components/builtin/app-error-8b92bb5d4ba9a1ba.js
++ /_next/static/chunks/211-d32b8a4d3805636c.js
++ /_next/static/T5cFpGGGW3Y98wSQc2z1q/_buildManifest.js
++ /_next/static/css/37d4208d0e45d5b6.css
+Uploaded 2 of 6 assets
+Uploaded 4 of 6 assets
+Uploaded 6 of 6 assets
+✨ Success! Uploaded 6 files (72 already uploaded) (1.75 sec)
+
+Total Upload: 5778.61 KiB / gzip: 1190.60 KiB
+Worker Startup Time: 215 ms
+Your Worker has access to the following bindings:
+Binding                                                                        Resource                  
+env.DB (clipverti-preview)                                                     D1 Database               
+env.MEDIA (clipverti-media-preview)                                            R2 Bucket                 
+env.ASSETS                                                                     Assets                    
+env.APP_ENV ("preview")                                                        Environment Variable      
+env.APP_URL ("https://clipverti-web-preview.sandile...")                       Environment Variable      
+env.PRODUCTION_APP_URL ("https://app.clipverti.com")                           Environment Variable      
+env.EMAIL_FROM ("support@clipverti.com")                                       Environment Variable      
+env.SUPPORT_EMAIL ("support@clipverti.com")                                    Environment Variable      
+env.LEGAL_EMAIL ("legal@clipverti.com")                                        Environment Variable      
+env.TAKEDOWN_EMAIL ("takedown@clipverti.com")                                  Environment Variable      
+env.GOOGLE_SIGN_IN_ENABLED ("true")                                            Environment Variable      
+env.GOOGLE_AUTH_DIAGNOSTICS ("false")                                          Environment Variable      
+env.ACCOUNT_DELETION_ENABLED ("true")                                          Environment Variable      
+env.UPLOADS_ENABLED ("true")                                                   Environment Variable      
+env.R2_ACCOUNT_ID ("7f5b0b8b0b9a6b6ff21ca2ef97a34476")                         Environment Variable      
+env.R2_UPLOAD_BUCKET ("clipverti-media-preview")                               Environment Variable      
+env.UPLOAD_PROOF_ENABLED ("true")                                              Environment Variable      
+
+Uploaded clipverti-web-preview (16.35 sec)
+Deployed clipverti-web-preview triggers (2.91 sec)
+  https://clipverti-web-preview.sandiledlmn.workers.dev
+  schedule: */10 * * * *
+Current Version ID: 2e9188e4-6a9b-4f05-83d6-3cb628e56015
+(node:125437) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)

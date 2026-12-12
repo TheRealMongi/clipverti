@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "accessMethod": "Project-pinned Wrangler4.171.1 using existing local OAuth; no token read/export",
+  "email": "sandiledlmn@gmail.com",
+  "accountId": "7f5b0b8b0b9a6b6ff21ca2ef97a34476",
+  "bucket": {
+    "name": "clipverti-media-preview",
+    "objects": 0,
+    "bytes": 0,
+    "location": "WEUR",
+    "storageClass": "Standard"
+  },
+  "cors": {
+    "allowedOrigins": [
+      "https://clipverti-web-preview.sandiledlmn.workers.dev"
+    ],
+    "allowedMethods": [
+      "PUT",
+      "GET",
+      "HEAD"
+    ],
+    "allowedHeaders": [
+      "Content-Type",
+      "Range"
+    ],
+    "exposedHeaders": [
+      "ETag",
+      "Content-Range",
+      "Accept-Ranges"
+    ],
+    "maxAgeSeconds": 3600,
+    "changeRequiredForUploadParts": false
+  },
+  "incompleteMultipartLifecycle": {
+    "enabled": true,
+    "abortAfterDays": 7
+  },
+  "appliedMigrations": [
+    "0001_init.sql",
+    "0002_auth.sql",
+    "0003_google_auth.sql",
+    "0004_account_deletion.sql"
+  ],
+  "pendingMigration": "0005_uploads.sql",
+  "previewSecretNames": [
+    "AUTH_SECRET",
+    "GOOGLE_CLIENT_ID",
+    "GOOGLE_CLIENT_SECRET",
+    "RESEND_API_KEY"
+  ],
+  "uploadSigningSecretsPresent": false,
+  "hostedChangesMade": false,
+  "connectorStillSeparate": true
+}

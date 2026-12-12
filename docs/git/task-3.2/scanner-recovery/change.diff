@@ -1,0 +1,11 @@
+--- docs/git/task-3.2/check-publication.py
++++ docs/git/task-3.2/check-publication.py
+@@ -21,7 +21,7 @@
+  size=p.stat().st_size;sizes.append((size,name));data=p.read_bytes()
+  if any(v in data for v in values):findings.append({'path':name,'kind':'actual private credential match'})
+  if re.search(r'(^|/)(\.env(?:\.|$)|\.dev\.vars(?:\.|$)|fixture-private\.json$|proof-secret\.json$)',name):findings.append({'path':name,'kind':'private configuration path'})
+- if b'-----BEGIN OPENSSH PRIVATE KEY-----' in data:findings.append({'path':name,'kind':'private SSH key'})
++ if re.search(rb'-----BEGIN OPENSSH PRIVATE KEY-----\r?\n[A-Za-z0-9+/=\r\n]+-----END OPENSSH PRIVATE KEY-----', data):findings.append({'path':name,'kind':'private SSH key block'})
+  if size>=90*1024*1024:findings.append({'path':name,'kind':'oversized publication artifact'})
+ receipt={'passed':not findings,'candidateFiles':len(files),'totalBytes':sum(s for s,_ in sizes),'findings':findings,'largestFiles':[{'path':n,'bytes':s} for s,n in sorted(sizes,reverse=True)[:5]],'actualPrivateValuesPrinted':False}
+ p=root/'docs/git/task-3.2/publication-check.json';p.write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2));raise SystemExit(0 if receipt['passed'] else 1)

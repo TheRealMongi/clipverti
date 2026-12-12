@@ -9,7 +9,9 @@ import {
 } from "react";
 import { t } from "../../lib/i18n";
 import {
+  centeredFocusScrollDelta,
   type CreditBalance,
+  focusScrollDelta,
   type ShellDestinations,
   type ShellPage,
   softwareKeyboardVisible,
@@ -43,6 +45,7 @@ export function ResponsiveShell({
   const [keyboard, setKeyboard] = useState(false),
     [actionHeight, setActionHeight] = useState(64);
   const actionRef = useRef<HTMLElement>(null);
+  const contentRef = useRef<HTMLElement>(null);
   const hasActions =
     actions !== undefined && actions !== null && actions !== false;
   useEffect(() => {
@@ -74,6 +77,80 @@ export function ResponsiveShell({
     observer.observe(element);
     return () => observer.disconnect();
   }, [hasActions]);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: actionHeight changes shell layout CSS; recheck focus after that measured layout update.
+  useEffect(() => {
+    const main = contentRef.current;
+    if (!main) return;
+    let frame = 0;
+    const ensureFocusVisible = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const target = document.activeElement;
+        if (
+          !(target instanceof HTMLElement) ||
+          target === main ||
+          !target.isConnected ||
+          !main.contains(target) ||
+          !target.matches(":focus-visible")
+        )
+          return;
+        const header = main
+          .closest(".responsive-shell")
+          ?.querySelector<HTMLElement>(".shell-desktop-header");
+        const headerRect = header?.getBoundingClientRect();
+        // Scope this fallback to visible desktop chrome; mobile keeps its own keyboard handling.
+        if (!headerRect || headerRect.height <= 0) return;
+        const margin = Number.parseFloat(
+          getComputedStyle(target).scrollMarginTop,
+        );
+        // Reuse the existing token-based focus margin, including its safe-area allowance.
+        const clearance = Number.isFinite(margin)
+          ? Math.max(0, margin - headerRect.height)
+          : 0;
+        const actions = actionRef.current;
+        const actionRect = actions?.getBoundingClientRect();
+        const actionVisible =
+          actions &&
+          actionRect &&
+          actionRect.height > 0 &&
+          getComputedStyle(actions).visibility === "visible";
+        const rect = target.getBoundingClientRect();
+        const bounds = {
+          targetTop: rect.top,
+          targetBottom: rect.bottom,
+          visibleTop: headerRect.bottom + clearance,
+          visibleBottom:
+            Math.min(
+              window.innerHeight,
+              actionVisible ? actionRect.top : window.innerHeight,
+            ) - clearance,
+        };
+        const region = target.closest<HTMLElement>(
+          '[data-focus-region="center"]',
+        );
+        const regionRect =
+          region && main.contains(region)
+            ? region.getBoundingClientRect()
+            : null;
+        const delta = regionRect
+          ? centeredFocusScrollDelta({
+              ...bounds,
+              regionTop: regionRect.top,
+              regionBottom: regionRect.bottom,
+            })
+          : focusScrollDelta(bounds);
+        if (delta !== 0) window.scrollBy({ top: delta, behavior: "instant" });
+      });
+    };
+    main.addEventListener("focusin", ensureFocusVisible);
+    window.addEventListener("resize", ensureFocusVisible);
+    ensureFocusVisible();
+    return () => {
+      cancelAnimationFrame(frame);
+      main.removeEventListener("focusin", ensureFocusVisible);
+      window.removeEventListener("resize", ensureFocusVisible);
+    };
+  }, [actionHeight]);
   useEffect(() => {
     const viewport = window.visualViewport;
     if (!viewport) return;
@@ -159,7 +236,12 @@ export function ResponsiveShell({
           destinations={destinations}
           balance={balance}
         />
-        <main id="workspace-content" tabIndex={-1} className="shell-content">
+        <main
+          ref={contentRef}
+          id="workspace-content"
+          tabIndex={-1}
+          className="shell-content"
+        >
           {logout === "failed" && (
             <Alert className="shell-error" role="alert">
               <AlertDescription>

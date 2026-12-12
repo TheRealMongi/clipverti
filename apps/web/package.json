@@ -21,6 +21,7 @@
     "@hookform/resolvers": "7.0.13",
     "@opennextjs/cloudflare": "1.20.20",
     "@tailwindcss/postcss": "4.3.5",
+    "aws4fetch": "1.0.20",
     "class-variance-authority": "0.7.1",
     "cn": "0.5.2",
     "embla-carousel-react": "8.6.0",

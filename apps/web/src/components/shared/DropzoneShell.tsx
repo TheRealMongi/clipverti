@@ -24,6 +24,7 @@ export function DropzoneShell({
   return (
     <section
       className="video-dropzone"
+      data-focus-region="center"
       aria-label={t("dropzoneLabel")}
       aria-busy={busy}
       data-dragging={dragging && !unavailable}

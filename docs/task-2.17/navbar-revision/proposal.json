@@ -1,0 +1,14 @@
+{
+  "target": "apps/web/src/app/globals.css",
+  "applied": false,
+  "originalSHA256": "c724093ad8e85e51331e6840256474377014bbfd796df448cb89c6a9a62dd4d6",
+  "proposedSHA256": "e06912161ede9866bdfc46640cf969582c50f3746cbf63b210cdeb0e21bd89c1",
+  "desktopHeaderPx": 56,
+  "currentControlPx": 44,
+  "proposedControlPx": 36,
+  "currentNavigationGroupPx": 50,
+  "proposedNavigationGroupPx": 42,
+  "mobileChanges": false,
+  "menuRowChanges": false,
+  "scope": "Only private desktop navbar classes; no component behaviour/copy/dependency/header-height changes."
+}

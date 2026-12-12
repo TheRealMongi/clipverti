@@ -1,0 +1,10 @@
+--- apps/web/src/components/shell/ResponsiveShell.tsx
++++ apps/web/src/components/shell/ResponsiveShell.tsx (proposed)
+@@ -76,6 +76,7 @@
+     observer.observe(element);
+     return () => observer.disconnect();
+   }, [hasActions]);
++  // biome-ignore lint/correctness/useExhaustiveDependencies: actionHeight changes shell layout CSS; recheck focus after that measured layout update.
+   useEffect(() => {
+     const main = contentRef.current;
+     if (!main) return;

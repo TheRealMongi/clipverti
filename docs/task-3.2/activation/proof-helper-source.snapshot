@@ -1,0 +1,39 @@
+import type { AuthDatabase } from '../../apps/web/src/lib/auth/database.ts';
+import { keyedHash } from '../../apps/web/src/lib/auth/crypto.ts';
+import type { UploadStorage } from '../../apps/web/src/lib/uploads/storage.ts';
+interface ProofEnvironment { APP_ENV?: string; UPLOAD_PROOF_ENABLED?: string; UPLOAD_PROOF_TOKEN?: string; AUTH_SECRET: string; DB: AuthDatabase; MEDIA: UploadStorage }
+export function proofHelper(id: string, email: string, clock=Date.now) {
+ if(!/^upload-proof-[a-f0-9-]{36}$/.test(id)||email!==`${id}@example.invalid`)throw Error('Invalid fixture scope');
+ const reply=(body:unknown,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','Referrer-Policy':'no-referrer'}});
+ return async(request:Request,env:ProofEnvironment)=>{
+  if(env.APP_ENV!=='preview'||env.UPLOAD_PROOF_ENABLED!=='true'||!env.UPLOAD_PROOF_TOKEN||env.UPLOAD_PROOF_TOKEN.length!==64)return reply({},404);
+  const supplied=request.headers.get('X-Upload-Proof')??'';
+  const hash=async(s:string)=>new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)));
+  const [a,b]=await Promise.all([hash(supplied),hash(env.UPLOAD_PROOF_TOKEN)]);let different=0;for(let i=0;i<a.length;i++)different|=(a[i]??0)^(b[i]??0);
+  if(different||supplied.length!==64)return reply({},403);
+  if(request.method!=='POST')return reply({},405);
+  try{
+   const reader=request.body?.getReader();if(!reader)return reply({},400);const chunks:Uint8Array[]=[];let length=0;
+   while(true){const n=await reader.read();if(n.done)break;length+=n.value.length;if(length>2048){await reader.cancel();return reply({},400)}chunks.push(n.value)}
+   const bytes=new Uint8Array(length);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length}
+   const input:unknown=JSON.parse(new TextDecoder().decode(bytes));if(!input||typeof input!=='object'||!('action'in input))return reply({},400);
+   if(input.action==='setup'){
+    if(Object.keys(input).sort().join(',')!=='action,sessionToken'||!('sessionToken'in input)||typeof input.sessionToken!=='string'||!/^[a-f0-9]{64}$/.test(input.sessionToken))return reply({},400);
+    if(await env.DB.prepare('SELECT id FROM User WHERE id=?1 OR email=?2').bind(id,email).first())return reply({},409);
+    const now=clock(),tokenHash=await keyedHash(env.AUTH_SECRET,'session',input.sessionToken);
+    await env.DB.batch([env.DB.prepare('INSERT INTO User(id,email,created_at) VALUES(?1,?2,?3)').bind(id,email,now),env.DB.prepare('INSERT INTO AuthSession(token_hash,user_id,expires_at) VALUES(?1,?2,?3)').bind(tokenHash,id,now+3600000)]);
+    return reply({created:true,userId:id});
+   }
+   if(input.action!=='cleanup'||Object.keys(input).join(',')!=='action')return reply({},400);
+   const user=await env.DB.prepare('SELECT email FROM User WHERE id=?1').bind(id).first<{email:string}>();if(user&&user.email!==email)return reply({},409);
+   const rows=await env.DB.prepare('SELECT id,object_key,upload_id,status FROM UploadSession WHERE user_id=?1').bind(id).all<{id:string;object_key:string;upload_id:string|null;status:string}>();
+   if(rows.results.length>1)return reply({error:'fixture_scope'},409);
+   for(const row of rows.results){if(row.object_key!==`users/${id}/projects/${row.id}/source`||row.status==='complete')return reply({error:'fixture_scope'},409);if(row.upload_id)await env.MEDIA.resumeMultipartUpload(row.object_key,row.upload_id).abort();}
+   const objects=await env.MEDIA.list({prefix:`users/${id}/`,limit:10});if(objects.truncated||objects.objects.length)return reply({error:'unexpected_object'},409);
+   const rateKeys=await Promise.all(['upload-request-user','upload-start-user'].map(scope=>keyedHash(env.AUTH_SECRET,`rate:${scope}`,id)));
+   await env.DB.batch([...rateKeys.map(key=>env.DB.prepare('DELETE FROM AuthRateLimit WHERE key=?1').bind(key)),env.DB.prepare('DELETE FROM User WHERE id=?1 AND email=?2').bind(id,email)]);
+   const count=await env.DB.prepare('SELECT (SELECT COUNT(*) FROM User WHERE id=?1) AS users,(SELECT COUNT(*) FROM AuthSession WHERE user_id=?1) AS sessions,(SELECT COUNT(*) FROM UploadSession WHERE user_id=?1) AS uploads').bind(id).first<{users:number;sessions:number;uploads:number}>();
+   return reply({cleaned:true,aborted:rows.results.length,remaining:count});
+  }catch{return reply({error:'proof_unavailable'},503)}
+ };
+}

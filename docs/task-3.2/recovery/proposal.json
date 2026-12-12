@@ -1,0 +1,9 @@
+{
+  "applied": false,
+  "target": "apps/web/src/lib/uploads/handler.ts",
+  "snapshot": "docs/task-3.2/recovery/handler.ts",
+  "beforeSHA256": "509fdc4680d36170e9701c2f811e5d8320370d3aee1987e6b13ea8eb45f0d4a3",
+  "afterSHA256": "bdaba9109136c96dedb95c2fc6472b5d73597aca0d96055b78e2b2319d956298",
+  "change": "Use optional chaining in the final ownership/status guard; preserve short-circuit rejection of missing upload rows and every following condition.",
+  "validation": "Resume pnpm check once, then native Worker build only if it passes. No external R2 upload or deployment."
+}

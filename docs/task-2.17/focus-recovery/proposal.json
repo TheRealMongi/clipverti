@@ -1,0 +1,27 @@
+{
+  "applied": false,
+  "files": [
+    {
+      "target": "apps/web/src/lib/shell.ts",
+      "proposedFile": "docs/task-2.17/focus-recovery/shell.proposed.ts",
+      "originalSHA256": "2791cf67023412bf61f9184ab3b10e580f96b64f11b25815ce80e319d5a11022",
+      "proposedSHA256": "d20a9b35186e5aebe6c0945f727d5ef7cf41f6b7cfa59ecc5edada5761dee83a"
+    },
+    {
+      "target": "apps/web/src/components/shell/ResponsiveShell.tsx",
+      "proposedFile": "docs/task-2.17/focus-recovery/ResponsiveShell.proposed.tsx",
+      "originalSHA256": "42091862f237eecef305bbb83b45c4a041501e017ada751256ef027b2f448a7c",
+      "proposedSHA256": "59bac5d6e41b65d75d20fcdcf0758203c2409c3f78955bf4d55d0ad1a68f13e2"
+    },
+    {
+      "target": "apps/web/src/lib/shell.test.ts",
+      "proposedFile": "docs/task-2.17/focus-recovery/shell.test.proposed.ts",
+      "originalSHA256": "91e5537d66cd35b4f8b7fde833730123f04b4d228b5ac109750e3138a0a4f167",
+      "proposedSHA256": "dc6abffb1c2233e5f732089d4054bc36505cd9bef62b83ccd7d9f16ee39bca32"
+    }
+  ],
+  "newHelperCases": 10,
+  "desktopOnly": true,
+  "mobileKeyboardLogicChanged": false,
+  "credentialOrBackendChanges": false
+}

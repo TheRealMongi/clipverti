@@ -36,6 +36,7 @@ export class Database implements AuthDatabase {
       "0002_auth.sql",
       "0003_google_auth.sql",
       "0004_account_deletion.sql",
+      "0005_uploads.sql",
     ]) {
       this.sqlite.exec(
         readFileSync(

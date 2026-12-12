@@ -1,0 +1,10 @@
+{
+  "focused": true,
+  "focusVisible": true,
+  "scrollY": 0,
+  "buttonTop": 526.5,
+  "buttonBottom": 574.5,
+  "actionTop": 502,
+  "overlap": true,
+  "scope": "Baseline reproduction with native focus scrolling deliberately prevented; no app change."
+}

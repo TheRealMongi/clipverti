@@ -1,0 +1,33 @@
+{
+  "ownerRequest": "how about centering the entire drag-and-drop component that houses the 'choose a video' button, vertically on the screen?",
+  "scope": "Desktop keyboard-focus centering between fixed chrome; clamp to keep control visible; no permanent layout/mobile changes",
+  "applied": true,
+  "newGeometryCases": 10,
+  "files": [
+    {
+      "target": "apps/web/src/components/shared/DropzoneShell.tsx",
+      "snapshot": "docs/task-2.17/dropzone-centering/DropzoneShell.centered.tsx",
+      "beforeSHA256": "78ee1d146360ccedf5aa16d6c3ee067201a230adbc3fad787509a289c0f69314",
+      "afterSHA256": "61092f835655070b9cfb8878dd79563adacc12a9281abeb0c3554cb6464e93a6"
+    },
+    {
+      "target": "apps/web/src/lib/shell.ts",
+      "snapshot": "docs/task-2.17/dropzone-centering/shell.centered.ts",
+      "beforeSHA256": "d20a9b35186e5aebe6c0945f727d5ef7cf41f6b7cfa59ecc5edada5761dee83a",
+      "afterSHA256": "eee641269f70eab74ec61733f14597153a85d6fe9fbdd75bde5ddde80adae07d"
+    },
+    {
+      "target": "apps/web/src/components/shell/ResponsiveShell.tsx",
+      "snapshot": "docs/task-2.17/dropzone-centering/ResponsiveShell.centered.tsx",
+      "beforeSHA256": "78c1cdf43d01449ba2c0b594664748553b8e8be933059fa82335977a827cd9b4",
+      "afterSHA256": "53ea7a997b3f7d7af1c35b7efad2e8e18f7ef7077c8de32021a109535979aefd"
+    },
+    {
+      "target": "apps/web/src/lib/shell.test.ts",
+      "snapshot": "docs/task-2.17/dropzone-centering/shell.test.centered.ts",
+      "beforeSHA256": "dc6abffb1c2233e5f732089d4054bc36505cd9bef62b83ccd7d9f16ee39bca32",
+      "afterSHA256": "d8671cc1dfa077bda29a9a65d743350dc677def553cf75be9871fc2821873f4a"
+    }
+  ],
+  "authorizedByExplicitOwnerCenteringRequest": true
+}

@@ -1,0 +1,26 @@
+{
+  "applied": true,
+  "scope": "Design review harness only; preserve production source",
+  "changes": [
+    {
+      "target": "docs/task-2.18/harness/bootstrap.ts",
+      "snapshot": "docs/task-2.18/recovery/bootstrap.ts",
+      "beforeSHA256": "c30f688a64f10686a957f619aff1ab44b268594b27172aa52942850218e70298",
+      "afterSHA256": "352eadfdcc0e95d2fe9b037330efe9d43c7b8fc604b467ef3a565bbfafa8c326"
+    },
+    {
+      "target": "docs/task-2.18/harness/gallery.css",
+      "snapshot": "docs/task-2.18/recovery/gallery.css",
+      "beforeSHA256": "4fa6a5e8bff8be2f13f943f4a894f7f89601e29acc976435a093a5ddf89c5b80",
+      "afterSHA256": "a47ddea89a715a1a6dd8ae556fea74b9767f2949ffeaab267af75477e24055d0"
+    },
+    {
+      "target": "docs/task-2.18/render-design.cjs",
+      "snapshot": "docs/task-2.18/recovery/render-design.cjs",
+      "beforeSHA256": "9a9f25777626cd36e5e6c91da99e71cd59d8a76784e2b5698e6146edd0498d60",
+      "afterSHA256": "9cf09487e08f5670f92e21d12ef64dae9f460d10b5ed430291e5d7f9443c153f"
+    }
+  ],
+  "validation": "Rebuild once and rerender the same 56 state/device/theme combinations once, asserting requested theme and >=44px visible content buttons. Retain original result.",
+  "ownerApproval": "apply the prepared harness fix and rerender once"
+}

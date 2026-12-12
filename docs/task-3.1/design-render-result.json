@@ -1,0 +1,1513 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "uploading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "interrupted",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "checking",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "platforms",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "invalid-type",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "invalid-size",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "invalid-duration",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "caption-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "credit-loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "credit-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Check again",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Buy credits",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "uploading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "interrupted",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "checking",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "platforms",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "invalid-type",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "invalid-size",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "invalid-duration",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "caption-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "credit-loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "credit-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Check again",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "requestedTheme": "dark",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Buy credits",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "uploading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "interrupted",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "checking",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "platforms",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "invalid-type",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "invalid-size",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "invalid-duration",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "caption-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "credit-loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "credit-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Check again",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "light",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "light",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Buy credits",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "empty",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "uploading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "interrupted",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "checking",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Preview completed state",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "ready",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "platforms",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "invalid-type",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "invalid-size",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "invalid-duration",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose a video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "caption-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Create your next clip",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Choose another video",
+          "height": 48
+        },
+        {
+          "label": "Add caption file",
+          "height": 48
+        },
+        {
+          "label": "Choose platforms",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "credit-loading",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "credit-error",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Check again",
+          "height": 48
+        },
+        {
+          "label": "Generate clips",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "requestedTheme": "dark",
+      "state": "insufficient",
+      "noOverflow": true,
+      "interLoaded": true,
+      "title": "Choose your platforms",
+      "theme": "dark",
+      "buttons": [
+        {
+          "label": "Back to video",
+          "height": 48
+        },
+        {
+          "label": "Advanced",
+          "height": 48
+        },
+        {
+          "label": "Buy credits",
+          "height": 48
+        }
+      ],
+      "rightsUnchecked": true,
+      "passed": true
+    }
+  ],
+  "interactions": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "before": true,
+      "withoutRights": true,
+      "enabled": true,
+      "advancedWithinWidth": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "before": true,
+      "withoutRights": true,
+      "enabled": true,
+      "advancedWithinWidth": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "before": true,
+      "withoutRights": true,
+      "enabled": true,
+      "advancedWithinWidth": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "before": true,
+      "withoutRights": true,
+      "enabled": true,
+      "advancedWithinWidth": true,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Local design-only render/interaction review. No upload, model, job, payment or auth requests; not production feature verification."
+}

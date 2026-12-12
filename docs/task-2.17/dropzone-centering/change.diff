@@ -1,0 +1,134 @@
+--- apps/web/src/components/shared/DropzoneShell.tsx
++++ apps/web/src/components/shared/DropzoneShell.tsx (owner-requested centering)
+@@ -24,6 +24,7 @@
+   return (
+     <section
+       className="video-dropzone"
++      data-focus-region="center"
+       aria-label={t("dropzoneLabel")}
+       aria-busy={busy}
+       data-dragging={dragging && !unavailable}
+--- apps/web/src/lib/shell.ts
++++ apps/web/src/lib/shell.ts (owner-requested centering)
+@@ -78,3 +78,36 @@
+   if (targetBottom > visibleBottom) return targetBottom - visibleBottom;
+   return 0;
+ }
++
++/** Centre a related region, clamping the scroll so its focused control stays clear. */
++export function centeredFocusScrollDelta({
++  regionTop,
++  regionBottom,
++  ...bounds
++}: {
++  regionTop: number;
++  regionBottom: number;
++  targetTop: number;
++  targetBottom: number;
++  visibleTop: number;
++  visibleBottom: number;
++}): number {
++  const fallback = focusScrollDelta(bounds);
++  if (
++    ![regionTop, regionBottom, ...Object.values(bounds)].every(
++      Number.isFinite,
++    ) ||
++    regionBottom <= regionTop ||
++    bounds.targetBottom < bounds.targetTop ||
++    bounds.visibleBottom <= bounds.visibleTop ||
++    bounds.targetBottom - bounds.targetTop >
++      bounds.visibleBottom - bounds.visibleTop
++  )
++    return fallback;
++  const centered =
++    (regionTop + regionBottom - bounds.visibleTop - bounds.visibleBottom) / 2;
++  return Math.min(
++    bounds.targetTop - bounds.visibleTop,
++    Math.max(bounds.targetBottom - bounds.visibleBottom, centered),
++  );
++}
+--- apps/web/src/components/shell/ResponsiveShell.tsx
++++ apps/web/src/components/shell/ResponsiveShell.tsx (owner-requested centering)
+@@ -9,6 +9,7 @@
+ } from "react";
+ import { t } from "../../lib/i18n";
+ import {
++  centeredFocusScrollDelta,
+   type CreditBalance,
+   focusScrollDelta,
+   type ShellDestinations,
+@@ -114,7 +115,7 @@
+           actionRect.height > 0 &&
+           getComputedStyle(actions).visibility === "visible";
+         const rect = target.getBoundingClientRect();
+-        const delta = focusScrollDelta({
++        const bounds = {
+           targetTop: rect.top,
+           targetBottom: rect.bottom,
+           visibleTop: headerRect.bottom + clearance,
+@@ -123,7 +124,21 @@
+               window.innerHeight,
+               actionVisible ? actionRect.top : window.innerHeight,
+             ) - clearance,
+-        });
++        };
++        const region = target.closest<HTMLElement>(
++          '[data-focus-region="center"]',
++        );
++        const regionRect =
++          region && main.contains(region)
++            ? region.getBoundingClientRect()
++            : null;
++        const delta = regionRect
++          ? centeredFocusScrollDelta({
++              ...bounds,
++              regionTop: regionRect.top,
++              regionBottom: regionRect.bottom,
++            })
++          : focusScrollDelta(bounds);
+         if (delta !== 0) window.scrollBy({ top: delta, behavior: "instant" });
+       });
+     };
+--- apps/web/src/lib/shell.test.ts
++++ apps/web/src/lib/shell.test.ts (owner-requested centering)
+@@ -1,6 +1,7 @@
+ import { describe, expect, it } from "vitest";
+ import {
+   balancePresentation,
++  centeredFocusScrollDelta,
+   focusScrollDelta,
+   softwareKeyboardVisible,
+ } from "./shell";
+@@ -108,3 +109,32 @@
+     },
+   );
+ });
++
++describe("centering a focused control's related region", () => {
++  it.each([
++    [278.5, 670.5, 526.5, 574.5, 72, 787, 45],
++    [278.5, 670.5, 526.5, 574.5, 72, 487, 195],
++    [278.5, 670.5, 526.5, 574.5, 72, 387, 245],
++    [278.5, 670.5, 526.5, 574.5, 72, 237, 337.5],
++    [83.5, 475.5, 331.5, 379.5, 72, 487, 0],
++    [0, 100, 20, 68, 72, 487, -229.5],
++    [Number.NaN, 670.5, 526.5, 574.5, 72, 487, 87.5],
++    [10, 10, 526.5, 574.5, 72, 487, 87.5],
++    [0, 800, 0, 800, 72, 487, -72],
++    [0, 800, 0, 48, 72, 50, 0],
++  ])(
++    "centres or safely clamps region %s..%s",
++    (regionTop, regionBottom, targetTop, targetBottom, visibleTop, visibleBottom, expected) => {
++      expect(
++        centeredFocusScrollDelta({
++          regionTop,
++          regionBottom,
++          targetTop,
++          targetBottom,
++          visibleTop,
++          visibleBottom,
++        }),
++      ).toBe(expected);
++    },
++  );
++});

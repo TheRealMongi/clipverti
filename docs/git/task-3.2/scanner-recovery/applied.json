@@ -1,0 +1,12 @@
+{
+  "applied": true,
+  "target": "docs/git/task-3.2/check-publication.py",
+  "snapshot": "docs/git/task-3.2/scanner-recovery/check-publication.py",
+  "beforeSHA256": "8f9fb33e83f103e954b3db45f47e90429f8b877cde2bb93fa6b4b54a94a4d4ec",
+  "afterSHA256": "0c92b3598700752d1c0090ae7b7bdfee94e9c96f3d0236d8cd66664dcd4dee7e",
+  "change": "Recognize a complete armored OpenSSH private-key block instead of an isolated marker literal; keep scanner itself and every publication candidate in scope. Actual credential-value matching and private-path/size guards unchanged.",
+  "validation": "Check synthetic complete-block versus isolated-marker detection, rerun publication check once, then perform the already-authorized commit/push if clear. Continue Task3.3 only after push.",
+  "runtimeChanges": false,
+  "ownerApproval": "yes",
+  "syntheticDetectorChecksPassed": 3
+}

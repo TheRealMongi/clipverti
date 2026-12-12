@@ -1,0 +1,20 @@
+{
+  "task": "2.18",
+  "complete": true,
+  "designApproval": "approved",
+  "initialRenderPassed": false,
+  "recovery": "recovery/proposal.json",
+  "recoveryApplied": true,
+  "productionChanged": false,
+  "serverSession": 98931,
+  "previewURL": "http://192.168.18.32:8789/",
+  "nextStep": "Task 3.1: design and review upload/platform screens for desktop and mobile before implementation.",
+  "iphoneCoverage": "Owner-deferred under Task 2.17",
+  "rebuildPassed": true,
+  "rerenderPassed": true,
+  "renderCases": 56,
+  "renderErrors": 0,
+  "evidence": "design-resumed-result.json",
+  "ownerApprovalExact": "yes",
+  "approvalDate": "2026-12-11"
+}

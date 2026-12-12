@@ -1,0 +1,591 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "theme": "light",
+      "height": 900,
+      "centred": {
+        "focused": true,
+        "scrollY": 45,
+        "top": 481.5,
+        "bottom": 529.5,
+        "visibleTop": 72,
+        "visibleBottom": 787,
+        "clear": true,
+        "region": {
+          "top": 233.5,
+          "bottom": 625.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 45,
+        "top": 481.5,
+        "bottom": 529.5,
+        "visibleTop": 72,
+        "visibleBottom": 787,
+        "clear": true,
+        "region": {
+          "top": 233.5,
+          "bottom": 625.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "height": 600,
+      "centred": {
+        "focused": true,
+        "scrollY": 195,
+        "top": 331.5,
+        "bottom": 379.5,
+        "visibleTop": 72,
+        "visibleBottom": 487,
+        "clear": true,
+        "region": {
+          "top": 83.5,
+          "bottom": 475.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 195,
+        "top": 331.5,
+        "bottom": 379.5,
+        "visibleTop": 72,
+        "visibleBottom": 487,
+        "clear": true,
+        "region": {
+          "top": 83.5,
+          "bottom": 475.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "height": 350,
+      "centred": {
+        "focused": true,
+        "scrollY": 338,
+        "top": 188.5,
+        "bottom": 236.5,
+        "visibleTop": 72,
+        "visibleBottom": 237,
+        "clear": true,
+        "region": {
+          "top": -59.5,
+          "bottom": 332.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -18,
+          "fullyClear": false
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 338,
+        "top": 188.5,
+        "bottom": 236.5,
+        "visibleTop": 72,
+        "visibleBottom": 237,
+        "clear": true,
+        "region": {
+          "top": -59.5,
+          "bottom": 332.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -18,
+          "fullyClear": false
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "height": 900,
+      "centred": {
+        "focused": true,
+        "scrollY": 45,
+        "top": 481.5,
+        "bottom": 529.5,
+        "visibleTop": 72,
+        "visibleBottom": 787,
+        "clear": true,
+        "region": {
+          "top": 233.5,
+          "bottom": 625.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 45,
+        "top": 481.5,
+        "bottom": 529.5,
+        "visibleTop": 72,
+        "visibleBottom": 787,
+        "clear": true,
+        "region": {
+          "top": 233.5,
+          "bottom": 625.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "height": 600,
+      "centred": {
+        "focused": true,
+        "scrollY": 195,
+        "top": 331.5,
+        "bottom": 379.5,
+        "visibleTop": 72,
+        "visibleBottom": 487,
+        "clear": true,
+        "region": {
+          "top": 83.5,
+          "bottom": 475.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 195,
+        "top": 331.5,
+        "bottom": 379.5,
+        "visibleTop": 72,
+        "visibleBottom": 487,
+        "clear": true,
+        "region": {
+          "top": 83.5,
+          "bottom": 475.5,
+          "height": 392,
+          "fits": true,
+          "centreError": 0,
+          "fullyClear": true
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "height": 350,
+      "centred": {
+        "focused": true,
+        "scrollY": 338,
+        "top": 188.5,
+        "bottom": 236.5,
+        "visibleTop": 72,
+        "visibleBottom": 237,
+        "clear": true,
+        "region": {
+          "top": -59.5,
+          "bottom": 332.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -18,
+          "fullyClear": false
+        }
+      },
+      "repeated": {
+        "focused": true,
+        "scrollY": 338,
+        "top": 188.5,
+        "bottom": 236.5,
+        "visibleTop": 72,
+        "visibleBottom": 237,
+        "clear": true,
+        "region": {
+          "top": -59.5,
+          "bottom": 332.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -18,
+          "fullyClear": false
+        }
+      },
+      "stable": true,
+      "resized": {
+        "focused": true,
+        "scrollY": 245,
+        "top": 281.5,
+        "bottom": 329.5,
+        "visibleTop": 72,
+        "visibleBottom": 387,
+        "clear": true,
+        "region": {
+          "top": 33.5,
+          "bottom": 425.5,
+          "height": 392,
+          "fits": false,
+          "centreError": 0,
+          "fullyClear": false
+        }
+      },
+      "taller": {
+        "focused": true,
+        "scrollY": 271,
+        "top": 255.5,
+        "bottom": 303.5,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": {
+          "top": 7.5,
+          "bottom": 399.5,
+          "height": 392,
+          "fits": false,
+          "centreError": -0.5,
+          "fullyClear": false
+        }
+      },
+      "unmarked": {
+        "focused": true,
+        "scrollY": 496,
+        "top": 288,
+        "bottom": 336,
+        "visibleTop": 72,
+        "visibleBottom": 336,
+        "clear": true,
+        "region": null
+      },
+      "unmarkedMinimum": true,
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "geometry": [
+        {
+          "height": 57,
+          "width": 390,
+          "display": "block"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 74,
+          "width": 358,
+          "display": "flex"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "geometry": [
+        {
+          "height": 57,
+          "width": 390,
+          "display": "block"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 57,
+          "width": 88.5,
+          "display": "flex"
+        },
+        {
+          "height": 74,
+          "width": 358,
+          "display": "flex"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Desktop opt-in dropzone centering at tall/normal/short heights; oversized regions preserve button visibility; unmarked controls retain minimum reveal; mobile geometry unchanged. Owner Firefox retest still required."
+}

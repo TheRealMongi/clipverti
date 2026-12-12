@@ -1,0 +1,49 @@
+--- apps/web/src/app/globals.css
++++ apps/web/src/app/globals.css (proposed)
+@@ -607,8 +607,8 @@
+   background: var(--secondary);
+ }
+ .shell-nav-link {
+-  min-height: calc(var(--spacing) * 11);
+-  height: auto;
++  min-height: calc(var(--spacing) * 9);
++  height: calc(var(--spacing) * 9);
+   padding-inline: calc(var(--spacing) * 4);
+   border-radius: var(--radius-icon);
+   color: var(--muted-foreground);
+@@ -651,27 +651,27 @@
+   background: var(--input);
+ }
+ .shell-buy {
+-  height: auto;
+-  min-height: calc(var(--spacing) * 11);
++  height: calc(var(--spacing) * 9);
++  min-height: calc(var(--spacing) * 9);
+   padding-inline: calc(var(--spacing) * 4.5);
+ }
+ .shell-avatar {
+-  width: calc(var(--spacing) * 11);
+-  height: calc(var(--spacing) * 11);
++  width: calc(var(--spacing) * 9);
++  height: calc(var(--spacing) * 9);
+   padding: 0;
+   border-color: var(--input);
+   background: var(--card);
+ }
+ .shell-avatar [data-slot="avatar"] {
+-  width: calc(var(--spacing) * 8);
+-  height: calc(var(--spacing) * 8);
++  width: calc(var(--spacing) * 7);
++  height: calc(var(--spacing) * 7);
+ }
+ .shell-avatar [data-slot="avatar-fallback"] {
+   background: transparent;
+ }
+ .shell-avatar svg {
+-  width: calc(var(--spacing) * 5.5);
+-  height: calc(var(--spacing) * 5.5);
++  width: calc(var(--spacing) * 5);
++  height: calc(var(--spacing) * 5);
+ }
+ .shell-avatar[aria-current="page"] {
+   outline: 2px solid var(--ring);

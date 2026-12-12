@@ -1,0 +1,20 @@
+--- docs/task-2.17/focus-recovery/check-focus.cjs
++++ docs/task-2.17/focus-recovery/check-focus.cjs (proposed)
+@@ -1,7 +1,7 @@
+ async page=>{
+  const mobileBaseline={"light": [{"height": 57, "width": 390, "display": "block"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 74, "width": 358, "display": "flex"}], "dark": [{"height": 57, "width": 390, "display": "block"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 57, "width": 88.5, "display": "flex"}, {"height": 74, "width": 358, "display": "flex"}]};const results=[],errors=[];
+  const clear=()=>{const e=document.querySelector('.video-picker-button');if(!e)return false;const r=e.getBoundingClientRect(),h=document.querySelector('.shell-desktop-header').getBoundingClientRect(),a=document.querySelector('.shell-context-actions')?.getBoundingClientRect();return document.activeElement===e&&r.top>=h.bottom&&r.bottom<=(a?.height?a.top:innerHeight)&&e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));};
+- const snapshot=async p=>p.locator('.video-picker-button').evaluate(e=>{const r=e.getBoundingClientRect(),h=document.querySelector('.shell-desktop-header').getBoundingClientRect(),a=document.querySelector('.shell-context-actions')?.getBoundingClientRect();return{focused:document.activeElement===e,visibleFocus:e.matches(':focus-visible'),scrollY,top:r.top,bottom:r.bottom,headerBottom:h.bottom,actionTop:a?.height?a.top:innerHeight,actionHeight:a?.height||0,margin:parseFloat(getComputedStyle(e).scrollMarginTop)};});
++ const snapshot=async p=>p.locator('.video-picker-button').evaluate(e=>{const r=e.getBoundingClientRect(),h=document.querySelector('.shell-desktop-header').getBoundingClientRect(),a=document.querySelector('.shell-context-actions')?.getBoundingClientRect();return{focused:document.activeElement===e,visibleFocus:e.matches(':focus-visible'),scrollY,top:r.top,bottom:r.bottom,headerBottom:h.bottom,headerHeight:h.height,actionTop:a?.height?a.top:innerHeight,actionHeight:a?.height||0,margin:parseFloat(getComputedStyle(e).scrollMarginTop)};});
+  for(const theme of ['light','dark'])for(const height of [900,600]){
+   const c=await page.context().browser().newContext({viewport:{width:1366,height},colorScheme:theme,reducedMotion:'reduce'});
+   try{
+@@ -11,7 +11,7 @@
+    const before=await button.evaluate(e=>{window.scrollTo(0,0);const r=e.getBoundingClientRect(),a=document.querySelector('.shell-context-actions').getBoundingClientRect(),h=document.querySelector('.shell-desktop-header').getBoundingClientRect();return{top:r.top,bottom:r.bottom,actionTop:a.top,clearance:Math.max(0,parseFloat(getComputedStyle(e).scrollMarginTop)-h.height)};});
+    await button.evaluate(e=>e.focus({preventScroll:true}));await p.waitForFunction(clear,undefined,{timeout:3000});
+    await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+-   const corrected=await snapshot(p),expectedScroll=Math.max(0,before.bottom-(before.actionTop-before.clearance));
++   const corrected=await snapshot(p),expectedScroll=Math.max(0,before.bottom-(before.actionTop-Math.max(0,corrected.margin-corrected.headerHeight)));
+    const minimumScroll=Math.abs(corrected.scrollY-expectedScroll)<=1;
+    await button.evaluate(e=>{e.blur();e.focus({preventScroll:true});});await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+    const stable=await snapshot(p),noExtraScroll=stable.scrollY===corrected.scrollY;

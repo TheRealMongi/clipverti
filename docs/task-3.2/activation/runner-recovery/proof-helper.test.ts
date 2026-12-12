@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import { afterEach, beforeEach, describe, it } from 'vitest';
+import { proofHelper } from '../../../.cache/task-3.2-activation/proof-helper.ts';
+import { Database } from '../../../apps/web/src/lib/auth/test-database.ts';
+import { findSession, sessionCookie } from '../../../apps/web/src/lib/auth/session.ts';
+const id='upload-proof-11111111-1111-4111-8111-111111111111',email=`${id}@example.invalid`,token='a'.repeat(64),sessionToken='b'.repeat(64),secret='private-fixture-auth-secret-at-least-thirty-two-bytes',now=1800000000000;
+let db:Database,aborts:string[],failAbort:boolean;
+const media={async createMultipartUpload(key:string){return{key,uploadId:'provider',async abort(){}}},resumeMultipartUpload(key:string){return{async abort(){if(failAbort)throw Error('provider failure');aborts.push(key)}}},async list(){return{objects:[],truncated:false}},async delete(){}};
+const env=()=>({APP_ENV:'preview',UPLOAD_PROOF_ENABLED:'true',UPLOAD_PROOF_TOKEN:token,AUTH_SECRET:secret,DB:db,MEDIA:media});
+const helper=proofHelper(id,email,()=>now);
+const request=(value:unknown,proof=token)=>new Request('https://preview.example.com/_task32_upload_proof',{method:'POST',headers:{'X-Upload-Proof':proof,'Content-Type':'application/json'},body:JSON.stringify(value)});
+beforeEach(()=>{db=new Database();aborts=[];failAbort=false;db.sqlite.exec("INSERT INTO User VALUES('control','control@example.invalid',0)")});
+afterEach(()=>db.sqlite.close());
+describe('temporary fixed-scope preview fixture helper',()=>{
+ it('is absent in production or without enablement',async()=>{assert.equal((await helper(request({action:'setup',sessionToken}),{...env(),APP_ENV:'production'})).status,404);assert.equal((await helper(request({action:'setup',sessionToken}),{...env(),UPLOAD_PROOF_ENABLED:'false'})).status,404);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM User').get()?.n,1)});
+ it('rejects missing or incorrect proof credentials',async()=>{assert.equal((await helper(request({action:'setup',sessionToken},''),env())).status,403);assert.equal((await helper(request({action:'setup',sessionToken},'c'.repeat(64)),env())).status,403)});
+ it('rejects scope injection and oversized input',async()=>{assert.equal((await helper(request({action:'setup',sessionToken,userId:'control'}),env())).status,400);assert.equal((await helper(request({action:'setup',sessionToken,padding:'x'.repeat(3000)}),env())).status,400)});
+ it('creates only the disposable identity and a normal expiring auth session without returning tokens',async()=>{const r=await helper(request({action:'setup',sessionToken}),env());assert.equal(r.status,200);const body=await r.text();assert.ok(!body.includes(sessionToken)&&!body.includes(secret));assert.equal((await findSession(db,secret,sessionCookie(sessionToken),now))?.id,id);assert.equal(await findSession(db,secret,sessionCookie(sessionToken),now+3600001),null)});
+ it('does not overwrite an existing fixture or control identity',async()=>{await helper(request({action:'setup',sessionToken}),env());assert.equal((await helper(request({action:'setup',sessionToken}),env())).status,409);assert.equal(db.sqlite.prepare("SELECT email FROM User WHERE id='control'").get()?.email,'control@example.invalid')});
+ it('aborts the sole fixture upload before deleting its rows and keeps the control user',async()=>{await helper(request({action:'setup',sessionToken}),env());const key=`users/${id}/projects/source-id/source`;db.prepare("INSERT INTO UploadSession VALUES('source-id',?1,'request','fixture.mp4',32,'video/mp4',?2,'provider','ready',?3,?4,0)").bind(id,key,now,now+86400000).run();const r=await helper(request({action:'cleanup'}),env());assert.equal(r.status,200);assert.deepEqual(aborts,[key]);assert.deepEqual((await r.json()).remaining,{users:0,sessions:0,uploads:0});assert.equal(db.sqlite.prepare("SELECT COUNT(*) AS n FROM User WHERE id='control'").get()?.n,1)});
+ it('keeps fixture identity and sessions if multipart abort is unconfirmed',async()=>{await helper(request({action:'setup',sessionToken}),env());db.prepare("INSERT INTO UploadSession VALUES('source-id',?1,'request','fixture.mp4',32,'video/mp4',?2,'provider','ready',?3,?4,0)").bind(id,`users/${id}/projects/source-id/source`,now,now+86400000).run();failAbort=true;assert.equal((await helper(request({action:'cleanup'}),env())).status,503);assert.equal((await findSession(db,secret,sessionCookie(sessionToken),now))?.id,id)});
+});

@@ -1,0 +1,28 @@
+{
+  "ownerAvailableDevices": [
+    "Android phone",
+    "laptop"
+  ],
+  "modelsAndBrowsers": "Models/OS partly recorded; browser names still pending",
+  "iPhoneAvailableToOwner": false,
+  "localIOSQueryStatus": "device service unavailable",
+  "localIOSDevicesDetected": 0,
+  "deviceIdentifiersRecorded": false,
+  "adbAvailable": false,
+  "physicalPassesRecorded": 14,
+  "android": {
+    "model": "Xiaomi Redmi Note 15",
+    "browser": "Chrome (owner report; version unknown)",
+    "source": "owner report"
+  },
+  "laptop": {
+    "os": "Linux, possibly Debian",
+    "browser": "Firefox (owner report; version unknown)",
+    "source": "owner report; distribution unconfirmed"
+  },
+  "currentComputer": {
+    "browser": "Chrome",
+    "relationship": "Distinct from Firefox laptop",
+    "modelAndOS": "not supplied"
+  }
+}

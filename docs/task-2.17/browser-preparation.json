@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "tabs": [
+    "New",
+    "Projects",
+    "Credits",
+    "Account"
+  ],
+  "themePersists": true,
+  "errors": [],
+  "apiRequests": [],
+  "scope": "Automated delivery preparation only; not a physical-device pass"
+}

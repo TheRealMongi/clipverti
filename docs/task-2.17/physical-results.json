@@ -1,0 +1,313 @@
+{
+  "android": {
+    "model": "Xiaomi Redmi Note15",
+    "browser": "Chrome (version not supplied)",
+    "source": "owner report",
+    "checks": [
+      {
+        "id": "android-01-initial-load",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "theme": "not yet recorded",
+        "observationExact": "Chrome browser. The page loads and does show New, Projects, Credits, and Accounts along the bottom.",
+        "scope": "Initial fixture load and presence of four bottom navigation items only; no inference about all interactions/themes/install."
+      },
+      {
+        "id": "android-02-light",
+        "status": "pass",
+        "source": "owner physical-device observation after guided Light/reload step",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "theme": "light",
+        "observationExact": "It does say Light, with readable text and no clipped buttons or content",
+        "scope": "Owner reports Light selection/readability/no clipping in response to reload instructions; no independent device capture or broader checks inferred."
+      },
+      {
+        "id": "android-03-dark",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "theme": "dark",
+        "prompt": "Choose Appearance \u2192 Dark, then reload. Does it stay dark, with readable text and no clipped buttons or content?",
+        "observationExact": "yes",
+        "scope": "Confirms guided Dark/reload/readability/no-clipping question only."
+      },
+      {
+        "id": "android-04-system-theme",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "theme": "system",
+        "prompt": "Choose Appearance \u2192 System, change phone appearance to the opposite theme, return to Chrome then reload. Does the page follow both before and after reload?",
+        "observationExact": "yes",
+        "scope": "System-theme following and persistence as confirmed by owner; first-paint flash not independently measured."
+      },
+      {
+        "id": "android-05-software-keyboard",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "theme": "not separately recorded for this step",
+        "observationExact": "while typing, the field stays visible while the bottom tabs and action bar are hidden, and they return after dismissal",
+        "scope": "Focused title-field visibility, fixed bars hidden while software keyboard is open and restored after dismissal; no other orientation/theme inferred."
+      },
+      {
+        "id": "android-06-bottom-control-clearance",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "prompt": "With keyboard dismissed, scroll to Last content control on New. Is the entire button visible and tappable without fixed action bar/bottom tabs covering it?",
+        "observationExact": "yes",
+        "scope": "Last content control full visibility and tap reachability with keyboard dismissed; other orientations/themes not inferred."
+      },
+      {
+        "id": "android-07-orientation-and-edges",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "prompt": "Rotate sideways and back upright in Light, then Dark. Do text/buttons/navigation stay usable with comfortable screen-edge spacing and no horizontal clipping?",
+        "observationExact": "yes",
+        "scope": "Owner confirms portrait/landscape usability, edge spacing and no horizontal clipping in both themes; installation not yet checked."
+      },
+      {
+        "id": "android-08-https-install-offer",
+        "status": "observed",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome",
+        "observationExact": "It just says Install",
+        "scope": "Install option wording observed in the guided HTTPS preview context; successful installation/launch not yet confirmed.",
+        "installationCompleted": false
+      },
+      {
+        "id": "android-09-installed-launch",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome-installed app",
+        "prompt": "Tap Install, complete Chrome installation, then open Clipverti from home-screen/app-drawer icon. Does it open as its own app window without Chrome address bar?",
+        "observationExact": "yes",
+        "scope": "Owner confirms actual installation and standalone launch without Chrome address bar; installed-app theme/layout checks pending."
+      },
+      {
+        "id": "android-10-installed-theme-persistence",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome-installed app",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "observationExact": "Each choice persists and the installation offer has disappeared.",
+        "scope": "Explicitly confirms each Light/Dark choice persists through guided close/reopen and install promotion is absent. Installed-app readability/clipping not separately confirmed in this reply."
+      },
+      {
+        "id": "android-11-installed-layout",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "device": "Xiaomi Redmi Note15",
+        "browser": "Chrome-installed app",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "prompt": "In the installed app, are text/buttons readable and unclipped in both Light and Dark?",
+        "observationExact": "yes, worth noting that the installed app is currently only showing the auth screen and account settings, it has no other pages",
+        "scope": "Readability/no clipping for the currently implemented auth/account pages only. Workspace shell tested separately in synthetic fixture; no other product pages claimed."
+      }
+    ],
+    "currentReviewStatus": "Available Android shell/installed-app checks complete by owner; future feature pages not covered."
+  },
+  "laptop": {
+    "os": "Linux, possibly Debian",
+    "browser": "Firefox (version not supplied)",
+    "source": "owner report; distribution uncertain",
+    "checks": [
+      {
+        "id": "laptop-01-navbar-sizing",
+        "status": "issue_reported",
+        "source": "owner physical-device observation",
+        "os": "Linux, possibly Debian",
+        "browser": "Firefox",
+        "observationExact": "I'm using Firefox. It shows navigation across the top. The buttons in the navbar are too big, almost filling the entire height of the navigation bar.",
+        "scope": "Desktop top navigation presence confirmed; visual navbar sizing issue needs investigation and approved correction."
+      },
+      {
+        "id": "laptop-03-compact-navbar-review",
+        "status": "pass",
+        "source": "owner physical-device observation after approved CSS revision",
+        "browser": "Firefox",
+        "prompt": "Hard-refresh fixture in Firefox on laptop and Chrome on current computer. Does navbar sizing now look right in both Light and Dark?",
+        "observationExact": "yes",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "scope": "Physical owner acceptance of revised navbar sizing in both themes; earlier issue reports retained."
+      },
+      {
+        "id": "laptop-04-theme-persistence-layout",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "os": "Linux, possibly Debian",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "prompt": "Using top-right account icon, choose Light then reload, then Dark then reload. Does each choice persist, with readable text and no clipped content?",
+        "observationExact": "yes",
+        "scope": "Light/Dark persistence after reload and readable/unclipped content, confirmed by owner; System/keyboard checks not inferred."
+      },
+      {
+        "id": "laptop-05-skip-link-visible",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "prompt": "Reload http://192.168.18.32:8788/ in Firefox, then press Tab once. Does Skip to content appear?",
+        "observationExact": "yes",
+        "scope": "Skip-link visibility on first Tab only; activation/focus transfer and later tab order remain unconfirmed."
+      },
+      {
+        "id": "laptop-06-skip-focus-transfer",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "prompt": "With Skip to content focused, press Enter then Tab once. Does Choose a video receive a clearly visible focus outline?",
+        "observationExact": "yes, but you'd also expect it to move to centre screen and it doesn't",
+        "scope": "Owner confirms Choose a video receives visible focus; notes expectation of centering. Full visibility/occlusion still requires clarification; no scroll defect inferred solely from lack of centering."
+      },
+      {
+        "id": "laptop-07-focused-control-obscured",
+        "status": "fail",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "observationExact": "Not necessarily, unless I scroll, it hides under the horizontal \"choose a video to continue\" component.",
+        "scope": "Keyboard-focused Choose a video can be obscured by fixed contextual action bar until manual scrolling; confirmed focus visibility defect."
+      },
+      {
+        "id": "laptop-08-dropzone-centering",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "prompt": "On your Firefox laptop, hard-refresh the review page, then press Tab \u2192 Enter \u2192 Tab. Is the whole dropzone now centered and clearly visible without scrolling?",
+        "observationExact": "yes",
+        "scope": "Confirms centered dropzone and unobscured keyboard focus after the requested centering revision; themes not separately specified in this reply. Resolves laptop-07 without erasing its original failed observation."
+      },
+      {
+        "id": "laptop-09-account-menu-keyboard",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "prompt": "Use Tab to focus the top-right account button, press Enter, move through its menu with up/down arrows, then press Escape. Does the menu close and return visible focus to the account button?",
+        "observationExact": "yes",
+        "scope": "Owner confirms guided account-menu keyboard opening, arrow navigation, Escape dismissal and visible focus return. Home/End and both themes not separately confirmed."
+      },
+      {
+        "id": "laptop-10-window-resize-state",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "prompt": "Type into the sample title field, narrow the actual window until navigation moves to the bottom, then widen it. Does the text remain, with readable controls and Last content control fully reachable above the fixed bars?",
+        "observationExact": "yes",
+        "scope": "Actual laptop-window breakpoint transition, sample title retention, readability and last-control reachability confirmed. This is not physical phone evidence; both themes not separately specified."
+      },
+      {
+        "id": "laptop-11-system-appearance",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "theme": "system",
+        "prompt": "Choose Account \u2192 Appearance \u2192 System. Change the laptop system appearance to the opposite setting, return to Firefox and reload. Does the page follow that setting both before and after reloading?",
+        "observationExact": "it does",
+        "scope": "Owner confirms following the actual laptop appearance setting before and after reload. First-paint flash was not independently measured."
+      },
+      {
+        "id": "laptop-12-hosted-buttons",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "prompt": "Open the HTTPS preview in Firefox on the laptop and check Light and Dark. Are text and buttons readable and unclipped in both? Check Account only if already signed in; no new sign-in needed.",
+        "observationExact": "buttons are readable and unclipped in both",
+        "scope": "Explicitly confirms hosted buttons are readable and unclipped in both themes. Page text and signed-in account coverage not separately confirmed."
+      },
+      {
+        "id": "laptop-13-hosted-text",
+        "status": "pass",
+        "source": "owner physical-device observation",
+        "browser": "Firefox",
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "prompt": "Is the hosted page text also readable and unclipped in both themes?",
+        "observationExact": "page text is also readable and unclipped",
+        "scope": "Completes hosted page text readability/clipping confirmation following both-theme button review; no additional signed-in pages inferred."
+      }
+    ],
+    "currentReviewStatus": "Guided available laptop fixture and hosted-page checks complete by owner; account coverage only where explicitly reported. Firefox installation not claimed."
+  },
+  "iphone": {
+    "available": false,
+    "checks": [],
+    "scopeExceptionApproved": true,
+    "reviewStatus": "Deferred by owner for now; not tested",
+    "scopeException": {
+      "observationExact": "we can skip iPhone testing for now",
+      "meaning": "Temporary owner-approved deferral permits proceeding; does not certify iPhone compatibility or delete the outstanding real-device check.",
+      "date": "2026-12-11"
+    }
+  },
+  "physicalPasses": 20,
+  "note": "Physical observations are owner-reported and scoped individually; automated evidence is kept separately.",
+  "additionalBrowserObservations": [
+    {
+      "id": "current-computer-chrome-navbar-sizing",
+      "status": "issue_reported",
+      "source": "owner observation",
+      "browser": "Chrome",
+      "observationExact": "the navbar buttons sizes is also true in chrome browser",
+      "scope": "Confirms reported oversized desktop navbar controls also occur in Chrome; not Firefox-only.",
+      "device": "Current computer, distinct from Firefox laptop; model/OS not supplied",
+      "clarificationExact": "clarity, the firefox is on a laptop, this machine I am currently using uses chrome"
+    },
+    {
+      "id": "current-computer-chrome-compact-navbar-review",
+      "status": "pass",
+      "browser": "Chrome",
+      "device": "Current computer, distinct from Firefox laptop",
+      "source": "owner observation",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "observationExact": "yes",
+      "scope": "Same guided hard-refresh navbar sizing review; not a second laptop device."
+    }
+  ],
+  "navbarRevision": {
+    "status": "Owner accepted revised sizing in Firefox laptop and current-computer Chrome, both themes",
+    "scope": "36px desktop controls in56px header; mobile sizes unchanged",
+    "evidence": "navbar-revision/validation.json"
+  },
+  "focusRevision": {
+    "status": "Owner confirms entire dropzone centered and clearly visible in Firefox without manual scrolling",
+    "evidence": "dropzone-centering/final-validation.json"
+  }
+}

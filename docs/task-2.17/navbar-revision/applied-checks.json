@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "geometry": {
+        "header": 56,
+        "nav": 42,
+        "link": 36,
+        "buy": 36,
+        "account": 36,
+        "mobile": [
+          {
+            "height": 0,
+            "width": 0,
+            "display": "block"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 74,
+            "width": 1104,
+            "display": "flex"
+          }
+        ],
+        "overflow": false
+      },
+      "interactions": true,
+      "outline": {
+        "style": "solid",
+        "width": "2px",
+        "color": "rgb(0, 98, 204)",
+        "visible": true
+      },
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "geometry": {
+        "header": 0,
+        "nav": 0,
+        "link": 0,
+        "buy": 0,
+        "account": 0,
+        "mobile": [
+          {
+            "height": 57,
+            "width": 390,
+            "display": "block"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 74,
+            "width": 358,
+            "display": "flex"
+          }
+        ],
+        "overflow": false
+      },
+      "interactions": true,
+      "outline": null,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "geometry": {
+        "header": 56,
+        "nav": 42,
+        "link": 36,
+        "buy": 36,
+        "account": 36,
+        "mobile": [
+          {
+            "height": 0,
+            "width": 0,
+            "display": "block"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 0,
+            "width": 0,
+            "display": "inline-flex"
+          },
+          {
+            "height": 74,
+            "width": 1104,
+            "display": "flex"
+          }
+        ],
+        "overflow": false
+      },
+      "interactions": true,
+      "outline": {
+        "style": "solid",
+        "width": "2px",
+        "color": "rgb(112, 184, 255)",
+        "visible": true
+      },
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "geometry": {
+        "header": 0,
+        "nav": 0,
+        "link": 0,
+        "buy": 0,
+        "account": 0,
+        "mobile": [
+          {
+            "height": 57,
+            "width": 390,
+            "display": "block"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 57,
+            "width": 88.5,
+            "display": "flex"
+          },
+          {
+            "height": 74,
+            "width": 358,
+            "display": "flex"
+          }
+        ],
+        "overflow": false
+      },
+      "interactions": true,
+      "outline": null,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Focused regression on compiled applied CSS; Chromium, physical Firefox/Chrome owner review still pending."
+}

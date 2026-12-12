@@ -1,0 +1,37 @@
+{
+  "task": "2.17",
+  "complete": false,
+  "fixtureBuildPassed": true,
+  "staticDeliveryIsolationPassed": true,
+  "automatedPreparationPassed": true,
+  "preparationCountsAsPhysicalPass": false,
+  "temporaryServer": {
+    "session": 97747,
+    "bind": "192.168.18.32",
+    "port": 8788,
+    "runningForOwnerReview": true,
+    "servesOnly": ".cache/task-2.17-physical-fixture"
+  },
+  "physicalDevices": {
+    "android": "Xiaomi Redmi Note15 / Chrome; current shell fixture and existing installed auth/account page review passed by owner",
+    "laptop": "Linux (possibly Debian) / Firefox: guided fixture checks and HTTPS preview text/buttons readable/unclipped in both themes passed by owner; installation not claimed",
+    "iphone": "Owner-deferred for now; no real-device validation performed"
+  },
+  "nextStep": "Proceed to Task 2.18 designs under the owner-approved temporary iPhone deferral; retain outstanding iPhone review",
+  "productionChanged": false,
+  "realMediaUploaded": false,
+  "emulatorUsedAsSubstitute": false,
+  "scopeClarification": "Installed app currently contains auth/account only. Workspace shell is separately tested in static fixture; future product pages not yet implemented/certified.",
+  "navbarRevision": "navbar-revision/recovery-proposal.md",
+  "navbarRevisionAppliedAndLocallyValidated": true,
+  "focusRecoveryProposal": "focus-recovery/recovery-proposal.md",
+  "focusVisibilityIssueOpen": false,
+  "focusRecoveryApplied": true,
+  "focusTargetedTestsPassed": 22,
+  "focusRecoveryStrictValidation": "Passed lint/format/types and180 tests",
+  "focusBrowserValidation": "Passed: four retained900px/mobile cases plus two corrected600px desktop cases",
+  "focusNativeBuildPassed": true,
+  "focusRecoveryLocallyValidated": true,
+  "dropzoneCenteringPhysicalConfirmation": "Firefox laptop owner confirms entire dropzone centered and visible after hard refresh and Tab/Enter/Tab",
+  "ownerApprovedTemporaryDeferral": true
+}

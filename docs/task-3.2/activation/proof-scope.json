@@ -1,0 +1,11 @@
+{
+  "fixtureUserId": "upload-proof-ea2c62f6-0455-4120-aa16-d92342be2330",
+  "requestId": "314669ee-6d1a-42d6-ab5e-3eb41e26caae",
+  "payloadBytes": 32,
+  "attemptsAllowed": 1,
+  "helper": "Temporary preview-only nonce-gated setup/cleanup; never exports AUTH_SECRET; only this fixed fixture identity is writable",
+  "helperRemovedAfterTrial": true,
+  "emailsAllowed": 0,
+  "productionAllowed": false,
+  "R2ChargeCeilingUSD": 0.01
+}

@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "height": 900,
+      "focused": true,
+      "scrollY": 0,
+      "button": {
+        "top": 526.5,
+        "bottom": 574.5
+      },
+      "actions": {
+        "top": 802,
+        "bottom": 876
+      },
+      "headerBottom": 57,
+      "fullyClear": true,
+      "centreHit": true,
+      "scrollMarginBottom": "178px"
+    },
+    {
+      "height": 700,
+      "focused": true,
+      "scrollY": 53,
+      "button": {
+        "top": 473.5,
+        "bottom": 521.5
+      },
+      "actions": {
+        "top": 602,
+        "bottom": 676
+      },
+      "headerBottom": 57,
+      "fullyClear": true,
+      "centreHit": true,
+      "scrollMarginBottom": "178px"
+    },
+    {
+      "height": 600,
+      "focused": true,
+      "scrollY": 153,
+      "button": {
+        "top": 373.5,
+        "bottom": 421.5
+      },
+      "actions": {
+        "top": 502,
+        "bottom": 576
+      },
+      "headerBottom": 57,
+      "fullyClear": true,
+      "centreHit": true,
+      "scrollMarginBottom": "178px"
+    },
+    {
+      "height": 500,
+      "focused": true,
+      "scrollY": 354,
+      "button": {
+        "top": 172.5,
+        "bottom": 220.5
+      },
+      "actions": {
+        "top": 402,
+        "bottom": 476
+      },
+      "headerBottom": 57,
+      "fullyClear": true,
+      "centreHit": true,
+      "scrollMarginBottom": "178px"
+    }
+  ],
+  "scope": "Read-only Chromium reproduction probe; owner Firefox physical failure remains authoritative."
+}

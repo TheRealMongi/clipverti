@@ -1,0 +1,10 @@
+{
+  "target": "apps/web/src/components/shell/ResponsiveShell.tsx",
+  "originalSHA256": "59bac5d6e41b65d75d20fcdcf0758203c2409c3f78955bf4d55d0ad1a68f13e2",
+  "proposedSHA256": "78c1cdf43d01449ba2c0b594664748553b8e8be933059fa82335977a827cd9b4",
+  "applied": false,
+  "change": "One scoped lint annotation documenting intentional actionHeight layout trigger",
+  "runtimeLogicChanged": false,
+  "testAssertionsChanged": false,
+  "globalLintRulesChanged": false
+}

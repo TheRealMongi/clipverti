@@ -1,0 +1,20 @@
+{
+  "target": "docs/task-2.17/focus-recovery/check-focus.cjs",
+  "originalSHA256": "1847b4009bf54261b656da4a7fe0990f918812388301354db35223c7b2a5efd1",
+  "proposedSHA256": "af595cde7aae02590e986d65044b95e76cfb8eafbf4cbd1e883bd5e179c2b18a",
+  "applied": true,
+  "applicationChanges": false,
+  "newSnapshotField": "headerHeight",
+  "correction": "Compute expected minimum scroll using CSS margin after focus, because the margin is scoped to :focus-visible.",
+  "retryScope": {
+    "width": 1366,
+    "height": 600,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "attemptsPerCase": 1,
+    "repeatMobileMatrix": false
+  },
+  "ownerApproved": true
+}

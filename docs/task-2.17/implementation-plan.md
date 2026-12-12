@@ -1,0 +1,11 @@
+# Task 2.17 — physical device review
+
+Owner completed2.16 and authorized proceeding. PRD6/7.4, Req58/64 and design-spec10 require first-class desktop/mobile layouts, theme persistence, safe areas, keyboard/focus and installability. Existing approved shell designs and current implementation are reused; no new product screen or layout. Prior simulated checks are retained as preparatory evidence and never marked physical passes.
+
+Owner currently has Android phone and laptop; models/OS/browsers pending. No iPhone available, so iPhone remains explicitly pending. Do not infer an exception, skip it, certify a simulator as hardware or complete2.17 without the remaining evidence/owner decision.
+
+The reusable shells are foundation components, not yet mounted into unfinished project/billing routes. Build the existing shell fixture into a static directory, with bundled styles/font/brand and no source maps. Serve only that directory on the development machine's LAN address, not the Vite source tree. No API endpoints, credentials, upload destination, billing service or real sign-out. All example content is synthetic. Reuse existing UI/wording; fixture sign-out only changes its own local state. Tell the owner not to select a personal video. Real HTTPS preview login/account/install uses existing routes separately.
+
+Check the built fixture locally for delivery and an exposed source-tree/API rejection before asking the owner to open it. This only verifies preparation. Collect physical results one device/step at a time: navigation targets, theme selection/reload/System, orientation/scroll, software keyboard clearance, safe areas, tab order/focus on laptop, installation/fullscreen through HTTPS preview. Record models/OS/browser and exact owner observations/screenshots if supplied. No remote sign-in/email/delete/upload/provider action is performed by the assistant for this task.
+
+If a physical defect is reported, preserve reproduction details and prepare a bounded correction under dev-prompt recovery. No extra quality-corpus retest, paid cloud device farm, software emulator install, production deployment or public tunnel. Full original objective and Task1ITERATE/Tasks4–6gate remain.

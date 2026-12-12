@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "phase": "trial-result",
+  "healthStatus": 200,
+  "setup": {
+    "status": 200,
+    "created": true,
+    "userIdMatches": true
+  },
+  "initiationStatus": 200,
+  "uploadApplicationId": "beee0208-669a-4cfe-b065-359016bcdf37",
+  "urlExpirySeconds": 900,
+  "putStatus": 200,
+  "etagExposed": true,
+  "confirmedBytes": 32,
+  "cleanup": {
+    "status": 200,
+    "cleaned": true,
+    "aborted": 1,
+    "remaining": {
+      "users": 0,
+      "sessions": 0,
+      "uploads": 0
+    },
+    "passed": true
+  },
+  "setupPosts": 1,
+  "cleanupPosts": 1,
+  "applicationPosts": 1,
+  "r2PartPuts": 1,
+  "attemptedBytes": 32,
+  "blockedRequests": [],
+  "syntheticNonVideo": true,
+  "customerMediaUsed": false,
+  "objectCompleted": false,
+  "jobStarted": false
+}
