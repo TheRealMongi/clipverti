@@ -1,0 +1,37 @@
+Scope: all 5 workspace projects
+✓ Lockfile passes supply-chain policies (verified 4m ago)
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 0, reused 2, downloaded 0, added 0
+Progress: resolved 0, reused 3, downloaded 0, added 0
+Progress: resolved 0, reused 4, downloaded 0, added 0
+Progress: resolved 0, reused 5, downloaded 0, added 0
+Progress: resolved 0, reused 9, downloaded 0, added 0
+Progress: resolved 0, reused 11, downloaded 0, added 0
+Progress: resolved 0, reused 21, downloaded 0, added 0
+Progress: resolved 0, reused 32, downloaded 0, added 0
+Progress: resolved 0, reused 33, downloaded 0, added 0
+Progress: resolved 0, reused 34, downloaded 0, added 0
+Progress: resolved 0, reused 35, downloaded 0, added 0
+Progress: resolved 0, reused 55, downloaded 0, added 0
+Progress: resolved 0, reused 80, downloaded 0, added 0
+Progress: resolved 0, reused 82, downloaded 0, added 0
+Progress: resolved 0, reused 83, downloaded 0, added 0
+Progress: resolved 0, reused 93, downloaded 0, added 0
+Progress: resolved 0, reused 103, downloaded 0, added 0
+Progress: resolved 0, reused 104, downloaded 0, added 0
+Progress: resolved 0, reused 132, downloaded 0, added 0
+Progress: resolved 0, reused 148, downloaded 0, added 0
+Progress: resolved 0, reused 149, downloaded 0, added 0
+Progress: resolved 0, reused 168, downloaded 0, added 0
+Progress: resolved 0, reused 177, downloaded 0, added 0
+Progress: resolved 0, reused 178, downloaded 0, added 0
+Progress: resolved 0, reused 180, downloaded 0, added 0
+Already up to date
+Progress: resolved 0, reused 187, downloaded 0, added 0, done
+
+dependencies:
++ zod 4.1.12 (4.6.7 is available)  services/processing
+
+[WARN] 1 deprecated package is still installed
+
+Done in 2m 3.3s using pnpm v12.23.0

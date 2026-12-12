@@ -1,0 +1,8 @@
+{
+  "workflow": ".github/workflows/ci.yml",
+  "change": "Explicitly install Ubuntu ffmpeg package before native probe tests; print tool versions.",
+  "source": "https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md",
+  "applicationChanged": false,
+  "productionTargetAdded": false,
+  "checksStillRequiredBeforePreviewDeploy": true
+}

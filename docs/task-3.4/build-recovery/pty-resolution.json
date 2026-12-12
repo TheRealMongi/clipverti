@@ -1,0 +1,25 @@
+{
+  "ownerApproved": true,
+  "task": "3.4",
+  "attemptsUsed": 1,
+  "tty": true,
+  "buildWorkers": 1,
+  "nodeHeapMB": 1536,
+  "exitCode": 0,
+  "complete": true,
+  "codeChanged": false,
+  "sourceHashesUnchanged": true,
+  "testsRepeated": false,
+  "browserChecksRepeated": false,
+  "uploadOrDeploy": false,
+  "cacheRevision": "f5f4abc44a79d2c4",
+  "observedDurationsSeconds": {
+    "compilation": 48,
+    "typescript": 17.3,
+    "pageData": 10.2,
+    "tracing": 19.3,
+    "pageOptimization": 21.2
+  },
+  "terminalReceipt": "../worker-build-pty-output.json",
+  "interpretation": "Tracked PTY execution provides a working path. Prior SIGTERM cause and sender remain unproven."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "awaiting_owner_approval",
+  "task": "3.5",
+  "target": "services/processing/src/probe-service.test.ts",
+  "afterFile": "docs/task-3.5/response-typing-recovery/formatted.txt",
+  "beforeSHA256": "e238e05a56fbce7c19a7ef8eb496f81d78753b41dc07f4b307dc4fdc1477a3d7",
+  "afterSHA256": "6ed82a47556e3d29e12f83e247614ad221fde931d8048072419c2cc506afcab1",
+  "change": "Validate five response.json() unknown values with existing probeResultSchema before accessing outcome. Test-only; production unchanged and assertion values retained.",
+  "next": "Apply exact patch and resume strict checks/local synthetic tests; no external/cloud/user-media/paid use."
+}

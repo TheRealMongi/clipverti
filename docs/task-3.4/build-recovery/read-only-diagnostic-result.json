@@ -1,0 +1,52 @@
+{
+  "task": "3.4",
+  "diagnostic": "owner-authorized read-only inspection completed",
+  "applicationChanged": false,
+  "newBuildStarted": false,
+  "findings": {
+    "observedExit": 143,
+    "signal": "SIGTERM",
+    "bothLastStage": "Collecting build traces",
+    "shellLimits": {
+      "cpuSeconds": "unlimited",
+      "virtualMemory": "unlimited",
+      "dataSegment": "unlimited",
+      "openFiles": 1048576
+    },
+    "memorySnapshotKiB": {
+      "total": 8104776,
+      "available": 3858784,
+      "swapTotal": 7812092,
+      "swapFree": 3909424
+    },
+    "sessionCgroup": {
+      "path": "/user.slice/user-1000.slice/session-c1.scope",
+      "memoryMax": "max",
+      "memoryCurrentBytes": 2206867456,
+      "memoryPeakBytes": 4304588800,
+      "oom": 0,
+      "oomKill": 0,
+      "oomGroupKill": 0,
+      "cpuMax": "max 100000",
+      "pidsMax": "max",
+      "pidsCurrent": 564
+    },
+    "trace": {
+      "path": "apps/web/.next/trace",
+      "bytes": 48866,
+      "events": 169,
+      "parseErrors": 0,
+      "lastModifiedUTC": "2026-12-12T10:11:19.333713+00:00",
+      "traceBuildFilePresent": false,
+      "signalSenderRecorded": false
+    },
+    "journal": {
+      "kernelRead": "Timed out after 15 seconds; no privileged access requested",
+      "systemFilteredQuery": "No matching termination/oom/timeout events returned; exit1"
+    },
+    "installedRunner": "OpenNext buildNextjsApp invokes execSync with inherited stdio, cwd and env, and no timeout option in that inspected call. Next collect-build-traces contains no explicit SIGTERM/kill/timeout branch in the inspected file.",
+    "commandSupervisor": "No deadline or signal-sender metadata exposed in command tool/session results"
+  },
+  "conclusion": "Cause remains unknown. No recorded session-cgroup OOM kills or configured memory cap. This does not prove that no host resource or external process supervisor intervened. Compilation/type/static generation succeeded; packaging is not verified.",
+  "readOnlyLimits": "No environment values, trace tags, credential values or raw system log bodies emitted."
+}

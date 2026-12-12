@@ -1,0 +1,13 @@
+# Task3.5 — real media probe boundary
+
+Req8, dependent on completed3.2–3.4. Build real CPU FFprobe/FFmpeg inspection with a typed authenticated Cloudflare-to-CPU boundary. No GPU/model pipeline work (Task1 remains ITERATE), hosted deployment or new spending/upload authority.
+
+- Shared strict protocol binds owner, completed upload identity, canonical private object key, actual size and ETag to every request/result. HMAC-authenticated requests/responses and short expiry; no browser-supplied video facts become validation evidence.
+- Cloudflare probe.ts authorizes the session and owned UploadSession in complete state, checks actual R2 head size/identity before issuing a short-lived signed GET, calls configured CPU endpoint once (no automatic paid retries), validates the signed result and fresh object/session identity before accepting. Missing service config fails closed.
+- CPU service accepts only signed requests for configured exact storage origin/bucket and owner namespace; no arbitrary URLs, redirects or FFmpeg network protocols. Stream bytes to private temporary disk with exact size/ETag checks and a 5GB cap, not into memory. Idempotency identity/cache avoids repeated completed probes; uncertain in-progress outcomes remain explicit.
+- Real probeLocalVideo runs FFprobe against staged bytes, requires MP4/MOV container, non-cover video stream, finite positive duration within90minutes, actual bytes within5GB and one successfully decoded video frame. Silent video is not rejected for missing audio. This is a media probe/first-frame check, not an exhaustive full-file corruption scan. FFmpeg input protocols restricted to local file/pipe; argument arrays/no shell, output/time bounds and one decoding thread.
+- Plain rejection/retry messages live in en.ts. No newly designed screen is needed: use previously approved invalid-size/duration/type/checking states when full workspace is mounted in3.6.
+- This task delivers the real probe/service/adapter. Multipart commit and creation of the saved Project remain3.6, where completion/cancellation/deletion leases must be coordinated before invoking this boundary. No existing UI may claim ready or start processing based on browser metadata or unsigned probe results.
+- Verify with small synthetic local FFmpeg fixtures and unit/protocol/access tests; no user video uploaded or processed. Native Worker build through demonstrated tracked PTY path only if needed. Hosted activation remains separate and requires concrete owner authority for provider/upload/cost.
+
+Sources retrieved2026-12-12: ffmpeg.org FFprobe/protocol docs, Node24 child_process spawn/abort/timeout docs viaContext7, Cloudflare R2 binding/signing docs. No native executable is loaded into Workers.

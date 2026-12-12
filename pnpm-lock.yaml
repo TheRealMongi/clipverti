@@ -289,7 +289,11 @@ importers:
         specifier: 4.171.1
         version: 4.171.1(@types/node@24.10.1)(vitest@5.0.4(@opentelemetry/api@1.9.1)(@types/node@24.10.1)(vite@8.3.4(@types/node@24.10.1)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.46.0)(yaml@2.9.1)))
 
-  packages/shared: {}
+  packages/shared:
+    dependencies:
+      zod:
+        specifier: 4.1.12
+        version: 4.1.12
 
   services/orchestrator:
     dependencies:
@@ -302,6 +306,9 @@ importers:
       '@clipverti/shared':
         specifier: workspace:*
         version: link:../../packages/shared
+      zod:
+        specifier: 4.1.12
+        version: 4.1.12
 
 packages:
 

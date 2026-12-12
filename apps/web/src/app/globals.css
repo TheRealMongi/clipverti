@@ -55,6 +55,40 @@
     @apply font-sans;
   }
 }
+.upload-source-stack {
+  display: grid;
+  gap: var(--space-page);
+  min-width: 0;
+}
+.upload-source-content {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+  padding: var(--space-page);
+  min-width: 0;
+}
+.upload-source-content h2 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.upload-source-content p {
+  color: var(--muted-foreground);
+  font-size: var(--text-small);
+  line-height: 1.6;
+}
+.upload-source-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--spacing) * 3);
+}
+.upload-source-stack [data-slot="button"] {
+  min-height: var(--control-height);
+}
+@media (max-width: 63.999rem) {
+  .upload-source-actions {
+    display: grid;
+  }
+}
 @layer components {
   .login-page {
     min-height: 100svh;

@@ -2974,3 +2974,112 @@ Task3.3 ready for owner completion approval, checkbox unchanged. Real sequential
 ### 2026-12-12 — owner approved Task3.3 completion and commit/push
 
 Marked only3.3 complete after explicit owner approval; parent3.0 remains open because siblings3.4onward are unfinished. Existing252-test/strict-check,31upload-test, desktop/phone intercepted reload,87-file copy audit and final native build receipts accepted; no source change requires repeating them. Owner authorizes commit/push to origin/main. Preparing publication scan with unchanged actual-secret/private-path/key-block/size detection and a new3.3 receipt; no cloud upload/paid usage or production rollout. Next subtask3.4 remains unstarted in this publication cycle. Full original objective/Task1ITERATE/Tasks4–6gate and owner-deferred iPhone coverage retained.
+
+### 2026-12-12 — Task3.4 implemented; first lint stops at test-only import declaration
+
+Owner requests next task after3.3 completion/pushb07c7ff. Task3.4 announced Req5/9, approved3.1 desktop/mobile/light/dark designs and3.2–3.3 dependencies read. Frontend skill/design spec/browser docs reviewed; MDN wake-lock/file picker, React external-effect cleanup and R2 abort docs retrieved. Implemented UploadDropzone/UploadPicker/VideoUpload composition with real resumable controller, metadata-only owner-scoped restore, single-file validation, same-file reselect, pause/resume, plain progress/page-open reminder, best-effort visibility-scoped wake lock and unmount cleanup. Added public config allowlist and authenticated rate-limited cancellation endpoint: freeze signing, abort known remote handle, then forget browser checkpoint; keep cleanup state on failure/wait initialization lease. Components tested in isolation next; full customer workspace mounting follows probe/Project stages3.5–3.6, no unfinished platform/job control shipped.
+
+Prepared21new unit cases (10cancellation,4controller,4wake lifecycle,3selection/config). First pnpm check exits1 at lint/style/useImportType in controller.test.ts: use import type for two type-only imports. Eight existing informational suggestions are not errors. Typecheck/tests/browser/build not run; no pass claim. Prepared unapplied exact one-line test-only correction/hash/snapshot/diff in docs/task-3.4/import-recovery/proposal.json. Await owner per dev-prompt Error Recovery before applying/resuming.3.4 unchecked; no migration, cloud upload, paid use, deployment, commit or push. Full original objective/Task1ITERATE/Tasks4–6gate and deferred physicaliPhone retained.
+
+### 2026-12-12 — Task3.4 import recovery passed; UI checks passed, native build terminated
+
+Owner-approved exact test-only import correction applied after both hash checks. pnpm check passes273tests/20files,21newTask3.4cases, lint/format/strict types. Copy audit95sourcefiles passes. Standalone UI build exits0. ChromeDevtools confirms secure browser primitives; Playwright used for isolated intercepted protocol/UI checks. Four desktop1440x1000/phone390x844 ×light/dark flows pass: native picker (no forced capture)/desktop drag highlight, invalid-file error focus before POST, real progress/reminder/no visiblepercentage, pause/wake release, reload/reselect sends only missing chunk2 with same upload identity, failed cancellation preserves saved record, confirmed cleanup restores chooser.16screenshots, no overflow/page errors/unexpected requests. Two focused keyboard/wake-fallback cases pass:7Tabstops to native chooser, Enter opens it, Space pauses, control above actionbar; outside drop prevents navigation; unsupported/denied wake lock does not block transfer; disabled config has no picker. Visual review desktopLight/mobileDarkactive pass. No actual cloud requests.
+
+Native Worker build58467 passes compilation, TypeScript and4/4static pages, then terminates143/SIGTERM at Collecting build traces. No cause reported; no build pass/automatic retry claimed. Available process snapshot shows no visible build process (does not establish host termination cause). Prepared one isolated same-resource build-only retry in docs/task-3.4/build-recovery/proposal.json; preserve failed output, no source/dependency change or repeat unit/browser tests. Await owner under dev-prompt Error Recovery.3.4 unchecked; no deployment/cloud upload/paiduse/commit/push. Full original objective/Task1ITERATE/Tasks4–6gate/iPhonedeferral retained.
+
+### 2026-12-12 — Task3.4 single approved build-only retry also terminated143
+
+Owner explicitly authorizes only one build retry with the same CPU/memory limits. Executed exact command once as session3147, no concurrent validation command; one build worker/1536MBNodeheap, no source/dependency change. It again passes compilation (9.5s), TypeScript (10.9s) and4/4static pages, then exits143/SIGTERM at Collecting build traces. Cause is not established. Saved worker-build-retry-output.txt and build-recovery/resolution.json; original failure preserved. No third build, test/browser repeat, upload or deployment.273tests/strict checks/copy audit and all six UI/keyboard/fallback cases remain accepted; native build is not passed and3.4 stays unchecked.
+
+Prepared unapplied read-only diagnostic proposal at docs/task-3.4/build-recovery/read-only-diagnostic-proposal.md: inspect sanitized existing trace timing, available resource/cgroup limits/counters and accessible relevant system/session termination metadata; no build or code change. Await owner under dev-prompt Error Recovery. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.4 authorized read-only termination diagnostic completed
+
+Inspected saved trace names/timings only (169events, no parse errors), shell limits and actual session cgroup path. No configured memory cap; current session counters oom0/oom_kill0/oom_group_kill0. Approx3.68GiB currently available RAM; this is current supporting context, not proof about either past attempt. Installed OpenNext buildNextjsApp invokes execSync without a timeout option in that call; inspected Next tracing file has no explicit SIGTERM/kill/timeout branch. Tool/session does not expose supervisor deadline or signal sender. Bounded kernel journal read timed out15seconds; filtered system query returned no matching event, no privileged access requested. Root cause remains unknown; neither OOM nor a supervisor deadline is proven.
+
+Saved sanitized build-recovery/read-only-diagnostic-result.json. Prepared one tracked PTY execution trial with the exact same build command/one-worker/1536MBNodeheap and no concurrent validation, source/dependency change, detach, tests, uploads or deploy. This tests an alternative execution path; success would not prove the original sender. No build executed under read-only authorization. Await owner for pty-recovery-proposal.json; any further failure stops.3.4 unchecked; full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.4 approved tracked PTY build passes; completion review ready
+
+Owner approves one tracked interactive-terminal build trial with unchanged one-worker/1536MBNodeheap. Session28076 exits0: compile48s, TypeScript17.3s, page data10.2s, static4/4, tracing19.3s, optimization21.2s and OpenNext Worker packaging complete. Raw terminal chunks/observation times preserved in docs/task-3.4/worker-build-pty-output.json; resolution in build-recovery/pty-resolution.json. No application/dependency change, test/browser repeat, external request or deployment during recovery. All tested source hashes unchanged. Earlier143outputs/diagnosis retained; successful PTY path does not prove original signal sender.
+
+Verification ready for owner completion review:273tests/strict checks,95-file copy audit, four theme/device UI flows, two keyboard/wake fallback cases,16screenshots/manual visual review and final native build pass. Source-upload components/cancellation delivered; full customer workspace mounting awaits3.5–3.6 probe/Project dependencies, no false ready state. Completion-review.md and changed-files.json list deliverables.3.4 remains unchecked until explicit owner approval; no commit/push requested. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+## Issue #127 — Task3.4 test-only type import lint correction
+**Date:** 2026-12-12
+**Task:** 3.4 picker/dropzone
+**Severity:** Low
+
+**Problem:** Strict lint stopped at an inline type-only import declaration in controller.test.ts.
+**Resolution:** Applied the exact owner-approved one-line import type correction after source/replacement hash verification. Assertions/runtime unchanged;273tests, lint, formatting and strict types pass.
+**Files Affected:** apps/web/src/lib/uploads/controller.test.ts; docs/task-3.4/import-recovery.
+**Prevention Note:** Use import type for declarations containing only types.
+
+## Issue #128 — Non-PTY build SIGTERM during trace collection; tracked PTY path succeeds
+**Date:** 2026-12-12
+**Task:** 3.4 build verification
+**Severity:** Medium
+
+**Problem:** Initial build and one approved same-resource retry terminated143 during Collecting build traces, after compile/types/static generation passed.
+**Root Cause:** Unproven. Session cgroup shows no recorded OOM kills or configured memory cap. Installed runner has no timeout in the inspected execSync call. Kernel journal read timed out; filtered system events and command metadata do not identify a sender.
+**Resolution:** Owner separately approved read-only diagnosis, then one tracked PTY trial. Same build command, one worker and1536MBNodeheap completed exit0 including Worker packaging, without source/dependency changes. Prior outputs preserved. This establishes a working execution path, not an attributed termination cause.
+**Files Affected:** docs/task-3.4/worker-build*.txt/json, build-recovery receipts, verification and completion review; generated service-worker cache revision only.
+**Prevention Note:** Use the demonstrated tracked PTY path for necessary long builds, preserve terminal/timing evidence and stop after any new failure rather than blindly repeating or raising resource limits.
+
+### 2026-12-12 — owner approves Task3.4 completion; Task3.5 started
+
+Marked only3.4 complete on explicit owner instruction; parent3.0 remains open. Existing273tests/strict checks,95-file copy audit, four both-theme/device UI cases, two keyboard/wake-fallback cases and final tracked-PTY native build accepted. Owner requests next task3.5: finished-upload real-video/media/size/duration validation with plain recovery messages (Req8). Assess multipart completion lifecycle, available probe service and existing provider/cost authority before implementation. No new upload/paid-provider/deployment authority inferred. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.5 local probe boundary implemented; initial formatting/hardening recovery prepared
+
+Req8 probe dependency assessed: no deployed CPU probe exists, Workers cannot spawn FFmpeg. Implemented shared owner/upload/object-size/ETag protocol and domain-separated HMAC; real CPU local FFprobe/one-frame FFmpeg inspection, private streamed staging, configured exact R2 namespace/URL checks, If-Match, bounded bytes/time/output, signed results and identity-keyed receipt cache with fail-closed unknown outcomes; real Node HTTP transport; Cloudflare owned-complete-object adapter with actual head size, short private signedGET, one configured service call/no automatic retries, signed-result validation and fresh session/object recheck. Plain recovery copy in en.ts. No multipart completion or Project stub: those remain3.6 and require coordinated cancellation/deletion fences before invocation. Probe is metadata plus one decoded-frame validation, not exhaustive full-file corruption scan. No external service deployment/upload/paid use.
+
+Pinned existingZod4.1.12 linked into shared/CPU packages with two offline/ignore-scripts installs, no downloaded versions or scripts. Prepared25unit/native/protocol/access/HTTP cases, using small synthetic local media and sparse size fixture; tests not run. First pnpm check lint passes10informational suggestions, then format exits1 on one app probe test mock chain. Typechecks/tests not reached. Review separately finds format autodetection should be restricted before parsing: prepared mov demuxer with external data refs/absolute refs disabled in both native commands plus one adversarial playlist fixture (26totalprepared). Exact unapplied3file snapshots/hashes/diff in docs/task-3.5/initial-recovery/proposal.json. FFmpeg official force-format/external-reference options verified in docs. Await owner per dev-prompt Error Recovery before applying and resuming validation.3.5 unchecked;3.4 owner-approvedcomplete. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.5 approved parser/format recovery applied; service-test response typing stops validation
+
+Applied exact3-file approved recovery after all hashes: app test formatting, forceMOV demuxer/disable external/absolute refs for both native commands, adversarial playlist fixture. Resumed pnpm check passes lint (10infos)/format and shared/root/orchestrator types, then service test typing reports five TS2571 Object is of type unknown at response.json().outcome. Recursive runner stops remaining app typecheck withSIGTERM after first failed package; this is an explained dependent-check cancellation, not a native build termination. No tests ran.
+
+Prepared exact one-file test-only response-typing-recovery/proposal.json: parse five JSON responses through existing strict probeResultSchema before assertions; production and asserted expected outcomes unchanged. Snapshot/hash/diff ready, not applied. Await owner per dev-prompt Error Recovery before applying/resuming.3.5 unchecked;3.4 approvedcomplete. No external requests/provider upload/user media/paid use/deployment/new build. Full original goal/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.5 approved response parsing passes service types; app mock signature correction pending
+
+Owner says yes/proceed. Applied exact one-file test response schema parsing correction after hashes. Resumed lint/format/shared/root/orchestrator/service type checks pass. App typecheck stops on TS2345: generic ReturnType<typeof vi.fn> for test MEDIA.head includes a constructable union and does not prove the required callable metadata-returning signature. All reported app errors share that fixture root cause; no production diagnostic reported. Tests not run. Prepared exact one-file head-mock-recovery/proposal.json with typed async key:string fixture and inferred mock return type; same metadata and assertions, production unchanged. Snapshot/hash/diff saved, not applied. Await owner per dev-prompt Error Recovery before applying/resuming.3.5 unchecked,3.4 approvedcomplete. No cloud/provider/user-media/paid use or deployment. Full original goal/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — Task3.5 approved mock typing correction applied; final local verification passed
+
+Applied exact owner-approved one-file head-mock signature correction after hashes. Final pnpm check75950 exits0:299tests/24files,26newprobe cases, strict types/lint/format. Actual native FFprobe/one-frame FFmpeg checks pass for tiny synthetic valid/silent, exactly90minute and over90minute timelines, audio-only, corrupt/truncated/playlist, sparseover5GB, size mismatch, symlink and cancellation fixtures. Signed protocol, owner/session/object identity, exact storage URL, download bounds/If-Match/no redirects, signed result/cache reuse and real loopbackHTTP pass. No actual cloud request or user media.96-file copy audit and source whitespace pass.
+
+Tracked-PTY Worker build52050 exits0 including tracing and Worker packaging; one worker/1536MBNodeheap, no retry. Source hashes unchanged after build. Evidence/recoveries/completion-review/changed-files manifest in docs/task-3.5. Probe service implemented but not hosted/activated; multipart commit, Project creation, full customer UI and coordinated completion/cancellation/account-deletion fences remain3.6. No processing or ready claim may bypass successful trusted probe. Inspection covers metadata plus one decoded frame, not whole-file corruption; uncertain service receipts require explicit operator recovery rather than an automatic paid replay.3.5 ready for owner completion approval, checkbox unchanged. No deployment/upload/new provider key/paid use/commit/push. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+## Issue #129 — Probe test fixture formatting and strict mock/response types
+**Date:** 2026-12-12
+**Task:** 3.5 media probe
+**Severity:** Low
+
+**Problem:** Initial format check required one mock-chain layout change; subsequent strict checks found Node response JSON was unknown in five assertions and a generic app storage mock did not prove a callable head signature.
+**Resolution:** Applied each exact owner-approved hash-bound test-only correction. Responses are parsed through the existing schema; storage mock infers an explicit async key:string signature. No assertion weakened or production typing cast introduced. Final299tests/lint/format/types pass.
+**Files Affected:** apps/web/src/lib/uploads/probe.test.ts; services/processing/src/probe-service.test.ts; docs/task-3.5 recovery records.
+**Prevention Note:** Type external JSON through schemas and infer callable mocks from concrete implementations before using them as resource bindings.
+
+## Issue #130 — Restrict native parser before examining untrusted container bytes
+**Date:** 2026-12-12
+**Task:** 3.5 media probe
+**Severity:** Medium
+
+**Problem:** Review found the first draft auto-detected format before rejecting unsupported containers, allowing an unnecessary parser/reference surface.
+**Resolution:** Owner approved forcing the MOV/MP4 demuxer and explicitly disabling external/absolute data references for FFprobe and first-frame decoding. Existing file/pipe protocol allowlist, no-shell arguments, output/time bounds remain. Adversarial disguised-playlist and real native valid/boundary tests pass. No user-media processing or deployed exposure occurred.
+**Files Affected:** services/processing/src/probe.ts and probe.test.ts; docs/task-3.5/initial-recovery.
+**Prevention Note:** Apply permitted input format/reference restrictions before parsing, not merely validate format after parsing.
+
+### 2026-12-12 — owner approves Task3.5 local implementation completion
+
+Marked only3.5 complete after explicit owner approval.299tests/strict checks,96-file copy audit and final tracked-PTY native Worker build accepted. Real local native inspection, authenticated CPU service and owned-completed-object adapter delivered; hosted activation and multipart completion/Project/customer workspace connection remain3.6. No live-provider trial, paid use or user-media upload claimed. Parent3.0 remains open for unfinished siblings. Next incomplete subtask3.6; not started in this status-only turn. No commit/push/deployment. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — owner authorizes Task3.4–3.5 commit/push then Task3.6
+
+Preparing only owner-approved completed work and its evidence for origin/main. Latest299tests/strict checks,96-file copy audit and tracked-PTY Worker build accepted;3.4browser/native evidence preserved.3.5source hashes all match;3.4sources match except catalog intentionally extended in3.5. New publication receipt reuses unchanged actual-secret/private-path/key-block/size detector policy. Existing CI may run checks and deploy normal preview only; no production target or hosted CPU probe activation is added. No new provider/user-media/paid-use authority. After successful push, begin3.6 assessment/implementation with approved both-device designs and actual finalization/probe/Project state. Full original objective/Task1ITERATE/Tasks4–6gate/deferredphysicaliPhone retained.
+
+### 2026-12-12 — publication prerequisite: explicit CI native media tools
+
+Pre-push review checks upstream Ubuntu24.04 runner inventory, which does not list FFmpeg. New approved probe tests invoke actual FFmpeg/FFprobe; added explicit official Ubuntu APT ffmpeg installation/version output before pnpm check in the existing checks job. No application, assertions, provider credentials, production workflow or hosted probe activation changed. Locally reviewed step ordering and single check invocation. Existing299-test/native-build evidence accepted; hosted CI will verify its own image/tool installation after push. Inventory source: https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md. Re-run unchanged publication guards against final candidate set before committing. Full goal/Task1ITERATE/Tasks4–6gate/iPhonedeferral retained.

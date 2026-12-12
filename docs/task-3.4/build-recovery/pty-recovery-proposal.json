@@ -1,0 +1,25 @@
+{
+  "status": "awaiting_owner_approval",
+  "task": "3.4",
+  "purpose": "Distinguish a non-PTY command/session termination problem from the build itself using one tracked interactive PTY run. This is a diagnostic trial, not a proven fix.",
+  "command": "NODE_OPTIONS=--max-old-space-size=1536 pnpm --filter @clipverti/web run build:worker",
+  "execution": {
+    "tty": true,
+    "buildWorkers": 1,
+    "nodeHeapMB": 1536,
+    "attempts": 1,
+    "concurrentValidationCommands": 0,
+    "captureTerminalOutput": true,
+    "trackWallClockProgress": true,
+    "sourceChanges": false,
+    "dependencyChanges": false,
+    "detachOrNohup": false,
+    "repeatTests": false,
+    "repeatBrowserChecks": false,
+    "upload": false,
+    "deploy": false,
+    "paidUse": false
+  },
+  "exitCondition": "Exit0 permits completion review. Any failure/SIGTERM stops this trial; preserve output/timing and investigate host/runner interruption before another attempt.",
+  "limitations": "A successful PTY run would establish a working execution path, but would not prove the original signal sender or cause."
+}

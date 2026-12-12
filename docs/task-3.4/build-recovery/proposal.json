@@ -1,0 +1,21 @@
+{
+  "task": "3.4",
+  "status": "awaiting_owner_approval",
+  "observed": "First native Worker build terminated with exit143/SIGTERM at Collecting build traces, after compile/types/static pages passed. No termination reason in the output.",
+  "change": "No source or dependency change. One isolated build-only retry.",
+  "command": "NODE_OPTIONS=--max-old-space-size=1536 pnpm --filter @clipverti/web run build:worker",
+  "constraints": {
+    "buildWorkers": 1,
+    "nodeHeapMB": 1536,
+    "attempts": 1,
+    "concurrentValidationCommands": 0,
+    "repeatUnitTests": false,
+    "repeatBrowserTests": false,
+    "deploy": false,
+    "upload": false,
+    "paidUse": false
+  },
+  "exitCondition": "Build exit0 permits completion review; any further failure/termination stops and preserves the new output for diagnosis before another attempt.",
+  "originalReceipt": "../worker-build-output.txt",
+  "diagnosticReceipt": "../build-termination.json"
+}

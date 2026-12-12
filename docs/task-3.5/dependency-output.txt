@@ -1,0 +1,10 @@
+Scope: all 5 workspace projects
+? Verifying lockfile against supply-chain policies (0/780 entries)...
+✓ Lockfile passes supply-chain policies (780/780 entries in 26.6s)
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+dependencies:
++ zod 4.1.12  packages/shared
+
+Done in 29.4s using pnpm v12.23.0

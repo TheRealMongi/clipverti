@@ -1,0 +1,17 @@
+{
+  "apps/web/src/app/api/uploads/route.ts": "904375d730003bfb372912849f8cd018e1de5a19371d9976ad5760ff681a0f5d",
+  "apps/web/src/app/globals.css": "a5d331ff9a07c5626db2d988a752ec16cacb1dbb0788c854b05faacda8fe2b6f",
+  "apps/web/src/lib/i18n/en.ts": "cfda1c4f6e39e9b9dbff0694986f6cc88a41e8bb418e18dda63bb30c335f1d8f",
+  "apps/web/src/lib/uploads/handler.test.ts": "f00d5e611dc4472483cbcc29e45016567d9f83e9949946bacb67860a056abed6",
+  "apps/web/src/components/uploads/VideoUpload.tsx": "609241fc79a1656edefba655439b78ab21d5d24343845e1a2abc7fc9d17a6369",
+  "apps/web/src/components/uploads/UploadPicker.tsx": "d4c1b463ea0a0413a4e7bb3c0c85b9deb0ee5dbc0020552c917f42dca471f4e7",
+  "apps/web/src/components/uploads/UploadDropzone.tsx": "c2f469487cac1419bb715ddf0e62d9bcea4a3a09f381665860c7001dc75bd376",
+  "apps/web/src/lib/uploads/cancel.ts": "3daa6def371feaf253b132c07ce7005922d8b2f59ab3712734a023f384758b7a",
+  "apps/web/src/lib/uploads/controller.ts": "de6c5f8e3284aff9bd094e321717992c57a8d6ea92302fea2d2fb685c52e24aa",
+  "apps/web/src/lib/uploads/controller.test.ts": "d07d1c1589c94b2a9300fb466b9a8cfb7a632a9c5f2e9462419d2882262d8763",
+  "apps/web/src/lib/uploads/public-config.ts": "3e8540f70cb9a9cde6e6f1f3db23777943b1ffafe403ed7fe39a639214cd8238",
+  "apps/web/src/lib/uploads/selection.ts": "c185ae863b1bb574d678c4cffbb1f7d96c92872d4b68353011a2fb57fc08f413",
+  "apps/web/src/lib/uploads/selection.test.ts": "d4a4bba99c31fbf4f45309ed492c55d51de2996abce7f3b1340a8a6ad33e84ca",
+  "apps/web/src/lib/uploads/wake-lock.ts": "a28632f501673e7ec4816ac8091f57b334b3bb7d86e9cacf350163292982a643",
+  "apps/web/src/lib/uploads/wake-lock.test.ts": "0adfb303369a7094e1caa3603ffb159e3c5448aa2805816c4c65304bd8b0aef5"
+}

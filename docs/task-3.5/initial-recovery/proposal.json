@@ -1,0 +1,38 @@
+{
+  "task": "3.5",
+  "status": "awaiting_owner_approval",
+  "findings": [
+    "Strict format check stopped at method-chain layout of one test mock; lint passes, typecheck/tests not reached.",
+    "Code review: enforce MP4/MOV demuxer before parsing, rather than auto-detecting and rejecting unsupported formats only afterwards."
+  ],
+  "changes": [
+    "Formatting-only mock layout in app probe test.",
+    "Force mov demuxer and explicitly disable enable_drefs/use_absolute_path in both native inspection and first-frame decoding. Existing file/pipe protocol restriction, argument arrays, byte/time/output bounds remain.",
+    "Add one synthetic playlist-as-MP4 rejection case; retain all native valid/boundary tests."
+  ],
+  "targets": [
+    {
+      "target": "apps/web/src/lib/uploads/probe.test.ts",
+      "beforeSHA256": "94a2cbefe4f2653453be4ae0f74504884baba39b99944133e7cafc8b315d84e6",
+      "afterSHA256": "bccbcd8b94affce13be72c1b0e7ce9054d1f1896bd2b58606a41f9d6c1eff406",
+      "afterFile": "docs/task-3.5/initial-recovery/format.after.txt"
+    },
+    {
+      "target": "services/processing/src/probe.ts",
+      "beforeSHA256": "4cf2da5f2617dc1fca7cb1b27353fb398bc62335004ea7c5d4629ec170359e04",
+      "afterSHA256": "a1e31aa7d1c9b5e7f38d9bc146a27c6cde337d3a18b8cfabfed9cf14a7f32116",
+      "afterFile": "docs/task-3.5/initial-recovery/native.formatted.txt"
+    },
+    {
+      "target": "services/processing/src/probe.test.ts",
+      "beforeSHA256": "596af26a59b45538e6aed9d1e5b26c6a92b36b80ad7e00fe45b83e07160f84cc",
+      "afterSHA256": "b6d32718ce545562f86ce242ea4dee750be02cda5ba2ced31c095bbe7995b293",
+      "afterFile": "docs/task-3.5/initial-recovery/regression.formatted.txt"
+    }
+  ],
+  "next": "Apply exact hash-bound patch, resume strict checks and local synthetic tests. No paid/provider calls, user-media upload, deployed service, production change or change to Task1/Tasks4\u20136gate.",
+  "references": [
+    "https://ffmpeg.org/ffprobe.html",
+    "https://ffmpeg.org/ffmpeg-formats.html"
+  ]
+}

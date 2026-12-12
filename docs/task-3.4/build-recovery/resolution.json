@@ -1,0 +1,21 @@
+{
+  "ownerApproved": true,
+  "approvedScope": "one build-only retry with unchanged CPU/memory limits",
+  "attemptsUsed": 1,
+  "command": "NODE_OPTIONS=--max-old-space-size=1536 pnpm --filter @clipverti/web run build:worker",
+  "buildWorkers": 1,
+  "nodeHeapMB": 1536,
+  "exitCode": 143,
+  "signal": "SIGTERM",
+  "lastStage": "Collecting build traces",
+  "priorStagesPassed": [
+    "Compilation",
+    "TypeScript",
+    "Static page generation (4/4)"
+  ],
+  "receipt": "../worker-build-retry-output.txt",
+  "cause": "Unknown; output provides no termination reason",
+  "thirdAttemptStarted": false,
+  "testsOrBrowserChecksRepeated": false,
+  "sourceChanged": false
+}

@@ -10,6 +10,7 @@ import {
   UPLOAD_PART_BYTES,
 } from "./config";
 import { handleUploadStart } from "./handler";
+import { handleUploadCancel } from "./cancel";
 import type { UploadStorage } from "./storage";
 const origin = "https://app.example.com",
   secret = "upload-authentication-test-secret-over-thirty-two-bytes";
@@ -378,5 +379,132 @@ describe("authenticated direct upload initialization", () => {
     expect((await pending).status).toBe(503);
     expect(aborted).toEqual(created);
     expect((await service.remove(first.cookie)).state).toBe("complete");
+  });
+});
+
+describe("scoped upload cancellation", () => {
+  const cancel = (
+    user: "a" | "b" = "a",
+    body: unknown = { requestId: input.requestId },
+    headers: Record<string, string> = {},
+    overrides = {},
+  ) =>
+    handleUploadCancel(
+      new Request(`${origin}/api/uploads`, {
+        method: "DELETE",
+        headers: {
+          Cookie: sessionCookie(tokens[user]),
+          Origin: origin,
+          "Content-Type": "application/json",
+          "CF-Connecting-IP": "192.0.2.1",
+          ...headers,
+        },
+        body: JSON.stringify(body),
+      }),
+      { ...env(), ...overrides },
+      () => now,
+    );
+  it("aborts only the owned multipart, blocks signing during cleanup, and replays safely", async () => {
+    await run();
+    vi.spyOn(media, "resumeMultipartUpload").mockImplementation((key) => ({
+      async abort() {
+        expect((await run()).status).toBe(409);
+        aborted.push(key);
+      },
+    }));
+    expect((await cancel()).status).toBe(204);
+    expect(aborted).toHaveLength(1);
+    expect(db.sqlite.prepare("SELECT status FROM UploadSession").get()).toEqual(
+      { status: "aborted" },
+    );
+    expect((await cancel()).status).toBe(204);
+    expect(aborted).toHaveLength(1);
+    for (const table of ["Project", "Job", "CreditLedger"])
+      expect(db.sqlite.prepare(`SELECT * FROM ${table}`).all()).toEqual([]);
+  });
+  it("does not reveal or abort another owner's request identity", async () => {
+    await run();
+    expect((await cancel("b")).status).toBe(204);
+    expect(aborted).toHaveLength(0);
+    expect(db.sqlite.prepare("SELECT status FROM UploadSession").get()).toEqual(
+      { status: "ready" },
+    );
+  });
+  it("rejects missing sessions, foreign origins and malformed input", async () => {
+    expect((await cancel("a", undefined, { Cookie: "" })).status).toBe(401);
+    expect(
+      (await cancel("a", undefined, { Origin: "https://foreign.example" }))
+        .status,
+    ).toBe(403);
+    expect((await cancel("a", { requestId: "bad" })).status).toBe(400);
+    expect(aborted).toHaveLength(0);
+  });
+  it("can clean up even when new uploads have been disabled", async () => {
+    await run();
+    expect(
+      (await cancel("a", undefined, {}, { UPLOADS_ENABLED: "false" })).status,
+    ).toBe(204);
+    expect(aborted).toHaveLength(1);
+  });
+  it("waits for an unexpired initializer instead of losing its cleanup identity", async () => {
+    await run();
+    db.sqlite
+      .prepare(
+        "UPDATE UploadSession SET status='initializing',upload_id=NULL,lease_until=?",
+      )
+      .run(now + 1000);
+    const response = await cancel();
+    expect(response.status).toBe(409);
+    expect(response.headers.get("retry-after")).toBe("2");
+    expect(aborted).toHaveLength(0);
+    now += 1001;
+    expect((await cancel()).status).toBe(204);
+  });
+  it("keeps a known cleanup handle on storage failure and permits an explicit retry", async () => {
+    await run();
+    vi.spyOn(media, "resumeMultipartUpload").mockReturnValueOnce({
+      abort: async () => {
+        throw Error("private storage error");
+      },
+    });
+    const response = await cancel();
+    expect(response.status).toBe(503);
+    expect(await response.text()).not.toContain("private storage error");
+    expect(
+      db.sqlite.prepare("SELECT status,upload_id FROM UploadSession").get(),
+    ).toEqual({ status: "uncertain", upload_id: "storage-upload-id" });
+    expect((await cancel()).status).toBe(204);
+  });
+  it("will not report success after session revocation during storage cleanup", async () => {
+    await run();
+    vi.spyOn(media, "resumeMultipartUpload").mockImplementation(() => ({
+      async abort() {
+        db.sqlite.exec("DELETE FROM AuthSession WHERE user_id='a'");
+      },
+    }));
+    expect((await cancel()).status).toBe(401);
+    expect(db.sqlite.prepare("SELECT status FROM UploadSession").get()).toEqual(
+      { status: "uncertain" },
+    );
+  });
+  it("refuses cancellation of a completed source", async () => {
+    await run();
+    db.sqlite.exec("UPDATE UploadSession SET status='complete'");
+    expect((await cancel()).status).toBe(409);
+    expect(aborted).toHaveLength(0);
+  });
+  it("checks stored object namespaces before storage access", async () => {
+    await run();
+    db.sqlite.exec(
+      "UPDATE UploadSession SET object_key='users/b/projects/foreign/source'",
+    );
+    expect((await cancel()).status).toBe(403);
+    expect(aborted).toHaveLength(0);
+  });
+  it("rate limits repeated cancellation requests", async () => {
+    for (let i = 0; i < 30; i++) expect((await cancel()).status).toBe(204);
+    const response = await cancel();
+    expect(response.status).toBe(429);
+    expect(Number(response.headers.get("retry-after"))).toBeGreaterThan(0);
   });
 });

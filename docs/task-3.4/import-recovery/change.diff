@@ -1,0 +1,11 @@
+--- a/apps/web/src/lib/uploads/controller.test.ts
++++ b/apps/web/src/lib/uploads/controller.test.ts
+@@ -1,7 +1,7 @@
+ import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
+ import { UploadController } from "./controller";
+ import type { ResumableOptions } from "./resumable";
+-import { type UploadCheckpoint, type CheckpointStore } from "./resumable-state";
++import type { UploadCheckpoint, CheckpointStore } from "./resumable-state";
+ 
+ let records: Map<string, UploadCheckpoint>, starts: number;
+ const file = () =>

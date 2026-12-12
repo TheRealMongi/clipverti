@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "realCloudRequests": 0,
+  "results": [
+    {
+      "mode": "unsupported",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "passed": true,
+      "tabStopsToPicker": 7,
+      "focusBounds": {
+        "top": 506,
+        "bottom": 554,
+        "actionTop": 912,
+        "focusVisible": true
+      },
+      "outsideDropPrevented": true,
+      "nativeChooserOpenedByEnter": true,
+      "uploadStartedDespiteWakeDenial": true,
+      "wakeAttempts": 0,
+      "pauseBySpace": true,
+      "disabledEnvironmentHasNoPicker": true,
+      "pageErrors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "mode": "denied",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true,
+      "tabStopsToPicker": 7,
+      "focusBounds": {
+        "top": 454.5,
+        "bottom": 502.5,
+        "actionTop": 708,
+        "focusVisible": true
+      },
+      "outsideDropPrevented": true,
+      "nativeChooserOpenedByEnter": true,
+      "uploadStartedDespiteWakeDenial": true,
+      "wakeAttempts": 1,
+      "pauseBySpace": true,
+      "disabledEnvironmentHasNoPicker": true,
+      "pageErrors": [],
+      "unexpectedRequests": []
+    }
+  ]
+}

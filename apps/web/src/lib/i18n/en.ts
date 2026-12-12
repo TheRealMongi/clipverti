@@ -165,6 +165,31 @@ export const en = {
   authInvalid:
     "That code is incorrect or has expired. Please try again or request a new code.",
   uploadConnection: "Check your connection and try resuming your upload.",
+  probeInvalid:
+    "We could not read a video in this file. Choose a playable MP4 or MOV video and try again.",
+  probeTooLong:
+    "This video is longer than 90 minutes. Trim it or choose a shorter video.",
+  probeChanged:
+    "The uploaded file changed or is incomplete. Remove it and upload the same video again.",
+  probeUnavailable:
+    "We could not check your video right now. Your video has not been accepted for processing. Please try again later.",
+  uploadOneFile: "Choose one video at a time.",
+  uploadTooLarge: "This video is over 5 GB. Choose a smaller video.",
+  uploadLimits:
+    "MP4 or MOV · up to 5 GB. Videos are checked before processing.",
+  uploadReselect: "Choose the same video",
+  uploadRemoveFirst: "Remove the saved upload before choosing another video.",
+  uploadCancelFailed:
+    "We could not remove this upload. Keep this page open and try again before choosing another video.",
+  uploadRestoring: "Looking for saved upload progress…",
+  uploadProgressLabel: "Video upload progress",
+  uploadKeepOpen:
+    "Keep this page open until your video finishes uploading. Your browser may pause uploads when you switch apps or lock your screen.",
+  uploadPauseAction: "Pause upload",
+  uploadResumeAction: "Resume upload",
+  uploadResumeHint: "Choose the same video to continue from saved progress.",
+  uploadRemoving: "Removing upload…",
+  uploadRemoveAction: "Remove upload",
   uploadAccountChanged:
     "Sign in to the account that started this upload, then resume it.",
   uploadFileMismatch: "Choose the same video to resume this upload.",

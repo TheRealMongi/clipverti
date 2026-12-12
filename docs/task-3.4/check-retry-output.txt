@@ -1,0 +1,216 @@
+$ pnpm lint && pnpm format:check && pnpm typecheck && pnpm test
+$ biome lint . --error-on-warnings
+apps/web/scripts/build-pwa.mjs:26:3 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    24 │ await writeFile(
+    25 │   path.join(app, "src/lib/pwa/palette.json"),
+  > 26 │   JSON.stringify(palette, null, 2) + "\n",
+       │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    27 │ );
+    28 │ const escapeHtml = (value) =>
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    24 24 │   await writeFile(
+    25 25 │     path.join(app, "src/lib/pwa/palette.json"),
+    26    │ - ··JSON.stringify(palette,·null,·2)·+·"\n",
+       26 │ + ··`${JSON.stringify(palette,·null,·2)}\n`,
+    27 27 │   );
+    28 28 │   const escapeHtml = (value) =>
+  
+
+apps/web/src/lib/account/deletion.test.ts:417:11 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    415 │           "DELETE",
+    416 │           { confirmation: "DELETE" },
+  > 417 │           "__Host-clipverti_deletion=" + "c".repeat(64),
+        │           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    418 │         ),
+    419 │         env(),
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    415 415 │             "DELETE",
+    416 416 │             { confirmation: "DELETE" },
+    417     │ - ··········"__Host-clipverti_deletion="·+·"c".repeat(64),
+        417 │ + ··········`__Host-clipverti_deletion=${"c".repeat(64)}`,
+    418 418 │           ),
+    419 419 │           env(),
+  
+
+apps/web/src/lib/auth/google-handler.ts:86:17 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    84 │     );
+    85 │     const headers = new Headers({
+  > 86 │       Location: appUrl + "/login" + (result.linked ? "?google=connected" : ""),
+       │                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    87 │       "Cache-Control": "no-store",
+    88 │     });
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     84  84 │       );
+     85  85 │       const headers = new Headers({
+     86     │ - ······Location:·appUrl·+·"/login"·+·(result.linked·?·"?google=connected"·:·""),
+         86 │ + ······Location:·`${appUrl}/login${result.linked·?·"?google=connected"·:·""}`,
+     87  87 │         "Cache-Control": "no-store",
+     88  88 │       });
+  
+
+apps/web/src/lib/auth/google-handler.ts:99:21 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+     97 │         status: 303,
+     98 │         headers: {
+   > 99 │           Location: appUrl + "/login?google=" + reason,
+        │                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    100 │           "Cache-Control": "no-store",
+    101 │           "Set-Cookie": clearGoogleCookie(),
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     97  97 │           status: 303,
+     98  98 │           headers: {
+     99     │ - ··········Location:·appUrl·+·"/login?google="·+·reason,
+         99 │ + ··········Location:·`${appUrl}/login?google=${reason}`,
+    100 100 │             "Cache-Control": "no-store",
+    101 101 │             "Set-Cookie": clearGoogleCookie(),
+  
+
+apps/web/src/lib/auth/google.ts:48:33 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    46 │     .split(";")
+    47 │     .map((v) => v.trim())
+  > 48 │     .filter((v) => v.startsWith(name + "="));
+       │                                 ^^^^^^^^^^
+    49 │   if (values.length !== 1) return null;
+    50 │   const value = values[0]?.slice(name.length + 1);
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     46  46 │       .split(";")
+     47  47 │       .map((v) => v.trim())
+     48     │ - ····.filter((v)·=>·v.startsWith(name·+·"="));
+         48 │ + ····.filter((v)·=>·v.startsWith(`${name}=`));
+     49  49 │     if (values.length !== 1) return null;
+     50  50 │     const value = values[0]?.slice(name.length + 1);
+  
+
+apps/web/src/lib/auth/google.ts:83:23 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    81 │   const { db, secret, clientId, clientSecret, appUrl } = deps;
+    82 │   const clock = deps.now ?? Date.now;
+  > 83 │   const callbackUrl = appUrl + "/api/auth/google/callback";
+       │                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    84 │   async function exchange(
+    85 │     code: string,
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+     81  81 │     const { db, secret, clientId, clientSecret, appUrl } = deps;
+     82  82 │     const clock = deps.now ?? Date.now;
+     83     │ - ··const·callbackUrl·=·appUrl·+·"/api/auth/google/callback";
+         83 │ + ··const·callbackUrl·=·`${appUrl}/api/auth/google/callback`;
+     84  84 │     async function exchange(
+     85  85 │       code: string,
+  
+
+apps/web/src/lib/pwa/worker.test.ts:126:32 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    124 │     await f.app.respond(request("/account", "GET", true));
+    125 │     const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+  > 126 │     expect(keys).not.toContain(origin + "/account");
+        │                                ^^^^^^^^^^^^^^^^^^^
+    127 │     expect(keys).toContain(origin + OFFLINE_URL);
+    128 │   });
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    124 124 │       await f.app.respond(request("/account", "GET", true));
+    125 125 │       const keys = [...(f.buckets.get(f.app.cacheName)?.keys() ?? [])];
+    126     │ - ····expect(keys).not.toContain(origin·+·"/account");
+        126 │ + ····expect(keys).not.toContain(`${origin}/account`);
+    127 127 │       expect(keys).toContain(origin + OFFLINE_URL);
+    128 128 │     });
+  
+
+apps/web/src/lib/uploads/handler.test.ts:187:13 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    185 │       createHmac("sha256", key).update(value).digest();
+    186 │     const key = h(
+  > 187 │       h(h(h("AWS4" + config.R2_UPLOAD_SECRET_ACCESS_KEY, day), "auto"), "s3"),
+        │             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    188 │       "aws4_request",
+    189 │     );
+  
+  i Template literals are easier to read than a chain of + operators and quotes, and they avoid mistakes with spaces and escaped quotes.
+  
+  i Unsafe fix: Use a template literal.
+  
+    185 185 │         createHmac("sha256", key).update(value).digest();
+    186 186 │       const key = h(
+    187     │ - ······h(h(h("AWS4"·+·config.R2_UPLOAD_SECRET_ACCESS_KEY,·day),·"auto"),·"s3"),
+        187 │ + ······h(h(h(`AWS4${config.R2_UPLOAD_SECRET_ACCESS_KEY}`,·day),·"auto"),·"s3"),
+    188 188 │         "aws4_request",
+    189 189 │       );
+  
+
+Checked 147 files in 1000ms. No fixes applied.
+Found 8 infos.
+$ biome format .
+Checked 145 files in 862ms. No fixes applied.
+$ pnpm -r --include-workspace-root run typecheck:package
+Scope: all 5 workspace projects
+. typecheck:package$ tsc --noEmit --project tsconfig.json
+packages/shared typecheck:package$ tsc --noEmit --project tsconfig.json
+packages/shared typecheck:package: Done
+apps/web typecheck:package$ tsc --noEmit --project tsconfig.json
+services/orchestrator typecheck:package$ tsc --noEmit --project tsconfig.json
+services/processing typecheck:package$ tsc --noEmit --project tsconfig.json
+services/processing typecheck:package: Done
+services/orchestrator typecheck:package: Done
+. typecheck:package: Done
+apps/web typecheck:package: Done
+$ vitest run
+
+ RUN  v5.0.4 /media/dlaminimongi/Storage/devs/clipverti
+
+
+ Test Files  20 passed (20)
+      Tests  273 passed (273)
+   Start at  12:02:18
+   Duration  13.58s (tests 59%, import 29%, transform 11%, worker 2%)
+
+     Import  57 modules were evaluated 76 times · 2.72s total, 29% of tracked time
+             ~680ms faster with isolate: false — shared modules are evaluated once per worker instead of once per file
+             learn more: https://vitest.dev/guide/improving-performance#test-isolation
+

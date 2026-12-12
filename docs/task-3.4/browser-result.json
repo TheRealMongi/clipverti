@@ -1,0 +1,215 @@
+{
+  "passed": true,
+  "realCloudRequests": 0,
+  "syntheticBytesPerFile": 16777248,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "light",
+      "passed": true,
+      "initial": {
+        "theme": "light",
+        "overflow": false,
+        "font": true,
+        "input": ".mp4,.mov,video/mp4,video/quicktime",
+        "capture": false
+      },
+      "invalidFocused": true,
+      "active": {
+        "overflow": false,
+        "progress": true,
+        "visiblePercentage": false,
+        "wake": 1
+      },
+      "wakeReleasedOnPause": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartUploadedOnce": true,
+      "stableUploadIdentity": true,
+      "failedCleanupPreservedProgress": true,
+      "confirmedCleanupRestoredPicker": true,
+      "cleanupRequests": 2,
+      "final": {
+        "overflow": false,
+        "essential": [
+          {
+            "text": "Choose a video",
+            "height": 48
+          }
+        ],
+        "wake": {
+          "requested": 1,
+          "released": 1
+        }
+      },
+      "pageErrors": [],
+      "unexpectedRequests": [],
+      "screenshots": [
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-light-empty.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-light-active.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-light-paused.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-light-transferred.png"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "theme": "dark",
+      "passed": true,
+      "initial": {
+        "theme": "dark",
+        "overflow": false,
+        "font": true,
+        "input": ".mp4,.mov,video/mp4,video/quicktime",
+        "capture": false
+      },
+      "invalidFocused": true,
+      "active": {
+        "overflow": false,
+        "progress": true,
+        "visiblePercentage": false,
+        "wake": 1
+      },
+      "wakeReleasedOnPause": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartUploadedOnce": true,
+      "stableUploadIdentity": true,
+      "failedCleanupPreservedProgress": true,
+      "confirmedCleanupRestoredPicker": true,
+      "cleanupRequests": 2,
+      "final": {
+        "overflow": false,
+        "essential": [
+          {
+            "text": "Choose a video",
+            "height": 48
+          }
+        ],
+        "wake": {
+          "requested": 1,
+          "released": 1
+        }
+      },
+      "pageErrors": [],
+      "unexpectedRequests": [],
+      "screenshots": [
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-dark-empty.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-dark-active.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-dark-paused.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/1440-dark-transferred.png"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "light",
+      "passed": true,
+      "initial": {
+        "theme": "light",
+        "overflow": false,
+        "font": true,
+        "input": ".mp4,.mov,video/mp4,video/quicktime",
+        "capture": false
+      },
+      "invalidFocused": true,
+      "active": {
+        "overflow": false,
+        "progress": true,
+        "visiblePercentage": false,
+        "wake": 1
+      },
+      "wakeReleasedOnPause": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartUploadedOnce": true,
+      "stableUploadIdentity": true,
+      "failedCleanupPreservedProgress": true,
+      "confirmedCleanupRestoredPicker": true,
+      "cleanupRequests": 2,
+      "final": {
+        "overflow": false,
+        "essential": [
+          {
+            "text": "Choose a video",
+            "height": 48
+          }
+        ],
+        "wake": {
+          "requested": 1,
+          "released": 1
+        }
+      },
+      "pageErrors": [],
+      "unexpectedRequests": [],
+      "screenshots": [
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-light-empty.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-light-active.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-light-paused.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-light-transferred.png"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "passed": true,
+      "initial": {
+        "theme": "dark",
+        "overflow": false,
+        "font": true,
+        "input": ".mp4,.mov,video/mp4,video/quicktime",
+        "capture": false
+      },
+      "invalidFocused": true,
+      "active": {
+        "overflow": false,
+        "progress": true,
+        "visiblePercentage": false,
+        "wake": 1
+      },
+      "wakeReleasedOnPause": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartUploadedOnce": true,
+      "stableUploadIdentity": true,
+      "failedCleanupPreservedProgress": true,
+      "confirmedCleanupRestoredPicker": true,
+      "cleanupRequests": 2,
+      "final": {
+        "overflow": false,
+        "essential": [
+          {
+            "text": "Choose a video",
+            "height": 48
+          }
+        ],
+        "wake": {
+          "requested": 1,
+          "released": 1
+        }
+      },
+      "pageErrors": [],
+      "unexpectedRequests": [],
+      "screenshots": [
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-dark-empty.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-dark-active.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-dark-paused.png",
+        "/media/dlaminimongi/Storage/devs/clipverti/docs/task-3.4/screens/390-dark-transferred.png"
+      ]
+    }
+  ]
+}

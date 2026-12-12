@@ -30,6 +30,13 @@ jobs:
           cache: false
       - name: Install locked dependencies without lifecycle scripts
         run: pnpm install --frozen-lockfile --ignore-scripts
+      # Required by native probe fixtures; not bundled into the web Worker.
+      - name: Install native media test tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+          ffprobe -version
+          ffmpeg -version
       - name: Lint, format, strict types and tests
         run: pnpm check
       - name: Audit catalog placement

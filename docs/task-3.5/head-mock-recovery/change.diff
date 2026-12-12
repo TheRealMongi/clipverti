@@ -1,0 +1,38 @@
+--- a/apps/web/src/lib/uploads/probe.test.ts
++++ b/apps/web/src/lib/uploads/probe.test.ts
+@@ -20,7 +20,7 @@
+ };
+ let db: Database,
+   now: number,
+-  head: ReturnType<typeof vi.fn>,
++  head: ReturnType<typeof createHeadMock>,
+   fetchMock: ReturnType<typeof vi.fn>;
+ const env = () => ({
+   DB: db,
+@@ -80,6 +80,13 @@
+     },
+   });
+ }
++function createHeadMock() {
++  return vi.fn(async (_key: string) => ({
++    key: identity.objectKey,
++    size: 32,
++    etag: identity.etag,
++  }));
++}
+ beforeEach(async () => {
+   now = Date.now();
+   db = new Database();
+@@ -96,11 +103,7 @@
+     )
+     .bind(id, requestId, identity.objectKey, now, now + 86400000)
+     .run();
+-  head = vi.fn().mockResolvedValue({
+-    key: identity.objectKey,
+-    size: 32,
+-    etag: identity.etag,
+-  });
++  head = createHeadMock();
+   fetchMock = vi.fn().mockImplementation(() => reply(ready()));
+   vi.stubGlobal("fetch", fetchMock);
+ });

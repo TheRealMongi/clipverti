@@ -1,0 +1,57 @@
+{
+  "task": "3.5",
+  "status": "owner_approved_complete",
+  "checks": {
+    "strictCheck": {
+      "exitCode": 0,
+      "testsPassed": 299,
+      "newTests": 26,
+      "testFiles": 24,
+      "receipt": "check-head-retry-output.txt"
+    },
+    "copyAudit": {
+      "passed": true,
+      "filesChecked": 96,
+      "receipt": "copy-audit-output.txt"
+    },
+    "realLocalNativeProbe": {
+      "passed": true,
+      "syntheticOnly": true,
+      "testsFile": "services/processing/src/probe.test.ts"
+    },
+    "signedServiceAndHTTP": {
+      "passed": true,
+      "testsFile": "services/processing/src/probe-service.test.ts"
+    },
+    "ownedObjectBoundary": {
+      "passed": true,
+      "testsFile": "apps/web/src/lib/uploads/probe.test.ts"
+    },
+    "workerBuild": {
+      "status": "passed",
+      "buildWorkers": 1,
+      "nodeHeapMB": 1536,
+      "exitCode": 0,
+      "receipt": "worker-build-output.json",
+      "cacheRevision": "c37e1ae53c1a96e8"
+    },
+    "sourceHashesUnchangedAfterBuild": true,
+    "authoredWhitespace": {
+      "passed": true
+    }
+  },
+  "providerActivated": false,
+  "realCloudRequests": 0,
+  "userMediaProcessed": false,
+  "paidUsageAuthorizedOrStarted": false,
+  "newScreens": false,
+  "scopeLimits": [
+    "Media metadata and one decoded frame, not exhaustive corruption scan.",
+    "Multipart commit, saved Project and customer workspace integration remain3.6.",
+    "CPU service hosting/configuration/live storage trial remain separate.",
+    "Uncertain service receipts require operator recovery; no automatic paid replay.",
+    "Task1ITERATE/Tasks4\u20136gate/deferredphysicaliPhone retained."
+  ],
+  "taskMarkedComplete": true,
+  "ownerApprovalDate": "2026-12-12"
+}

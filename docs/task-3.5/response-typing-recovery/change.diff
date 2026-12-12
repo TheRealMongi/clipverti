@@ -1,0 +1,63 @@
+--- a/services/processing/src/probe-service.test.ts
++++ b/services/processing/src/probe-service.test.ts
+@@ -15,6 +15,7 @@
+ } from "vitest";
+ import {
+   probeMac,
++  probeResultSchema,
+   verifyProbeMac,
+   probeJobKey,
+ } from "@clipverti/shared/media-probe";
+@@ -126,7 +127,9 @@
+       metadata: { frameDecoded: true, width: 16, height: 16 },
+     });
+     const replay = await handle(await signed());
+-    expect((await replay.json()).outcome.state).toBe("ready");
++    expect(probeResultSchema.parse(await replay.json()).outcome.state).toBe(
++      "ready",
++    );
+     expect(download).toHaveBeenCalledTimes(1);
+     expect(download.mock.calls[0]?.[1]).toMatchObject({
+       redirect: "error",
+@@ -172,7 +175,7 @@
+   it("rejects conditional object changes", async () => {
+     download.mockResolvedValueOnce(new Response(null, { status: 412 }));
+     const response = await createProbeService(config())(await signed());
+-    expect((await response.json()).outcome).toEqual({
++    expect(probeResultSchema.parse(await response.json()).outcome).toEqual({
+       state: "rejected",
+       reason: "changed",
+     });
+@@ -184,7 +187,9 @@
+       }),
+     );
+     const response = await createProbeService(config())(await signed());
+-    expect((await response.json()).outcome.state).not.toBe("ready");
++    expect(
++      probeResultSchema.parse(await response.json()).outcome.state,
++    ).not.toBe("ready");
+     expect(
+       (await readdir(join(work, await probeJobKey(input().identity)))).includes(
+         "source",
+@@ -200,7 +205,9 @@
+     );
+     const handle = createProbeService(config());
+     const first = await handle(await signed());
+-    expect((await first.json()).outcome.state).toBe("unavailable");
++    expect(probeResultSchema.parse(await first.json()).outcome.state).toBe(
++      "unavailable",
++    );
+     expect((await handle(await signed())).status).toBe(409);
+     expect(download).toHaveBeenCalledTimes(1);
+   });
+@@ -211,7 +218,9 @@
+       }),
+     );
+     const response = await createProbeService(config())(await signed());
+-    expect((await response.json()).outcome.state).not.toBe("ready");
++    expect(
++      probeResultSchema.parse(await response.json()).outcome.state,
++    ).not.toBe("ready");
+   });
+   it("serves real HTTP with method guards and no media download on unsupported calls", async () => {
+     const server = createProbeServer(config());

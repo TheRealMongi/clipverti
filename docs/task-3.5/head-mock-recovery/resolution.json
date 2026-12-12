@@ -1,0 +1,9 @@
+{
+  "ownerApproved": true,
+  "applied": true,
+  "hashesVerified": true,
+  "productionChanged": false,
+  "strictChecksPassed": true,
+  "testsPassed": 299,
+  "newProbeTests": 26
+}

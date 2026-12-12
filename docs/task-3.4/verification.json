@@ -1,0 +1,91 @@
+{
+  "task": "3.4",
+  "status": "owner_approved_complete",
+  "checks": {
+    "strictCheck": {
+      "exitCode": 0,
+      "testsPassed": 273,
+      "newTests": 21,
+      "testFiles": 20,
+      "receipt": "check-retry-output.txt"
+    },
+    "copyAudit": {
+      "passed": true,
+      "sourceFiles": 95,
+      "receipt": "copy-audit-output.txt"
+    },
+    "uiBuild": {
+      "exitCode": 0,
+      "receipt": "ui-build-output.txt",
+      "notes": "Standalone SPA bundle warns about use-client directive semantics; RSC is not used in this fixture."
+    },
+    "browser": {
+      "passed": true,
+      "cases": 4,
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "viewports": [
+        "1440x1000",
+        "390x844"
+      ],
+      "screenshots": 16,
+      "receipt": "browser-result.json"
+    },
+    "keyboardAndWakeFallback": {
+      "passed": true,
+      "cases": 2,
+      "receipt": "keyboard-fallback-result.json"
+    },
+    "manualVisualReview": {
+      "passed": true,
+      "images": [
+        "screens/1440-light-active.png",
+        "screens/390-dark-active.png"
+      ]
+    },
+    "sourceWhitespace": {
+      "passed": true
+    },
+    "workerBuild": {
+      "exitCode": 0,
+      "complete": true,
+      "receipt": "worker-build-pty-output.json",
+      "diagnosis": "build-termination.json",
+      "retryProposal": "build-recovery/proposal.json",
+      "retriesRemainingUnderApproval": 0,
+      "readOnlyDiagnostic": "build-recovery/read-only-diagnostic-result.json",
+      "proposedExecutionRecovery": "build-recovery/pty-recovery-proposal.json",
+      "previousAttempts": [
+        {
+          "exitCode": 143,
+          "receipt": "worker-build-output.txt"
+        },
+        {
+          "exitCode": 143,
+          "complete": false,
+          "receipt": "worker-build-retry-output.txt",
+          "lastStage": "Collecting build traces"
+        }
+      ],
+      "execution": "owner-approved tracked PTY",
+      "buildWorkers": 1,
+      "nodeHeapMB": 1536,
+      "cacheRevision": "f5f4abc44a79d2c4",
+      "resolution": "build-recovery/pty-resolution.json"
+    },
+    "sourceHashesUnchangedSinceTests": true
+  },
+  "scope": [
+    "Production picker/dropzone/composition/controller and server cancellation are implemented.",
+    "Composition is isolated for UI checks; full customer workspace mount follows probe and Project stages3.5\u20133.6.",
+    "Returns transferred parts waiting to be checked; does not claim a committed/probed/processing-ready source.",
+    "R2 multipart cancellation completes before local checkpoint removal.",
+    "No actual cloud requests, hosted upload, email, model calls, paid use, migration, deployment, commit or push.",
+    "Physical iPhone remains owner-deferred; viewport emulation is not physical-device evidence.",
+    "Full original goal/Task1ITERATE/Tasks4\u20136gate retained."
+  ],
+  "taskMarkedComplete": true,
+  "ownerApprovalDate": "2026-12-12"
+}

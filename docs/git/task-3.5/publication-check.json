@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "candidateFiles": 125,
+  "totalBytes": 2354285,
+  "findings": [],
+  "largestFiles": [
+    {
+      "path": "tasks/living_log.md",
+      "bytes": 485536
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 330991
+    },
+    {
+      "path": "prototype/eval/working-plan.md",
+      "bytes": 160992
+    },
+    {
+      "path": "docs/task-3.4/screens/1440-light-empty.png",
+      "bytes": 62995
+    },
+    {
+      "path": "docs/task-3.4/screens/1440-dark-empty.png",
+      "bytes": 62505
+    }
+  ],
+  "actualPrivateValuesPrinted": false
+}

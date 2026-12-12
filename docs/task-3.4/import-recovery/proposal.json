@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_owner_approval",
+  "task": "3.4",
+  "target": "apps/web/src/lib/uploads/controller.test.ts",
+  "beforeSHA256": "82b6bc1406f0105d48897059d2ddedd7e068cbaefb2db704497b7205bb724657",
+  "afterSHA256": "d07d1c1589c94b2a9300fb466b9a8cfb7a632a9c5f2e9462419d2882262d8763",
+  "change": "One test-only import declaration uses import type; runtime and assertions unchanged.",
+  "next": "Apply exact correction, resume pnpm check. If pass, finish desktop/mobile/light/dark isolated browser and appropriate native build verification. No hosted uploads, paid use or deployment."
+}

@@ -1,0 +1,7 @@
+$ node scripts/audit-ui-copy.mjs
+{
+  "passed": true,
+  "filesChecked": 95,
+  "findings": [],
+  "scope": "Application-owned source; excludes tests, catalog, generated output, third-party internals and documentation. Dynamic copy requires callsite review."
+}

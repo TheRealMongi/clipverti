@@ -1,0 +1,6 @@
+@font-face{font-family:Inter;src:url('../../../apps/web/.open-next/assets/_next/static/media/586e57b3d60ee73a-s.p.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{--font-inter:Inter}
+.upload-fixture-heading{display:grid;gap:var(--space-page);margin-bottom:var(--space-page)}
+.upload-fixture-heading h1{font-size:var(--text-hero);font-weight:650;letter-spacing:var(--tracking-brand)}
+.upload-fixture-source{max-width:calc(var(--shell-content-rail)*.55)}
+@media(max-width:63.999rem){.upload-fixture-source{max-width:none}.upload-fixture-heading h1{font-size:var(--text-title)}}

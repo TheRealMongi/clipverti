@@ -1,0 +1,10 @@
+{
+  "status": "awaiting_owner_approval",
+  "task": "3.5",
+  "target": "apps/web/src/lib/uploads/probe.test.ts",
+  "afterFile": "docs/task-3.5/head-mock-recovery/formatted.txt",
+  "beforeSHA256": "bccbcd8b94affce13be72c1b0e7ce9054d1f1896bd2b58606a41f9d6c1eff406",
+  "afterSHA256": "6e047718e2f55f1b93e3cc6a4386568281509e5a8904434a86b3dfe93c77f302",
+  "change": "Infer head mock from an explicit async (key:string) implementation returning the existing exact metadata fixture. Test-only; production and expected outcomes unchanged.",
+  "next": "Apply exact correction, resume strict checks and local synthetic tests. No external/cloud/user-media/paid use."
+}

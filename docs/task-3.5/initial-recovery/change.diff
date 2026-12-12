@@ -1,0 +1,69 @@
+--- a/apps/web/src/lib/uploads/probe.test.ts
++++ b/apps/web/src/lib/uploads/probe.test.ts
+@@ -96,13 +96,11 @@
+     )
+     .bind(id, requestId, identity.objectKey, now, now + 86400000)
+     .run();
+-  head = vi
+-    .fn()
+-    .mockResolvedValue({
+-      key: identity.objectKey,
+-      size: 32,
+-      etag: identity.etag,
+-    });
++  head = vi.fn().mockResolvedValue({
++    key: identity.objectKey,
++    size: 32,
++    etag: identity.etag,
++  });
+   fetchMock = vi.fn().mockImplementation(() => reply(ready()));
+   vi.stubGlobal("fetch", fetchMock);
+ });
+--- a/services/processing/src/probe.ts
++++ b/services/processing/src/probe.ts
+@@ -123,6 +123,12 @@
+         "error",
+         "-protocol_whitelist",
+         "file,pipe",
++        "-f",
++        "mov",
++        "-enable_drefs",
++        "0",
++        "-use_absolute_path",
++        "0",
+         "-show_entries",
+         "format=format_name,duration,size,start_time:stream=index,codec_type,codec_name,width,height,duration,start_time:stream_disposition=attached_pic",
+         "-of",
+@@ -184,6 +190,12 @@
+         "268435456",
+         "-protocol_whitelist",
+         "file,pipe",
++        "-f",
++        "mov",
++        "-enable_drefs",
++        "0",
++        "-use_absolute_path",
++        "0",
+         "-threads",
+         "1",
+         "-i",
+--- a/services/processing/src/probe.test.ts
++++ b/services/processing/src/probe.test.ts
+@@ -82,6 +82,17 @@
+   if (directory) await rm(directory, { recursive: true, force: true });
+ });
+ describe("actual CPU media probe", () => {
++  it("rejects a playlist disguised as MP4 instead of following its file reference", async () => {
++    const path = join(directory, "playlist.mp4");
++    await writeFile(
++      path,
++      `#EXTM3U\n#EXT-X-TARGETDURATION:1\n#EXTINF:0.2,\n${video}\n#EXT-X-ENDLIST\n`,
++    );
++    expect((await probeLocalVideo(path, await identity(path))).outcome).toEqual(
++      { state: "rejected", reason: "invalid_video" },
++    );
++  });
++
+   it("accepts a real decoded video with no audio instead of trusting a filename", async () => {
+     const renamed = join(directory, "not-a-video-name.bin");
+     await writeFile(renamed, await readFile(video));

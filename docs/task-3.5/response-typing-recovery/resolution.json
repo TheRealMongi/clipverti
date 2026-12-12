@@ -1,0 +1,8 @@
+{
+  "ownerApproved": true,
+  "applied": true,
+  "sourceHashesVerified": true,
+  "serviceTypeChecksPassed": true,
+  "appTypeCheck": "Stopped on generic test head mock type (TS2345)",
+  "testsExecuted": false
+}

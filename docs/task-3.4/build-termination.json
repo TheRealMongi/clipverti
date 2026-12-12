@@ -1,0 +1,28 @@
+{
+  "exitCode": 143,
+  "signal": "SIGTERM",
+  "buildLastStage": "Collecting build traces",
+  "priorStages": [
+    "Compilation passed",
+    "TypeScript passed",
+    "Static page generation passed (4/4)"
+  ],
+  "terminationCause": "Not established by build output",
+  "processSnapshot": [
+    {
+      "pid": 2,
+      "parent": "1",
+      "command": "bash",
+      "state": "S (sleeping)",
+      "cwd": "/media/dlaminimongi/Storage/devs/clipverti"
+    },
+    {
+      "pid": 3,
+      "parent": "2",
+      "command": "python3",
+      "state": "R (running)",
+      "cwd": "/media/dlaminimongi/Storage/devs/clipverti"
+    }
+  ],
+  "argumentsAndEnvironmentRead": false
+}
