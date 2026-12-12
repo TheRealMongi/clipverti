@@ -164,6 +164,23 @@ export const en = {
   authSent: "Check your email for your sign-in code.",
   authInvalid:
     "That code is incorrect or has expired. Please try again or request a new code.",
+  uploadConnection: "Check your connection and try resuming your upload.",
+  uploadAccountChanged:
+    "Sign in to the account that started this upload, then resume it.",
+  uploadFileMismatch: "Choose the same video to resume this upload.",
+  uploadProgressStorage:
+    "Your browser could not save upload progress. Check available storage or try an up-to-date browser.",
+  uploadAlreadyOpen:
+    "This upload is already open. Continue there, or close it before resuming here.",
+  uploadPaused: "Your upload is paused. You can resume it with the same video.",
+  uploadReplyInvalid:
+    "We could not confirm the upload response. Please try resuming your upload.",
+  uploadCheckingSelectedFile: "Checking the selected video…",
+  uploadSending: "Uploading your video…",
+  uploadWaitingConnection: "Waiting for your connection…",
+  uploadReconnecting: "Reconnecting your upload…",
+  uploadPartsTransferred:
+    "Your video has been transferred and is waiting to be checked.",
   uploadUnavailable:
     "Video upload is unavailable right now. Please try again shortly.",
   uploadInput: "Choose an MP4 or MOV video up to 5 GB, then try again.",

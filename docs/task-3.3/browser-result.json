@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "tool": "Playwright isolated contexts, real browser adapters",
+  "realCloudRequests": 0,
+  "syntheticBytesPerFile": 16777248,
+  "results": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "features": {
+        "secure": true,
+        "indexedDB": true,
+        "crypto": true,
+        "locks": true
+      },
+      "acknowledgedBeforeReload": 1,
+      "acknowledgedAfterReload": 1,
+      "ownerIsolation": true,
+      "changedFileRejected": true,
+      "noWritesForRejectedResume": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartSentOnce": true,
+      "sameInitializationIdentity": true,
+      "exactPartSizes": true,
+      "noStorageCookies": true,
+      "finalState": "parts_uploaded",
+      "finalAckCount": 2,
+      "checkpointHasNoURLsOrBlobs": true,
+      "unexpectedRequests": [],
+      "pageErrors": [],
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "features": {
+        "secure": true,
+        "indexedDB": true,
+        "crypto": true,
+        "locks": true
+      },
+      "acknowledgedBeforeReload": 1,
+      "acknowledgedAfterReload": 1,
+      "ownerIsolation": true,
+      "changedFileRejected": true,
+      "noWritesForRejectedResume": true,
+      "resumeParts": [
+        2
+      ],
+      "firstPartSentOnce": true,
+      "sameInitializationIdentity": true,
+      "exactPartSizes": true,
+      "noStorageCookies": true,
+      "finalState": "parts_uploaded",
+      "finalAckCount": 2,
+      "checkpointHasNoURLsOrBlobs": true,
+      "unexpectedRequests": [],
+      "pageErrors": [],
+      "passed": true
+    }
+  ]
+}

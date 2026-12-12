@@ -1,0 +1,172 @@
+--- a/apps/web/src/lib/uploads/resumable.ts
++++ b/apps/web/src/lib/uploads/resumable.ts
+@@ -88,12 +88,20 @@
+   transport?: UploadTransport;
+   clock?: () => number;
+   random?: () => number;
+-  wait?: (milliseconds: number, signal: AbortSignal) => Promise<void>;
++  wait?: (
++    milliseconds: number,
++    signal: AbortSignal,
++    wakeOnOnline?: boolean,
++  ) => Promise<void>;
+   isOnline?: () => boolean;
+   lock?: <T>(name: string, operation: () => Promise<T>) => Promise<T>;
+   onProgress?: (event: UploadProgress) => void;
+ }
+-export function browserRetryWait(milliseconds: number, signal: AbortSignal) {
++export function browserRetryWait(
++  milliseconds: number,
++  signal: AbortSignal,
++  wakeOnOnline = false,
++) {
+   checkAbort(signal);
+   return new Promise<void>((resolve, reject) => {
+     const done = () => {
+@@ -110,7 +118,8 @@
+     };
+     const timer = setTimeout(done, milliseconds);
+     signal.addEventListener("abort", abort, { once: true });
+-    globalThis.addEventListener?.("online", done, { once: true });
++    if (wakeOnOnline)
++      globalThis.addEventListener?.("online", done, { once: true });
+   });
+ }
+ async function browserLock<T>(
+@@ -136,7 +145,11 @@
+   private readonly transport: UploadTransport;
+   private readonly clock: () => number;
+   private readonly random: () => number;
+-  private readonly wait: (ms: number, signal: AbortSignal) => Promise<void>;
++  private readonly wait: (
++    ms: number,
++    signal: AbortSignal,
++    wakeOnOnline?: boolean,
++  ) => Promise<void>;
+   private readonly lock: <T>(name: string, op: () => Promise<T>) => Promise<T>;
+   private active: AbortController | undefined;
+   constructor(private readonly options: ResumableOptions) {
+@@ -223,9 +236,9 @@
+           error.retryAfterMs > 60_000
+         )
+           throw error;
+-        if (this.offline()) {
++        if (this.offline() && error.retryAfterMs === 0) {
+           while (true) {
+-            await this.wait(30_000, signal);
++            await this.wait(30_000, signal, true);
+             checkAbort(signal);
+             try {
+               return ownerSchema.parse(
+@@ -277,11 +290,11 @@
+           Math.round(500 * 2 ** attempt * jitter),
+           error.retryAfterMs,
+         );
+-        if (this.offline()) {
++        if (this.offline() && error.retryAfterMs === 0) {
+           // Wait without sending more chunks; periodically probe actual account reachability.
+           while (true) {
+             this.emit(record, "waiting_connection");
+-            await this.wait(30_000, signal);
++            await this.wait(30_000, signal, true);
+             checkAbort(signal);
+             try {
+               await this.ensureOwner(record.ownerId, signal);
+--- a/apps/web/src/lib/uploads/resumable.test.ts
++++ b/apps/web/src/lib/uploads/resumable.test.ts
+@@ -1,11 +1,15 @@
+-import { beforeEach, describe, expect, it, vi } from "vitest";
++import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+ import { UPLOAD_PART_BYTES } from "./config";
+ import {
+   type CheckpointStore,
+   type UploadCheckpoint,
+   UploadFailure,
+ } from "./resumable-state";
+-import { ResumableUploader, type UploadProgress } from "./resumable";
++import {
++  browserRetryWait,
++  ResumableUploader,
++  type UploadProgress,
++} from "./resumable";
+ import type { UploadStartInput, UploadTransport } from "./upload-transport";
+ const origin = "https://app.example.com",
+   uploadOrigin = `https://${"1".repeat(32)}.r2.cloudflarestorage.com`,
+@@ -132,6 +136,20 @@
+   vi.restoreAllMocks();
+ });
+ describe("resumable multipart coordinator", () => {
++  it("honours Retry-After even when the browser reports offline", async () => {
++    online = false;
++    let failed = false;
++    putHook = async () => {
++      if (!failed) {
++        failed = true;
++        throw new UploadFailure("http", 503, 8000);
++      }
++    };
++    await uploader().start(file(32));
++    expect(waits).toEqual([8000]);
++    expect(puts).toEqual([1, 1]);
++  });
++
+   it("slices exact parts, persists verified acknowledgements and returns a handoff rather than a ready video", async () => {
+     const result = await uploader().start(file());
+     expect(result.state).toBe("parts_uploaded");
+@@ -368,3 +386,56 @@
+     expect(startCalls).toHaveLength(0);
+   });
+ });
++
++describe("browser retry timer", () => {
++  afterEach(() => {
++    vi.useRealTimers();
++    vi.unstubAllGlobals();
++  });
++  function onlineEvents() {
++    const events = new EventTarget();
++    vi.stubGlobal("addEventListener", events.addEventListener.bind(events));
++    vi.stubGlobal(
++      "removeEventListener",
++      events.removeEventListener.bind(events),
++    );
++    return events;
++  }
++  it("does not let an online hint bypass a server retry delay", async () => {
++    vi.useFakeTimers();
++    const events = onlineEvents();
++    let finished = false;
++    const wait = browserRetryWait(8000, new AbortController().signal).then(
++      () => {
++        finished = true;
++      },
++    );
++    events.dispatchEvent(new Event("online"));
++    await vi.advanceTimersByTimeAsync(7999);
++    expect(finished).toBe(false);
++    await vi.advanceTimersByTimeAsync(1);
++    await wait;
++    expect(finished).toBe(true);
++    expect(vi.getTimerCount()).toBe(0);
++  });
++  it("wakes offline connection probes early without leaving a timer", async () => {
++    vi.useFakeTimers();
++    const events = onlineEvents();
++    const wait = browserRetryWait(30000, new AbortController().signal, true);
++    events.dispatchEvent(new Event("online"));
++    await wait;
++    expect(vi.getTimerCount()).toBe(0);
++  });
++  it("aborts an offline wait and removes its online listener", async () => {
++    vi.useFakeTimers();
++    const events = onlineEvents();
++    const remove = vi.spyOn(globalThis, "removeEventListener");
++    const controller = new AbortController();
++    const wait = browserRetryWait(30000, controller.signal, true);
++    controller.abort();
++    await expect(wait).rejects.toMatchObject({ kind: "aborted" });
++    expect(remove).toHaveBeenCalledWith("online", expect.any(Function));
++    expect(vi.getTimerCount()).toBe(0);
++    events.dispatchEvent(new Event("online"));
++  });
++});

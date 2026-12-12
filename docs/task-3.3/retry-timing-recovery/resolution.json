@@ -1,0 +1,18 @@
+{
+  "ownerApproved": true,
+  "applied": true,
+  "sourceHashesVerified": true,
+  "focusedTestsPassed": 31,
+  "addedRegressionCasesPassed": 4,
+  "strictCheckExitCode": 0,
+  "allTestsPassed": 252,
+  "browserReloadChecksPassed": [
+    "1280x800",
+    "390x844"
+  ],
+  "realCloudRequests": 0,
+  "finalNativeBuild": {
+    "exitCode": 0,
+    "receipt": "../final-worker-build-output.txt"
+  }
+}

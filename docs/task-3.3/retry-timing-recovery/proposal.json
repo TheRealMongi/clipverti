@@ -1,0 +1,29 @@
+{
+  "status": "awaiting_owner_approval",
+  "task": "3.3",
+  "problem": "Online hint can wake an ordinary Retry-After timer; offline branch can also bypass a supplied server delay.",
+  "solution": "Permit online-event wakeups only for offline connection probes. Any supplied Retry-After takes the ordinary non-interruptible-by-online delay path, including when browser reports offline. Abort remains supported.",
+  "targets": [
+    {
+      "target": "apps/web/src/lib/uploads/resumable.ts",
+      "beforeFile": "docs/task-3.3/retry-timing-recovery/resumable.before.txt",
+      "afterFile": "docs/task-3.3/retry-timing-recovery/resumable.formatted.txt",
+      "beforeSHA256": "6a966213e25f534a830de3668a5e6781c22cb237448af141f210d94acac2e8c7",
+      "afterSHA256": "5d2841d08c0bc5b6abb951643e4348169c209f540c99be35b43367db60b87d8a"
+    },
+    {
+      "target": "apps/web/src/lib/uploads/resumable.test.ts",
+      "beforeFile": "docs/task-3.3/retry-timing-recovery/test.before.txt",
+      "afterFile": "docs/task-3.3/retry-timing-recovery/test.formatted.txt",
+      "beforeSHA256": "051f251219540bd1ec6267ff2b1ebc3805ed96971f5b18070f308f861e7ac132",
+      "afterSHA256": "ec95332bf31875412d406faab997b96974d56ad74de8179aa5ce879a52210ebf"
+    }
+  ],
+  "regressions": [
+    "Online hint cannot bypass 8-second server wait",
+    "Offline hint cannot bypass Retry-After",
+    "Offline probe wakes on online hint and clears timer",
+    "Abort clears offline timer/listener"
+  ],
+  "validation": "Run focused upload tests and strict checks; rebuild local browser bundle and repeat bounded intercepted reload check because runtime changed. Rebuild Worker only as needed. No hosted upload, deployment, paid usage or new cloud authority."
+}

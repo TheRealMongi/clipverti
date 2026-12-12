@@ -1,0 +1,42 @@
+--- a/apps/web/src/lib/uploads/upload-transport.test.ts
++++ b/apps/web/src/lib/uploads/upload-transport.test.ts
+@@ -54,13 +54,11 @@
+ });
+ describe("browser upload transport", () => {
+   it("uses same-origin auth metadata requests with bounded JSON and no cache", async () => {
+-    const fetch = vi
+-      .fn()
+-      .mockResolvedValue(
+-        Response.json({
+-          user: { id: "owner-a", email: "private@example.com" },
+-        }),
+-      );
++    const fetch = vi.fn().mockResolvedValue(
++      Response.json({
++        user: { id: "owner-a", email: "private@example.com" },
++      }),
++    );
+     vi.stubGlobal("fetch", fetch);
+     const transport = new BrowserUploadTransport("https://app.example.com");
+     expect(await transport.currentOwner(new AbortController().signal)).toBe(
+@@ -104,14 +102,12 @@
+     ).rejects.toMatchObject({ kind: "auth" });
+     vi.stubGlobal(
+       "fetch",
+-      vi
+-        .fn()
+-        .mockResolvedValue(
+-          new Response("private response", {
+-            status: 429,
+-            headers: { "Retry-After": "8" },
+-          }),
+-        ),
++      vi.fn().mockResolvedValue(
++        new Response("private response", {
++          status: 429,
++          headers: { "Retry-After": "8" },
++        }),
++      ),
+     );
+     await expect(
+       new BrowserUploadTransport("https://app.example.com").currentOwner(

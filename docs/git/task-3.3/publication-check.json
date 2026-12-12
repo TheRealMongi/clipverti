@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "candidateFiles": 46,
+  "totalBytes": 896402,
+  "findings": [],
+  "largestFiles": [
+    {
+      "path": "tasks/living_log.md",
+      "bytes": 465322
+    },
+    {
+      "path": "prototype/eval/working-plan.md",
+      "bytes": 144538
+    },
+    {
+      "path": "tasks/tasks-0001-prd-clipverti.md",
+      "bytes": 42145
+    },
+    {
+      "path": "docs/task-3.3/retry-timing-recovery/resumable.formatted.txt",
+      "bytes": 17406
+    },
+    {
+      "path": "apps/web/src/lib/uploads/resumable.ts",
+      "bytes": 17406
+    }
+  ],
+  "actualPrivateValuesPrinted": false
+}

@@ -1,0 +1,9 @@
+{
+  "task": "3.3",
+  "status": "awaiting_owner_approval",
+  "target": "apps/web/src/lib/uploads/upload-transport.test.ts",
+  "beforeSHA256": "1ee9ce16f1fcb479d9deb763f400f7a387ff60fc1dbc09f6e4831be4343ff08e",
+  "afterSHA256": "85a5a82376db301a3add8f9f42e8f30fe3629d0691909795844eaa1519d02ce3",
+  "change": "Formatter-only method-chain wrapping in two mock declarations. Assertions, behavior and runtime source unchanged.",
+  "next": "Apply exact correction, resume pnpm check; if it passes, complete local intercepted browser reload verification and appropriate build. No hosted upload, paid usage or deployment."
+}
